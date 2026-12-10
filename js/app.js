@@ -176,7 +176,7 @@
     }
     let res;
     try {
-      res = E.strategy({ domain: st.domain, school: st.school, routeKey: st.routeKey, average: st.profile.average ?? 12, maths: st.profile.maths ?? 12, places: st.profile.places.slice() });
+      res = E.strategy({ domain: st.domain, school: st.school, routeKey: st.routeKey, average: st.profile.average ?? null, maths: st.profile.maths ?? null, places: st.profile.places.slice() });
     } catch (e) {
       box.innerHTML = '<div class="state state--error" role="alert">Something went wrong while building the shortlist.</div>';
       return;
@@ -195,8 +195,15 @@
         <header class="tier__head"><span class="mark mark--${t}" aria-hidden="true">${TIER_MARK[t]}</span><h4>${esc(meta.label)}</h4><p class="muted small">${esc(meta.desc)}</p></header>
         <ul class="choices">${list.map(choiceHtml).join("")}</ul></section>`;
     }).join("");
-    box.innerHTML = (notes ? `<ul class="notes">${notes}</ul>` : "") + groups;
+    box.innerHTML = wishlistHtml() + (notes ? `<ul class="notes">${notes}</ul>` : "") + groups;
     drawMap(res.choices);
+  }
+  // Saved wishlist (synced via Supabase) stays visible even when the shortlist changes with the route.
+  function wishlistHtml() {
+    if (!st.wishes.length) return '<section class="wishlist" aria-label="Your wishlist"><h4>Your wishlist</h4><p class="muted small">Nothing saved yet. Add choices below; signed-in changes sync to everyone in this workspace.</p></section>';
+    return `<section class="wishlist" aria-label="Your wishlist"><h4>Your wishlist <span class="muted small">(${st.wishes.length})</span></h4><ul class="wishlist__list">${st.wishes.map((w) =>
+      `<li><span class="mark mark--${esc(w.tier)}" aria-hidden="true">${TIER_MARK[w.tier] || ""}</span><span><strong>${esc(w.name)}</strong> <span class="muted small">· ${esc(w.city || "")} · ${esc((E.TIERS && E.TIERS[w.tier] && E.TIERS[w.tier].label) || w.tier)}</span></span>
+       <button type="button" class="btn btn--sm btn--ghost" data-unwish="${esc(w.id)}" aria-label="Remove ${esc(w.name)} from wishlist">Remove</button></li>`).join("")}</ul></section>`;
   }
   function choiceHtml(c) {
     const w = wishFor(c.id);
@@ -213,6 +220,15 @@
   }
   $("strategy").addEventListener("click", async (e) => {
     if (e.target.closest("[data-retry]")) { loadData(); return; }
+    const u = e.target.closest("[data-unwish]");
+    if (u) {
+      const wish = st.wishes.find((w) => String(w.id) === u.dataset.unwish);
+      if (!wish) return;
+      u.disabled = true;
+      try { if (signedIn() && !String(wish.id).startsWith("local-")) await S.removeWish(wish.id); st.wishes = st.wishes.filter((w) => w !== wish); }
+      catch (err) { toast("Wishlist not updated: " + (err && err.message ? err.message : "connection error")); }
+      refreshStrategy(); return;
+    }
     const b = e.target.closest("[data-wish]");
     if (!b || !lastStrategy) return;
     const choice = lastStrategy.choices.find((c) => String(c.id) === b.dataset.wish);
@@ -311,6 +327,34 @@
     save({ route_key: st.routeKey });
   });
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  function showSimResult(res, prefix) {
+    const sim = $("sim");
+    if (res.route) {
+      sim.className = "sim sim--ok";
+      sim.innerHTML = `<p>${prefix}<strong>Alternative pathway found.</strong> <span class="muted">(Hypothetical simulation.)</span></p>
+        <p class="small">${esc(res.route.label)} — ${esc(kindLabel(res.route.kind))}</p>
+        ${res.steps && res.steps.length ? `<ol class="sim__steps">${res.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>` : ""}`;
+    } else {
+      sim.className = "sim sim--none";
+      sim.innerHTML = `<p>${prefix}<strong>No documented alternative remains in this simulation.</strong> Reset the simulation, or see the Safety Net below.</p>`;
+    }
+  }
+  // A rejection simulated in another session: replay the same reroute sequence here (no save; state already synced).
+  async function remoteReroute() {
+    if (simBusy) return;
+    simBusy = true;
+    const sim = $("sim");
+    sim.className = "sim sim--busy";
+    sim.innerHTML = '<span class="spinner" aria-hidden="true"></span><span><strong>Shared session · hypothetical simulation.</strong> Route unavailable. Exploring alternatives…</span>';
+    highlightKey = null; renderRouteList(); renderGraph();
+    await sleep(reduceMotion ? 300 : 1200);
+    let res = { route: null, steps: [] };
+    try { res = E.reroute(routes, st.unavailable) || res; } catch (e) { /* treated as no alternative */ }
+    simBusy = false;
+    if (res.route) { st.routeKey = res.route.key; highlightKey = res.route.key; }
+    showSimResult(res, '<span class="muted">Updated from the shared session. </span>');
+    renderRouteList(); renderGraph(); refreshStrategy();
+  }
   $("reject-btn").addEventListener("click", async () => {
     const rejected = st.routeKey;
     if (!rejected || st.unavailable.includes(rejected) || simBusy) return;
@@ -325,16 +369,8 @@
     let res = { route: null, steps: [] };
     try { res = E.reroute(routes, st.unavailable) || res; } catch (e) { /* treated as no alternative */ }
     simBusy = false;
-    if (res.route) {
-      st.routeKey = res.route.key; highlightKey = res.route.key;
-      sim.className = "sim sim--ok";
-      sim.innerHTML = `<p><strong>Alternative pathway found.</strong> <span class="muted">(Hypothetical simulation.)</span></p>
-        <p class="small">${esc(res.route.label)} — ${esc(kindLabel(res.route.kind))}</p>
-        ${res.steps && res.steps.length ? `<ol class="sim__steps">${res.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>` : ""}`;
-    } else {
-      sim.className = "sim sim--none";
-      sim.innerHTML = "<p><strong>No documented alternative remains in this simulation.</strong> Reset the simulation, or see the Safety Net below.</p>";
-    }
+    if (res.route) { st.routeKey = res.route.key; highlightKey = res.route.key; }
+    showSimResult(res, "");
     renderRouteList(); renderGraph(); refreshStrategy();
     save({ unavailable_routes: st.unavailable.slice(), route_key: st.routeKey });
     if (signedIn()) { try { await S.logRejection(rejected, res.route ? res.route.key : null); } catch (e) { /* non-blocking */ } }
@@ -518,6 +554,7 @@
         if (st.wishes.map((w) => w.choice_id).sort().join("|") !== before) { refreshStrategy(); toast("Updated from another session"); }
       } else if (msg.type === "rejection") {
         toast("Another session simulated a rejection.");
+        remoteReroute();
       }
     });
     setConn(S.user ? "connecting" : "signed-out");

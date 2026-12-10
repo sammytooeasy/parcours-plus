@@ -297,3 +297,11 @@ h1 { font-size: clamp(40px, 7vw, 68px); font-weight: 700; letter-spacing: -0.035
 html, body { overflow-x: clip; }
 .step, .card { min-width: 0; }
 @media (max-width: 400px) { .wordmark { font-size: 16px; } .conn { font-size: 12px; } .btn--sm { padding: 8px 10px; } }
+
+/* Synced wishlist panel */
+.wishlist{border:1px solid var(--line, #e3e3dc);border-radius:12px;padding:14px 16px;margin:0 0 16px;background:#fff}
+.wishlist h4{margin:0 0 6px}
+.wishlist__list{list-style:none;margin:0;padding:0}
+.wishlist__list li{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line, #e3e3dc)}
+.wishlist__list li:first-child{border-top:0}
+.wishlist__list li > span:nth-child(2){flex:1;min-width:0}
