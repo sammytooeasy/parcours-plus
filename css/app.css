@@ -305,3 +305,12 @@ html, body { overflow-x: clip; }
 .wishlist__list li{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line, #e3e3dc)}
 .wishlist__list li:first-child{border-top:0}
 .wishlist__list li > span:nth-child(2){flex:1;min-width:0}
+
+/* GPS: full-width graph first, then the controls and simulation status, then the routes as a card grid. */
+.gps { grid-template-columns: minmax(0, 1fr); }
+.gps__main { order: -1; }
+.gps__side { display: flex; flex-direction: column; gap: 12px; }
+.gps__side .gps__actions { order: 1; margin-top: 0; }
+.gps__side .sim { order: 2; }
+.gps__side .routes { order: 3; }
+#route-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px; }

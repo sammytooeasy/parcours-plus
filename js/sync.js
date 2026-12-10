@@ -4,6 +4,7 @@
   const cfg = PP.config;
   let client = null, ws = null, channel = null, user = null, status = "signed-out";
   let lastWritten = "";
+  const ownRejections = new Set(); // ids this session inserted, to skip our own Realtime echo
   const statusCbs = [], remoteCbs = [];
 
   const setStatus = s => { status = s; statusCbs.forEach(cb => { try { cb(s); } catch (e) { console.error(e); } }); };
@@ -38,7 +39,7 @@
       .on("postgres_changes", { event: "*", schema: "public", table: "wishlist_items", filter: f },
         async () => { try { emit({ type: "wishes", wishes: await listWishes() }); } catch (e) { /* status already set */ } })
       .on("postgres_changes", { event: "INSERT", schema: "public", table: "rejection_events", filter: f },
-        p => emit({ type: "rejection", route_key: p.new.route_key, alternative_key: p.new.alternative_key }))
+        p => { if (ownRejections.has(p.new.id)) return; emit({ type: "rejection", route_key: p.new.route_key, alternative_key: p.new.alternative_key }); })
       .subscribe(st => {
         if (st === "SUBSCRIBED") setStatus("live");
         else if (st === "CHANNEL_ERROR" || st === "TIMED_OUT") setStatus("error");
@@ -129,7 +130,10 @@
 
     async logRejection(route_key, alternative_key) {
       need();
-      const { error } = await client.from("rejection_events").insert({ workspace_id: ws.id, route_key, alternative_key: alternative_key || null });
+      // Generate the id client-side so the echo can be recognised even if it arrives before the insert returns.
+      const id = crypto.randomUUID();
+      ownRejections.add(id);
+      const { error } = await client.from("rejection_events").insert({ id, workspace_id: ws.id, route_key, alternative_key: alternative_key || null });
       fail(error, "record the simulation");
     }
   };
