@@ -331,7 +331,8 @@
     const sim = $("sim");
     if (res.route) {
       sim.className = "sim sim--ok";
-      sim.innerHTML = `<p>${prefix}<strong>Alternative pathway found.</strong> <span class="muted">(Hypothetical simulation.)</span></p>
+      sim.innerHTML = `<p class="sim__dream">The route changes. The dream doesn't.</p>
+        <p>${prefix}<strong>Alternative pathway found.</strong> <span class="muted">(Hypothetical simulation.)</span></p>
         <p class="small">${esc(res.route.label)} — ${esc(kindLabel(res.route.kind))}</p>
         ${res.steps && res.steps.length ? `<ol class="sim__steps">${res.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>` : ""}`;
     } else {
@@ -573,7 +574,7 @@
     refreshStrategy();
     refreshSafety();
   }
-  $("cta").addEventListener("click", (e) => {
+  if ($("cta")) $("cta").addEventListener("click", (e) => {
     e.preventDefault();
     $("roadmap").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
     $("roadmap").focus({ preventScroll: true });

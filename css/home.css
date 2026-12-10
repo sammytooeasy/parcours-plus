@@ -1,0 +1,63 @@
+/* Parcours+ home: the product is the landing page. */
+[hidden] { display: none !important; }
+html, body { overflow-x: clip; }
+
+.home { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr); gap: 64px; align-items: center;
+  min-height: calc(100vh - 57px); padding: 48px 0 56px; }
+.home__title { font-size: clamp(40px, 5.6vw, 72px); font-weight: 700; letter-spacing: -0.045em; line-height: 1; max-width: 12ch; text-wrap: balance; }
+.home__lead { font-size: clamp(17px, 1.4vw, 19.5px); line-height: 1.6; color: var(--ink-2); max-width: 33em; margin-top: 24px; }
+.home__fine { font-size: 13.5px; color: var(--muted); margin-top: 20px; }
+
+.start { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px;
+  box-shadow: 0 1px 2px rgba(23, 32, 51, .04), 0 12px 40px rgba(23, 32, 51, .07); display: grid; gap: 10px; }
+.start .field { margin: 6px 0 0; font-size: 13.5px; font-weight: 600; }
+.start__select { width: 100%; font: inherit; font-size: 16px; padding: 11px 12px; border: 1px solid var(--line-strong); border-radius: 10px; background: #fff; color: var(--ink); }
+.start__select:focus-visible { outline: none; box-shadow: var(--focus); border-color: var(--accent); }
+.drop { position: relative; display: grid; gap: 2px; padding: 16px; border: 1.5px dashed var(--line-strong); border-radius: 10px; cursor: pointer; transition: border-color .15s, background .15s; }
+.drop:hover, .drop:focus-within { border-color: var(--accent); background: var(--accent-soft); }
+.drop input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
+.drop__main { font-weight: 600; font-size: 15px; overflow-wrap: anywhere; }
+.drop__sub { font-size: 13px; color: var(--muted); }
+.extract { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13.5px; background: var(--surface-2); }
+.extract__head { display: flex; justify-content: space-between; gap: 8px; }
+.extract__head span { color: var(--muted); }
+.extract ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 16px; }
+.extract li { display: flex; justify-content: space-between; gap: 8px; padding: 2px 0; }
+.extract li b { font-variant-numeric: tabular-nums; }
+.extract__note { color: var(--muted); font-size: 12.5px; margin-top: 8px; }
+.start__error { color: var(--danger); font-size: 14px; min-height: 0; }
+.start__error:empty { display: none; }
+.btn--block { width: 100%; justify-content: center; }
+.start .btn--primary { margin-top: 4px; }
+.start__note { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+
+/* Results */
+.summary { display: flex; flex-wrap: wrap; align-items: stretch; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); margin: 8px 0 20px; scroll-margin-top: 72px; }
+.summary__item { padding: 14px 20px; border-right: 1px solid var(--line); display: grid; gap: 2px; }
+.summary__item span { font-size: 12.5px; color: var(--muted); }
+.summary__item strong { font-size: 15.5px; font-weight: 600; }
+.summary__item--school strong { font-size: 17px; }
+.summary__edit { margin-left: auto; align-self: center; padding: 0 20px; font-size: 14px; font-weight: 600; color: var(--accent-ink); }
+.step--hero { border-color: var(--ink); }
+.step--hero h3 { font-size: 24px; letter-spacing: -0.02em; }
+.sim__dream { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 6px; animation: dream-in .8s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes dream-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+#details { scroll-margin-top: 72px; }
+
+@media (max-width: 900px) {
+  .home { grid-template-columns: minmax(0, 1fr); gap: 32px; min-height: 0; padding: 32px 0 40px; }
+}
+@media (max-width: 640px) {
+  .summary__item { flex: 1 1 50%; border-right: 0; border-bottom: 1px solid var(--line); }
+  .summary__edit { padding: 12px 20px; margin-left: 0; }
+  .extract ul { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .sim__dream { animation: none; } }
+@media (max-width: 640px) {
+  .home { padding: 20px 0 32px; gap: 20px; }
+  .home__title { font-size: 36px; }
+  .home__lead { font-size: 16px; margin-top: 14px; }
+  .home__fine { margin-top: 10px; }
+  .start { padding: 18px; gap: 8px; }
+  .drop { padding: 12px; }
+}
