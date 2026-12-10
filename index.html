@@ -19,6 +19,7 @@
   <div class="topbar__inner">
     <a class="wordmark" href="#top" aria-label="Parcours+ home">Parcours<span aria-hidden="true">+</span></a>
     <div class="topbar__right">
+      <button type="button" class="link-btn" id="pricing-btn" aria-haspopup="dialog">Pricing</button>
       <p class="conn" id="conn" role="status" aria-live="polite"><span class="conn__dot" aria-hidden="true"></span><span id="conn-text">Connecting…</span></p>
       <div class="account">
         <button type="button" class="btn btn--ghost btn--sm" id="account-btn" aria-expanded="false" aria-controls="account-panel">Sign in</button>
@@ -46,28 +47,44 @@
 
 <main id="top">
   <section class="home" aria-labelledby="hero-title">
-    <div class="home__copy">
-      <h1 id="hero-title" class="home__title">One rejection shouldn't decide your future.</h1>
-      <p class="home__lead">Students with well-connected families often know the routes nobody else hears about: parallel admissions, preparatory classes, studying abroad. Parcours+ shows every student the documented pathways to their dream school, including the ones that remain after a rejection.</p>
-      <p class="home__fine">Independent. Not affiliated with Parcoursup or the French government. Never a guarantee of admission.</p>
+    <div class="sky" id="sky" aria-hidden="true"></div>
+    <div class="marks" id="marks" aria-hidden="true"></div>
+    <div class="home__inner" id="hero-center">
+      <h1 id="hero-title" class="home__title">Rethinking French Higher Education.</h1>
+      <div class="home__copy">
+        <p>Parcoursup is France's national higher education admissions platform. Yet its selection processes can leave even outstanding students without their desired offer.</p>
+        <p>Students from privileged academic networks, particularly in Paris, often know alternative admission pathways that others never discover. <strong>We're closing this information gap.</strong></p>
+      </div>
+      <p class="home__solution">Upload your school report. Discover alternative admissions. Build a personalised roadmap to your dream institution.</p>
+      <form class="start" id="start" novalidate aria-label="Build your roadmap">
+        <div class="start__row">
+          <div class="start__field">
+            <label class="field" for="start-school">Dream institution</label>
+            <input id="start-school" class="start__input" list="inst-list" autocomplete="off" spellcheck="false" placeholder="Search a school or university" value="HEC Paris" aria-describedby="start-school-hint">
+            <datalist id="inst-list"></datalist>
+            <span class="start__hint" id="start-school-hint">Roadmap available</span>
+          </div>
+          <div class="start__field">
+            <span class="field" id="start-report-label">School report</span>
+            <label class="drop" for="start-file" id="drop">
+              <input type="file" id="start-file" accept=".txt,.pdf,text/plain,application/pdf" aria-labelledby="start-report-label" aria-describedby="drop-sub">
+              <span class="drop__main" id="drop-main">Upload PDF or text</span>
+              <span class="drop__sub" id="drop-sub">Read on this device only. Never uploaded or stored.</span>
+            </label>
+          </div>
+        </div>
+        <div class="extract" id="extract" hidden aria-live="polite"></div>
+        <p class="start__error" id="start-error" role="alert"></p>
+        <div class="start__actions">
+          <button type="submit" class="btn btn--primary btn--lg" id="start-go">Generate my roadmap</button>
+          <button type="button" class="btn btn--ghost btn--lg" id="start-demo">Try an instant demo</button>
+        </div>
+        <p class="start__note">No sign-up needed. The demo uses a synthetic report. Grades are read by transparent rules, not an AI model, and you confirm every one. Never a guarantee of admission.</p>
+      </form>
     </div>
-    <form class="start" id="start" novalidate aria-labelledby="start-title">
-      <h2 id="start-title" class="sr-only">Start your roadmap</h2>
-      <label class="field" for="start-school">Dream school</label>
-      <select id="start-school" class="start__select"></select>
-      <span class="field" id="start-report-label">School report</span>
-      <label class="drop" for="start-file" id="drop">
-        <input type="file" id="start-file" accept=".txt,.pdf,text/plain,application/pdf" aria-describedby="start-privacy">
-        <span class="drop__main" id="drop-main">Upload your report (PDF or text)</span>
-        <span class="drop__sub">Read on this device only. Nothing is uploaded or stored.</span>
-      </label>
-      <div class="extract" id="extract" hidden aria-live="polite"></div>
-      <p class="start__error" id="start-error" role="alert"></p>
-      <button type="submit" class="btn btn--primary btn--lg btn--block" id="start-go">Generate my roadmap</button>
-      <button type="button" class="btn btn--ghost btn--lg btn--block" id="start-demo">Try an instant demo</button>
-      <p class="start__note" id="start-privacy">The demo uses a synthetic report. Grades are read by transparent rules, not an AI model, and you can correct every one.</p>
-    </form>
   </section>
+
+  <section class="undoc" id="undoc" hidden aria-live="polite"></section>
 
   <section id="roadmap" class="workspace" aria-labelledby="roadmap-title" tabindex="-1">
     <div class="section-head">
@@ -218,6 +235,16 @@
   </section>
 </main>
 
+<dialog class="pricing" id="pricing" aria-labelledby="pricing-title">
+  <form method="dialog" class="pricing__close"><button class="btn btn--ghost btn--sm" aria-label="Close pricing">Close</button></form>
+  <h2 id="pricing-title">Proposed pricing</h2>
+  <p class="muted">Planned business model. Not yet available, and no payments are taken. Essential guidance and alternative pathways stay free.</p>
+  <div class="tiers">
+    <div class="tier-c"><h3>Student Free</h3><p class="tier-c__price">€0 <span>forever</span></p><ul><li>Roadmap and Academic GPS</li><li>Alternative pathways and safety net</li><li>Official sources for every step</li></ul></div>
+    <div class="tier-c"><h3>Student Plus</h3><p class="tier-c__price">€4.99 <span>per month · planned</span></p><ul><li>Everything in Free</li><li>Deadline reminders (planned)</li><li>Shared roadmap with an adviser</li></ul></div>
+    <div class="tier-c"><h3>Institutions</h3><p class="tier-c__price">from €99 <span>per month · planned</span></p><ul><li>Adviser workspaces for schools</li><li>Cohort overview (planned)</li><li>Supabase-secured student data</li></ul></div>
+  </div>
+</dialog>
 <footer class="footer">
   <p id="source-note" class="small"></p>
   <p class="small">Parcours+ is an independent project. It is not affiliated with, endorsed by or connected to Parcoursup, the French Ministry of Higher Education or any government body.</p>
