@@ -124,6 +124,8 @@
     generateVerified("com", "HEC Paris", reportText);
   });
 
+  $("quick-demo").addEventListener("click", () => $("start-demo").click());
+
   /* ---------- Summary bar ---------- */
   function renderSummary() {
     const school = document.querySelector("#school-cards [aria-pressed='true']");
