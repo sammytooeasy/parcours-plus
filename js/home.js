@@ -173,7 +173,7 @@
     ["HEC Paris", "business"], ["ESSEC", "business"], ["ESCP", "business"], ["EDHEC", "business"], ["emlyon", "business"], ["IÉSEG", "business"],
     ["École polytechnique", "engineering"], ["CentraleSupélec", "engineering"], ["MINES Paris", "engineering"], ["École des Ponts", "engineering"], ["INSA Lyon", "engineering"],
     ["Université Paris-Saclay", "university"], ["Sorbonne Université", "university"], ["Université Paris Cité", "university"], ["Paris Dauphine-PSL", "university"],
-    ["Université Paris-Panthéon-Assas · Law", "university"], ["UPEC", "university"], ["ENS-PSL", "research"], ["ENS de Lyon", "research"], ["ENS Paris-Saclay", "research"],
+    ["Université Paris-Panthéon-Assas · Law", "university"], ["UPEC", "university"], ["ENS-PSL", "research"], ["ENS de Lyon", "research"], ["ENS Paris-Saclay", "research"], ["INSA Toulouse", "engineering"],
     ["Sciences Po", "politics"], ["Sciences Po Lyon", "politics"], ["Medicine · PASS & LAS", "health"], ["Pharmacy", "health"], ["Nursing · IFSI", "health"],
     ["Maths & computer science", "maths"], ["Beaux-Arts de Paris", "arts"], ["Arts & design", "arts"], ["ENSA Paris-Belleville · Architecture", "architecture"],
     ["Vet school · ENVA", "veterinary"], ["CPGE preparatory classes", "prep"], ["BUT · IUT", "vocational"], ["BTS", "vocational"], ["Apprenticeships", "vocational"]
