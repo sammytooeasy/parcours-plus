@@ -16,7 +16,7 @@
 
   const norm = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const city = d => String(d.ville_etab ?? "").replace(/\s+\d+(er|e|ème)\s+Arrondissement/i, "").trim();
-  // Published bands are rounded and can sum to 101 %; cap so we never display more than 100 %.
+  // Published bands are rounded and can sum to 101%; cap so we never display more than 100%.
   const strength = d => Math.min(100, (d.pct_b || 0) + (d.pct_tb || 0) + (d.pct_tbf || 0));
 
   const E = {
@@ -90,7 +90,7 @@
     { key: "ch-epfl", c: "ch", fr: true, d: ["ing"], date: null, title: "EPFL", info: "Deadline, requirements and number of places for 2027: to be verified.", url: "https://www.epfl.ch/education/admission/" },
     { key: "qc-udem", c: "qc", fr: true, d: ALL, date: "2027-02-01", title: "Université de Montréal: bachelor's degrees (baccalauréats)", info: "Preferential fees for French students, two to three times cheaper than for other international students. Other universities set their own dates.", url: "https://admission.umontreal.ca/admission/vous-etes/etudiant-international/france/" },
     { key: "be-open", c: "be", fr: true, d: ALL, date: null, title: "Wallonia-Brussels Federation: courses without quotas", info: "Each institution sets its own date, sometimes well before 30 September. Apply early for recognition (equivalence) of your diploma too. Cost: to be verified.", url: "https://www.bruxelles-j.be/etudier-se-former/enseignement-superieur/inscription-dans-lenseignement-superieur/" },
-    { key: "be-health", c: "be", fr: true, d: ["sante"], date: null, title: "Health: courses with a non-resident quota", info: "Medicine and dentistry: entrance exam, 15 % non-residents. Physiotherapy, speech therapy, veterinary science: access also limited. 2027 dates: to be verified.", url: "https://www.enseignement.be/parcours-dapprentissage/enseignement-superieur/inscription/conditions-dacces-specifiques" }
+    { key: "be-health", c: "be", fr: true, d: ["sante"], date: null, title: "Health: courses with a non-resident quota", info: "Medicine and dentistry: entrance exam, 15% non-residents. Physiotherapy, speech therapy, veterinary science: access also limited. 2027 dates: to be verified.", url: "https://www.enseignement.be/parcours-dapprentissage/enseignement-superieur/inscription/conditions-dacces-specifiques" }
   ];
   function abroadList({ countries = Object.keys(COUNTRIES), domain = "", frenchOnly = false, today = new Date() } = {}) {
     const t = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
@@ -276,7 +276,7 @@
     ambitious: { label: "Ambitious", desc: "Most admitted students had stronger bac honours than your average suggests, or the access rate is low." },
     aligned: { label: "Profile-aligned", desc: "Your average sits within the range of recently admitted students." },
     "lower-risk": { label: "Lower-risk", desc: "Your average sits above most admitted students and the access rate is high." },
-    "last-resort": { label: "Last resort", desc: "Non-selective licence with an access rate of 90 % or more. Applicants from the local académie (education region) have priority." }
+    "last-resort": { label: "Last resort", desc: "Non-selective licence with an access rate of 90% or more. Applicants from the local académie (education region) have priority." }
   };
   const TIER_OF = { A: "ambitious", C: "aligned", S: "lower-risk" };
 
@@ -299,13 +299,13 @@
   }
   function reasons(d, tier, avg, places) {
     const out = [];
-    if (tier === "last-resort") out.push("Non-selective licence (access rate of 90 % or more)");
-    out.push(d.taux_acces_ens == null ? "Access rate not published" : `Access rate ${d.taux_acces_ens} % in 2025`);
+    if (tier === "last-resort") out.push("Non-selective licence (access rate of 90% or more)");
+    out.push(d.taux_acces_ens == null ? "Access rate not published" : `Access rate ${d.taux_acces_ens}% in 2025`);
     const p = position(d, avg);
     if (p === null) out.push(avg == null ? "Add your average to compare with admitted students" : "Bac honours of admitted students not published");
     else if (p >= .6) out.push("Your average sits above most admitted students' bac honours band");
     else if (p >= .3) out.push("Your average sits within the admitted students' bac honours range");
-    else out.push(`${Math.round(strength(d))} % of admitted students had a 'Bien' honours or better`);
+    else out.push(`${Math.round(strength(d))}% of admitted students had a 'Bien' honours or better`);
     if ((places || []).some(k => E.PLACES.has(k)) && inPlaces(d, places)) out.push("Matches your chosen location");
     return out.slice(0, 3);
   }
@@ -369,7 +369,7 @@
         { title: "Other schools", items: [it(ing ? "Best school obtained via the same concours" : "Best school obtained via the same concours", `Other schools reachable the same way: ${others.join(", ")}.`)] },
         { title: "University degrees", items: [
           it(ing ? "Licence in maths, physics, computer science or engineering science" : "Licence in economics or management", "Three-year university bachelor's degree, then a master's degree.", OPEN_DATA.url),
-          it("Non-selective licence as a last resort", "Licences with an access rate of 90 % or more. Applicants from the local académie have priority.", OPEN_DATA.url)
+          it("Non-selective licence as a last resort", "Licences with an access rate of 90% or more. Applicants from the local académie have priority.", OPEN_DATA.url)
         ] },
         { title: "Parallel admissions", items: ing
           ? [it("GEI-UNIV", GEI[school] ? `${school}: ${GEI[school]}` : `Criteria: ${TBV}.`, GEI_NOTICE.url, !!GEI[school])]
