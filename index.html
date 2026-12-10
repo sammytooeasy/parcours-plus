@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parcours+ — ton chemin vers l'école de tes rêves</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#17201c;--mute:#5d6a63;--acc:#0f6b4f;--line:#dcd8ce;--s:#1d7a46;--c:#b06a00;--a:#b3362c}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:900px;margin:auto;padding:24px 16px 60px}
+h1{font-size:clamp(28px,6vw,46px);line-height:1.05;margin:8px 0}
+h2{margin:32px 0 10px;font-size:22px}
+.mute{color:var(--mute);font-size:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+label{font-weight:600;font-size:14px;display:block}
+select,input{width:100%;padding:10px;margin-top:4px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+button{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;margin-top:14px}
+button:disabled{opacity:.5}
+.step{border-left:4px solid var(--acc);padding:2px 0 10px 14px;margin-left:4px}
+.step b{display:block}
+.v{display:flex;gap:10px;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.v:last-child{border:0}
+.tag{font-size:12px;font-weight:700;border:1px solid;border-radius:99px;padding:1px 8px;white-space:nowrap;height:fit-content}
+.S{color:var(--s)}.C{color:var(--c)}.A{color:var(--a)}
+#map{height:360px;border-radius:14px;margin-top:12px}
+.chip{background:#e4efe9;color:var(--ink);font-weight:600;font-size:14px;padding:6px 12px;border-radius:99px;margin:8px 6px 0 0}
+.checks{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0 12px}.checks label{font-weight:400}.checks input,label input[type=checkbox]{width:auto;margin:0 6px 0 0}
+button.alt{background:#fff;color:var(--acc);border:1px solid var(--acc)}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<p class="mute">Parcours+ (version d'essai) · site indépendant, sans lien avec Parcoursup ni avec l'État</p>
+<h1>Choisis ton école de rêve.<br>On remonte le chemin.</h1>
+
+<p><a href="#abroad">Tu vises l'étranger ? Voir les échéances ↓</a></p>
+
+<form class="box" id="f">
+  <div class="grid">
+    <label>Domaine
+      <select id="domain"><option value="com">École de commerce</option><option value="ing">École d'ingénieurs</option></select></label>
+    <label>École de rêve
+      <select id="school"><option>HEC Paris</option><option>ESSEC</option><option>ESCP</option><option>EDHEC</option><option>emlyon</option></select></label>
+    <label>Moyenne générale (/20)
+      <input id="avg" type="number" min="0" max="20" step="0.1" value="14" required></label>
+    <label>Moyenne en maths (/20)
+      <input id="maths" type="number" min="0" max="20" step="0.1" value="13" required></label>
+    <label>Par quelle voie ?
+      <select id="path_type"></select></label>
+    <label>Tu habites où ? (facultatif)
+      <input id="home" list="cities" placeholder="Ta ville" autocomplete="off"></label>
+  </div>
+  <label style="margin-top:12px">Où veux-tu étudier ? Ajoute autant de lieux que tu veux
+    <input id="place" list="places" placeholder="Ville, département ou région" autocomplete="off"></label>
+  <div id="chips"></div>
+  <div class="mute">Aucun lieu choisi = toute la France.</div>
+  <datalist id="places"></datalist><datalist id="cities"></datalist>
+  <button id="go" disabled>Chargement des données…</button>
+</form>
+
+<div id="out" hidden>
+  <h2>Ton chemin</h2>
+  <div class="box" id="path"></div>
+  <h2>Ton portefeuille de vœux</h2>
+  <p class="mute" id="scope"></p>
+  <p class="mute">10 vœux maximum, non classés. Certaines formations se regroupent en vœux multiples : vérifie le compte sur Parcoursup.</p>
+  <div class="box" id="wishes"></div>
+  <button type="button" id="copy">Copier mon chemin</button>
+  <div id="map"></div>
+  <h2>Les pépites</h2>
+  <p class="mute">Au moins la moitié des admis ont eu mention Bien ou mieux, et le taux d'accès est de 50 % ou plus. Cela mesure l'entrée, pas les débouchés.</p>
+  <div class="box" id="gems"></div>
+</div>
+
+<h2 id="abroad">Études à l'étranger · rentrée 2027</h2>
+<div class="box">
+  <b>Pays</b><div class="checks" id="countries"></div>
+  <div class="grid">
+    <label>Domaine
+      <select id="adomain"><option value="">Tous</option><option value="com">Commerce, économie</option><option value="ing">Ingénieur, sciences</option><option value="sante">Santé</option><option value="droit">Droit</option></select></label>
+    <label style="align-self:end"><input type="checkbox" id="french">Cours en français seulement</label>
+  </div>
+  <div id="deadlines"></div>
+  <p class="mute">Relevé le 10/12/2026. Vérifie toujours sur la page liée avant d'agir. Les montants ne couvrent ni le logement ni la vie sur place.</p>
+</div>
+
+<h2>Toutes les licences de France</h2>
+<p class="mute" id="stats">Chargement…</p>
+<div class="box">
+  <div class="grid">
+    <label>Recherche
+      <input id="q" type="search" placeholder="droit, psycho, Nanterre…"></label>
+    <label>Trier par
+      <select id="sort"><option value="name">Université</option><option value="open">Taux d'accès (plus accessible)</option><option value="hard">Taux d'accès (plus sélectif)</option><option value="near">Distance de chez toi</option></select></label>
+  </div>
+  <p class="mute" id="count"></p>
+  <div id="list"></div>
+  <button type="button" class="alt" id="more" hidden>Voir plus</button>
+  <button type="button" class="alt" id="csv" disabled>Télécharger la base (CSV)</button>
+</div>
+
+<p class="mute" style="margin-top:28px">Source : open data Parcoursup, session 2025 (ministère de l'Enseignement supérieur, Licence Ouverte). Le repère « sécurité / cible / ambitieux » compare ta moyenne aux mentions au bac des admis. Les critères GEI-UNIV viennent de la <a href="https://www.geiuniv.com/wp-content/uploads/2026/02/Notice-GEI-UNIV-2026-V4.pdf" target="_blank" rel="noopener">notice 2026</a> et peuvent changer. Ce n'est <b>pas une probabilité d'admission</b> : les formations regardent aussi tes appréciations, tes spécialités et ta lettre. Dans les licences non sélectives, les candidats de l'académie sont prioritaires.</p>
+</main>
+<script>
+const API="https://data.enseignementsup-recherche.gouv.fr/api/explore/v2.1/catalog/datasets/fr-esr-parcoursup/exports/json";
+const QUERY={
+ select:"fili,fil_lib_voe_acc,g_ea_lib_vx,ville_etab,dep,dep_lib,region_etab_aff,capa_fin,taux_acces_ens,pct_sansmention,pct_ab,pct_b,pct_tb,pct_tbf,lien_form_psup,g_olocalisation_des_formations,cod_aff_form,detail_forma",
+ where:'form_lib_voe_acc="Classe préparatoire économique et commerciale" or form_lib_voe_acc="Classe préparatoire scientifique" or fil_lib_voe_acc="Formation d\'ingénieur Bac + 5" or fili="Licence" or fili="Licence_Las" or fili="PASS"'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const city=d=>String(d.ville_etab??"").replace(/\s+\d+(er|e|ème)\s+Arrondissement/i,"").trim();
+let DATA=[],LIC=[],map,layer,summary="",shown=30;
+const PLACES=new Map(),CITIES=new Map(),chosen=new Set();
+
+// Études à l'étranger : dates relevées le 10/12/2026. date:null = pas de date confirmée.
+const ALL=["com","ing","sante","droit"];
+const COUNTRIES={uk:"Royaume-Uni",nl:"Pays-Bas",be:"Belgique",ch:"Suisse",qc:"Québec"};
+const ABROAD=[
+ {c:"uk",fr:false,d:ALL,date:"2027-01-13",title:"UCAS : la plupart des cursus",info:"À envoyer avant 18 h, heure britannique. Pour un Français, tarif international en général : vérifie le prix sur la page du cursus. Prévois aussi le visa étudiant.",url:"https://www.ucas.com/advisers/help-and-training/toolkits/2027-cycle-toolkit"},
+ {c:"uk",fr:false,d:["com","ing","sante","droit"],date:"2026-10-15",title:"Oxford, Cambridge, médecine, dentaire, vétérinaire",info:"Échéance de la rentrée 2027 déjà passée.",url:"https://imperial.ac.uk/study/apply/undergraduate/process/deadlines/"},
+ {c:"nl",fr:false,d:ALL,date:"2027-01-15",title:"Studielink : cursus à places limitées (numerus fixus)",info:"2 cursus de ce type au maximum. Droits 2027-28 pour un étudiant de l'UE : 2 771 € par an.",url:"https://vu.nl/en/education/more-about/how-do-i-apply-for-a-degree-programme-that-uses-a-selection-procedure-numerus-fixus"},
+ {c:"nl",fr:false,d:ALL,date:"2027-05-01",title:"Studielink : autres bachelors (souvent)",info:"La date dépend de l'université et du cursus. Droits UE 2027-28 : 2 771 € par an.",url:"https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/application-deadlines/bachelor-application-deadlines"},
+ {c:"ch",fr:true,d:["com","droit"],date:"2027-04-30",title:"Université de Lausanne (dont HEC Lausanne)",info:"Bachelors. CHF 580 par semestre. Conditions de notes à vérifier selon ton bac.",url:"https://www.unil.ch/unil/fr/home/menuinst/etudier/bachelors/management.html"},
+ {c:"ch",fr:true,d:["ing"],date:null,title:"EPFL",info:"Date limite, conditions et nombre de places pour 2027 à vérifier.",url:"https://www.epfl.ch/education/admission/"},
+ {c:"qc",fr:true,d:ALL,date:"2027-02-01",title:"Université de Montréal : baccalauréats",info:"Tarif préférentiel pour les Français, deux à trois fois moins cher que pour les autres étudiants étrangers. Les autres universités ont leurs propres dates.",url:"https://admission.umontreal.ca/admission/vous-etes/etudiant-international/france/"},
+ {c:"be",fr:true,d:ALL,date:null,title:"Fédération Wallonie-Bruxelles : cursus sans quota",info:"Chaque établissement fixe sa date, parfois bien avant le 30 septembre. Demande aussi l'équivalence de ton diplôme tôt. Coût à vérifier.",url:"https://www.bruxelles-j.be/etudier-se-former/enseignement-superieur/inscription-dans-lenseignement-superieur/"},
+ {c:"be",fr:true,d:["sante"],date:null,title:"Santé : filières avec quota de non-résidents",info:"Médecine et dentaire : concours, 15 % de non-résidents. Kiné, logopédie, vétérinaire : accès limité aussi. Dates 2027 à vérifier.",url:"https://www.enseignement.be/parcours-dapprentissage/enseignement-superieur/inscription/conditions-dacces-specifiques"}
+];
+$("countries").innerHTML=Object.entries(COUNTRIES).map(([k,n])=>`<label><input type="checkbox" value="${k}" checked>${n}</label>`).join("");
+function abroad(today=new Date()){
+  const on=[...document.querySelectorAll("#countries input:checked")].map(i=>i.value),dom=$("adomain").value,fr=$("french").checked;
+  const t=Date.UTC(today.getFullYear(),today.getMonth(),today.getDate());
+  const days=x=>x.date?Math.round((Date.parse(x.date)-t)/864e5):null;
+  // À venir par date, puis dates à vérifier, puis dates passées.
+  const key=x=>{const n=days(x);return n===null?1e5:n<0?2e5:n};
+  const list=ABROAD.filter(x=>on.includes(x.c)&&(!dom||x.d.includes(dom))&&(!fr||x.fr)).sort((a,b)=>key(a)-key(b));
+  $("deadlines").innerHTML=list.map(x=>{
+    const n=days(x),when=x.date?x.date.split("-").reverse().join("/"):"à vérifier";
+    const tag=n===null?["C","À vérifier"]:n<0?["A","Passée"]:[n<=45?"A":"S",n?`J-${n}`:"Aujourd'hui"];
+    return `<div class="v"><div><b>${when} · ${COUNTRIES[x.c]}</b><br>${esc(x.title)}<div class="mute">${esc(x.info)} <a href="${esc(x.url)}" target="_blank" rel="noopener">source</a></div></div><span class="tag ${tag[0]}">${tag[1]}</span></div>`;
+  }).join("")||'<p class="mute">Aucune échéance avec ces choix.</p>';
+}
+["countries","adomain","french"].forEach(id=>$(id).addEventListener("change",()=>abroad()));
+abroad();
+
+async function load(){
+  try{
+    const r=await fetch(API+"?"+new URLSearchParams(QUERY));
+    if(!r.ok) throw new Error(r.status);
+    DATA=await r.json();
+    LIC=DATA.filter(d=>["Licence","Licence_Las","PASS"].includes(d.fili));
+    const pos={};
+    DATA.forEach(d=>{
+      PLACES.set(`${city(d)} (ville)`,x=>city(x)===city(d));
+      PLACES.set(`${d.dep_lib} (département ${d.dep})`,x=>x.dep===d.dep);
+      PLACES.set(`${d.region_etab_aff} (région)`,x=>x.region_etab_aff===d.region_etab_aff);
+      const g=d.g_olocalisation_des_formations;
+      if(g)(pos[city(d)]??=[]).push(g);
+    });
+    Object.entries(pos).forEach(([n,a])=>CITIES.set(n,{lat:a.reduce((t,g)=>t+g.lat,0)/a.length,lon:a.reduce((t,g)=>t+g.lon,0)/a.length}));
+    const fill=(id,keys)=>[...keys].sort((a,b)=>a.localeCompare(b,"fr")).forEach(k=>$(id).append(new Option(k)));
+    fill("places",PLACES.keys());fill("cities",CITIES.keys());
+    $("stats").textContent=`${LIC.length} formations (licences, LAS et PASS) dans ${new Set(LIC.map(d=>d.g_ea_lib_vx)).size} établissements, universités et autres.`;
+    $("go").disabled=false;$("go").textContent="Voir mon chemin";$("csv").disabled=false;
+    explore();
+  }catch(e){
+    $("go").textContent="Données indisponibles — recharge la page";
+    $("stats").textContent="La base n'a pas pu être chargée.";
+  }
+}
+
+// Union des lieux choisis ; aucun lieu = toute la France.
+const inPlaces=d=>!chosen.size||[...chosen].some(k=>PLACES.get(k)(d));
+function distance(d){
+  const h=CITIES.get($("home").value),g=d.g_olocalisation_des_formations;
+  if(!h||!g) return null;
+  const R=Math.PI/180,a=Math.sin((g.lat-h.lat)*R/2)**2+Math.cos(h.lat*R)*Math.cos(g.lat*R)*Math.sin((g.lon-h.lon)*R/2)**2;
+  return Math.round(12742*Math.asin(Math.sqrt(a)));
+}
+function drawChips(){
+  $("chips").innerHTML=[...chosen].map(k=>`<button type="button" class="chip" data-k="${esc(k)}" aria-label="Retirer ${esc(k)}">${esc(k)} ✕</button>`).join("");
+}
+function changed(){
+  shown=30;explore();
+  if(!$("out").hidden) render();
+}
+$("place").addEventListener("input",e=>{
+  if(!PLACES.has(e.target.value)) return;
+  chosen.add(e.target.value);e.target.value="";drawChips();changed();
+});
+$("chips").addEventListener("click",e=>{
+  const k=e.target.dataset.k;if(!k) return;
+  chosen.delete(k);drawChips();changed();
+});
+$("home").addEventListener("change",changed);
+
+function matches(){
+  const words=norm($("q").value).split(/\s+/).filter(Boolean);
+  const list=LIC.filter(d=>inPlaces(d)&&words.every(w=>norm(`${d.fil_lib_voe_acc} ${d.detail_forma||""} ${d.g_ea_lib_vx} ${d.ville_etab}`).includes(w)));
+  const sort=$("sort").value,name=(a,b)=>a.g_ea_lib_vx.localeCompare(b.g_ea_lib_vx,"fr")||a.fil_lib_voe_acc.localeCompare(b.fil_lib_voe_acc,"fr");
+  const by={open:d=>-(d.taux_acces_ens??-1),hard:d=>d.taux_acces_ens??999,near:d=>distance(d)??99999}[sort];
+  return list.sort((a,b)=>by?by(a)-by(b)||name(a,b):name(a,b));
+}
+function explore(){
+  const list=matches();
+  $("count").textContent=`${list.length} résultat(s)`+($("sort").value==="near"&&!CITIES.has($("home").value)?" · indique ta ville pour trier par distance":"");
+  $("list").innerHTML=list.slice(0,shown).map(d=>row(d)).join("");
+  $("more").hidden=list.length<=shown;
+}
+$("q").addEventListener("input",()=>{shown=30;explore()});
+$("sort").addEventListener("change",()=>{shown=30;explore()});
+$("more").onclick=()=>{shown+=30;explore()};
+$("csv").onclick=()=>{
+  const cols=["g_ea_lib_vx","ville_etab","dep","region_etab_aff","fili","fil_lib_voe_acc","detail_forma","capa_fin","taux_acces_ens","lien_form_psup"];
+  const cell=v=>`"${String(v??"").replace(/^[=+\-@]/,"'$&").replace(/"/g,'""')}"`;
+  const csv="\ufeff"+[cols.join(";"),...LIC.map(d=>cols.map(c=>cell(d[c])).join(";"))].join("\r\n");
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
+  a.download="licences-2025.csv";a.click();
+};
+
+// Part des admis situés sous ton niveau (+ la moitié de ta tranche), de 0 à 1.
+function position(d,avg){
+  const b=[d.pct_sansmention,d.pct_ab,d.pct_b,d.pct_tb,d.pct_tbf].map(x=>x||0);
+  const total=b.reduce((a,x)=>a+x,0);
+  if(!total) return null;
+  const i=avg<12?0:avg<14?1:avg<16?2:avg<18?3:4;
+  return (b.slice(0,i).reduce((a,x)=>a+x,0)+b[i]/2)/total;
+}
+function level(d,avg){
+  const p=position(d,avg),t=d.taux_acces_ens;
+  if(d.fili==="Licence"&&t>=90) return "S";
+  if(p===null) return "A";
+  if((p>=.6&&t>=40)||(p>=.35&&t>=85)) return "S";
+  if(p>=.3&&t>=15) return "C";
+  return "A";
+}
+const NAMES={S:"Sécurité",C:"Cible",A:"Ambitieux"};
+const strength=d=>(d.pct_b||0)+(d.pct_tb||0)+(d.pct_tbf||0);
+
+function row(d,lv){
+  const km=distance(d),info=[d.fil_lib_voe_acc+(d.detail_forma?` (${d.detail_forma})`:""),
+    d.taux_acces_ens==null?"taux d'accès non publié":`taux d'accès ${d.taux_acces_ens} %`,
+    `${Math.round(strength(d))} % d'admis avec mention B ou mieux`];
+  if(km!=null) info.push(`à ${km} km`);
+  return `<div class="v"><div><b>${esc(d.g_ea_lib_vx)}</b> · ${esc(d.ville_etab)}<div class="mute">${esc(info.join(" · "))} · <a href="${esc(d.lien_form_psup)}" target="_blank" rel="noopener">fiche officielle</a></div></div>${lv?`<span class="tag ${lv}">${NAMES[lv]}</span>`:""}</div>`;
+}
+
+// 3 ambitieux, 4 cibles, 3 sécurités ; les formations les plus fortes d'abord.
+function portfolio(list,avg){
+  const by={A:[],C:[],S:[]};
+  list.slice().sort((a,b)=>strength(b)-strength(a)).forEach(d=>by[level(d,avg)].push(d));
+  const out=[],used=new Set();
+  for(const [lv,n] of [["A",3],["C",4],["S",3]]){
+    let k=0;
+    for(const d of by[lv]){
+      const key=d.g_ea_lib_vx+d.ville_etab;
+      if(used.has(key)) continue;
+      used.add(key);out.push([d,lv]);
+      if(++k===n) break;
+    }
+  }
+  return out;
+}
+
+// Critères GEI-UNIV (entrée en L3), notice officielle 2026.
+const GEI={
+ "École polytechnique":"Bac de moins de 3 ans, licence en 3 ans, limite d'âge, aptitude physique. Épreuves écrites propres.",
+ "École des Ponts":"Moins de 22 ans, mention Bien chaque année.",
+ "MINES Paris":"Mention Bien ou Très bien chaque année.",
+ "ISAE-SUPAERO":"Mention Assez bien au minimum chaque année.",
+ "Télécom Paris":"Mention Assez bien en dernière année. Licence de mécanique refusée.",
+ "ENSAE Paris":"Mention Assez bien chaque année, et 14 de moyenne au moins une année.",
+ "ENSTA Paris":"Bac de moins de 3 ans, licence en 3 ans, limite d'âge, aptitude physique. Épreuves écrites propres.",
+ "MINES Saint-Étienne":"Mention Bien, ou premier tiers de la promo.",
+ "MINES Nancy":"Mention Bien au minimum chaque année.",
+ "IMT Atlantique":"Mention Assez bien au minimum.",
+ "ESPCI Paris":"Mention Bien, profil physique ou chimie.",
+ "Chimie ParisTech":"Mention Bien, profil à forte composante chimie.",
+ "SupOptique":"Mention Assez bien au minimum chaque année.",
+ "Arts et Métiers":"Licence en 3 ans. 2 candidatures maximum.",
+ "ESTP":"Licence en 3 ans. 2 candidatures maximum."
+};
+const SCHOOLS={com:["HEC Paris","ESSEC","ESCP","EDHEC","emlyon"],ing:Object.keys(GEI)};
+const PATHS={com:[["prepa","Prépa ECG"],["fac","Fac (licence)"]],ing:[["prepa","Prépa scientifique"],["ecole","École d'ingénieurs dès le bac"],["fac","Fac puis GEI-UNIV"]]};
+function setDomain(){
+  const k=$("domain").value;
+  $("school").replaceChildren(...SCHOOLS[k].map(x=>new Option(x)));
+  $("path_type").replaceChildren(...PATHS[k].map(([v,t])=>new Option(t,v)));
+}
+setDomain();
+$("domain").addEventListener("change",()=>{setDomain();$("out").hidden=true});
+
+function steps(domain,path,school){
+  if(domain==="ing"){
+    if(path==="prepa") return [
+      ["Bac+1 et bac+2 · Prépa scientifique","MPSI, PCSI, MP2I, PTSI ou BCPST selon tes spécialités."],
+      ["Fin de bac+2 · Concours",`Tu passes les concours qui mènent à ${school} et à d'autres écoles.`],
+      ["Plan B","Meilleure école obtenue, ou une 2e fois la 2e année (5/2)."]];
+    if(path==="ecole") return [
+      ["Terminale · Parcoursup","Écoles post-bac, souvent via un concours commun (Geipi Polytech, Puissance Alpha, Avenir, Advance)."],
+      ["Bac+1 à bac+5 · Diplôme d'ingénieur","Tu obtiens le diplôme de l'école où tu entres."],
+      ["Passerelle",`Vers ${school} : renseigne-toi sur ses admissions sur titre ou doubles diplômes.`]];
+    return [
+      ["L1 et L2 · Maths, physique, info ou SPI","Vise les mentions dès la L1 : plusieurs écoles les regardent chaque année."],
+      ["L3 · GEI-UNIV",`${school} : ${GEI[school]}`],
+      ["Écrits et oraux","QCM de maths-physique et de spécialités, puis oraux (sauf épreuves propres)."],
+      ["Plan B","Une autre des écoles GEI-UNIV, ou un master."]];
+  }
+  const ast=school==="HEC Paris"
+    ?"Admission sur titre : il faut un bac+3 (180 ECTS), entrée en M1."
+    :"Admission sur titre après un bac+3. Vérifie les conditions exactes sur le site de l'école.";
+  return path==="prepa"?[
+    ["Bac+1 et bac+2 · Prépa ECG","Deux ans. Prends l'option maths qui correspond à ton niveau réel."],
+    ["Fin de bac+2 · Concours",`Tu passes ${school} et d'autres écoles en même temps.`],
+    ["Plan B",`Pas ${school} ? Rejoins la meilleure école obtenue ou refais une 2e année (cube).`]
+  ]:[
+    ["L1 · Éco ou gestion","Vise le haut du classement dès le premier semestre."],
+    ["Point de contrôle (fin de L1)","Pas dans le haut de la promo ? Élargis tes écoles cibles tout de suite."],
+    ["L2","Anglais, test d'aptitude demandé par l'école, premier stage."],
+    ["L3 · Candidature",ast],
+    ["Plan B","Autres écoles en admission sur titre, ou master à l'université."]
+  ];
+}
+
+$("f").addEventListener("submit",e=>{
+  e.preventDefault();
+  render();
+  $("path").scrollIntoView({behavior:"smooth"});
+});
+
+function render(){
+  const domain=$("domain").value,path=$("path_type").value,school=$("school").value,avg=+$("avg").value,maths=+$("maths").value;
+  const pool=DATA.filter(d=>inPlaces(d)&&d.taux_acces_ens!=null);
+  const lic=pool.filter(d=>d.fili==="Licence"&&(domain==="com"
+    ?/[eé]conomie|gestion/i.test(d.fil_lib_voe_acc)&&!/^Administration/.test(d.fil_lib_voe_acc)
+    :/^(Mathématiques(?! et informatique appliquées)|Informatique|Physique|Sciences pour l'ing)/.test(d.fil_lib_voe_acc)));
+  const prepas=pool.filter(d=>d.fili==="CPGE"&&(domain==="com"
+    ?/^ECG/.test(d.fil_lib_voe_acc)&&(maths>=14||d.fil_lib_voe_acc.includes("appliquées"))
+    :/^(MPSI|PCSI|MP2I|PTSI|BCPST)/.test(d.fil_lib_voe_acc)));
+  const main=path==="prepa"?prepas:path==="ecole"?pool.filter(d=>d.fil_lib_voe_acc==="Formation d'ingénieur Bac + 5"):lic;
+  const picks=path==="fac"?portfolio(lic,avg)
+    :[...portfolio(main,avg).slice(0,8),...portfolio(lic,avg).filter(x=>x[1]==="S").slice(0,2)];
+  $("scope").textContent=(path==="fac"?"Ici : des licences "+(domain==="com"?"d'éco-gestion.":"scientifiques.")
+    :(path==="prepa"?"Ici : des prépas":"Ici : des écoles d'ingénieurs post-bac")+", plus des licences en sécurité.")
+    +(path==="ecole"?" Les concours communs regroupent plusieurs écoles et certaines ont des frais d'inscription.":"");
+
+  const st=steps(domain,path,school);
+  $("path").innerHTML=st.map(([t,x])=>`<div class="step"><b>${esc(t)}</b>${esc(x)}</div>`).join("");
+  $("wishes").innerHTML=picks.length?picks.map(([d,l])=>row(d,l)).join(""):"Aucune formation trouvée dans ces lieux.";
+  if(picks.length&&!picks.some(x=>x[1]==="S"))
+    $("wishes").insertAdjacentHTML("afterbegin",'<p class="A"><b>Aucun vœu de sécurité ici.</b> Ajoute des lieux avant de valider.</p>');
+
+  const gems=main.filter(d=>strength(d)>=50&&d.taux_acces_ens>=50).sort((a,b)=>strength(b)-strength(a)).slice(0,6);
+  $("gems").innerHTML=gems.length?gems.map(d=>row(d,level(d,avg))).join(""):"Aucune pépite avec ces critères.";
+
+  summary=`Mon chemin vers ${school}\n`+st.map(s=>"→ "+s[0]).join("\n")+"\n\nMes vœux :\n"+picks.map(([d,l])=>`- ${d.g_ea_lib_vx} (${d.ville_etab}) · ${NAMES[l]}`).join("\n");
+  $("out").hidden=false;
+  drawMap(picks);
+}
+
+function drawMap(picks){
+  if(!window.L){$("map").hidden=true;return}
+  if(!map){
+    map=L.map("map");
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap"}).addTo(map);
+    layer=L.featureGroup().addTo(map);
+  }
+  layer.clearLayers();
+  const col={S:"#1d7a46",C:"#b06a00",A:"#b3362c"};
+  picks.forEach(([d,l])=>{
+    const g=d.g_olocalisation_des_formations;
+    if(g) L.circleMarker([g.lat,g.lon],{radius:8,color:col[l],fillOpacity:.8}).bindPopup(esc(d.g_ea_lib_vx)).addTo(layer);
+  });
+  map.invalidateSize();
+  if(layer.getLayers().length) map.fitBounds(layer.getBounds().pad(.2),{maxZoom:11});
+  else map.setView([46.6,2.4],5);
+}
+
+$("copy").onclick=async()=>{
+  try{await navigator.clipboard.writeText(summary);$("copy").textContent="Copié ✓"}
+  catch(e){prompt("Copie ton chemin :",summary)}
+};
+load();
+</script>
+</body>
+</html>
