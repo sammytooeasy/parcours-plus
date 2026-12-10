@@ -7,9 +7,10 @@
 <meta name="description" content="Parcours+ is an independent higher-education route planner. Choose your dream school and discover every documented path that could take you there.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/landing.css">
 </head>
 <body>
 <a class="skip" href="#roadmap">Skip to the roadmap</a>
@@ -44,31 +45,111 @@
 </header>
 
 <main id="top">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero__copy">
-      <p class="eyebrow">Independent · not affiliated with Parcoursup</p>
-      <h1 id="hero-title">Your future deserves a Plan&nbsp;B.</h1>
-      <p class="lead">Choose your dream school. Discover every path that could take you there. Build an academic strategy that doesn't end with a rejection.</p>
-      <div class="hero__actions">
-        <a class="btn btn--primary btn--lg" href="#roadmap" id="cta">Build my roadmap
-          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="link-quiet" href="#abroad">Aiming abroad? See 2027 deadlines</a>
+  <section class="l-hero" aria-labelledby="hero-title">
+    <div class="l-wrap l-hero__grid">
+      <div class="l-hero__copy">
+        <p class="l-kicker">A smarter way to navigate higher education.</p>
+        <h1 id="hero-title" class="l-display">One rejection shouldn't decide your future.</h1>
+        <p class="l-lead">Even outstanding students can be rejected from their preferred universities. Parcours+ analyses your academic profile, builds your application strategy and reveals alternative pathways to your dream school.</p>
+        <div class="l-actions">
+          <a class="btn btn--primary btn--lg" href="#roadmap" id="cta">Build my roadmap</a>
+          <a class="btn btn--ghost btn--lg" href="#demo">Explore a live demo</a>
+        </div>
       </div>
-      <p class="hero__line">Talent is everywhere. Access to information should be too.</p>
+      <aside class="l-define" aria-labelledby="define-title">
+        <h2 id="define-title">What is Parcoursup?</h2>
+        <p>France's centralised platform for applying to higher education. Students submit their academic records and applications; each programme assesses and ranks its candidates, sometimes with algorithmic tools.</p>
+        <p>A strong record does not guarantee a place. And students who know the alternative routes have a real head start on those who don't.</p>
+        <p class="l-fine">Parcours+ is independent and not affiliated with Parcoursup or the French government.</p>
+      </aside>
     </div>
-    <div class="hero__art" aria-hidden="true">
-      <svg class="pathway" viewBox="0 0 420 300" role="presentation" focusable="false">
-        <path class="pw-line pw-a" pathLength="1" d="M60 150 C 130 150, 130 70, 200 70"/>
-        <path class="pw-line pw-a2" pathLength="1" d="M200 70 C 270 70, 290 150, 360 150"/>
-        <path class="pw-line pw-b" pathLength="1" d="M60 150 C 130 150, 130 230, 200 230"/>
-        <path class="pw-line pw-b2" pathLength="1" d="M200 230 C 270 230, 290 150, 360 150"/>
-        <g class="pw-cross"><circle cx="260" cy="92" r="13"/><path d="M254 86l12 12M266 86l-12 12"/></g>
-        <g class="pw-node"><circle cx="60" cy="150" r="9"/><text x="60" y="180">Today</text></g>
-        <g class="pw-node pw-mid"><circle cx="200" cy="70" r="7"/><text x="200" y="48">Prépa</text></g>
-        <g class="pw-node pw-mid pw-mid2"><circle cx="200" cy="230" r="7"/><text x="200" y="262">Licence</text></g>
-        <g class="pw-node pw-dream"><circle cx="360" cy="150" r="12"/><text x="360" y="184">Dream school</text></g>
-        <g class="pw-tag"><rect x="236" y="186" rx="10" width="132" height="22"/><text x="302" y="201">Alternative found</text></g>
-      </svg>
+  </section>
+
+  <section class="l-compare" aria-labelledby="compare-title">
+    <div class="l-wrap">
+      <h2 id="compare-title" class="l-h2">The same record can lead to a dead end, or to a plan.</h2>
+      <div class="cmp" id="cmp">
+        <div class="cmp__row cmp__row--old">
+          <h3>Traditional admissions</h3>
+          <ol class="cmp__line">
+            <li>Strong academic record</li>
+            <li>Preferred programme</li>
+            <li class="cmp__stop">Rejection</li>
+            <li class="cmp__fade">Uncertainty</li>
+          </ol>
+        </div>
+        <div class="cmp__row cmp__row--new">
+          <h3>With Parcours+</h3>
+          <ol class="cmp__line">
+            <li>Strong academic record</li>
+            <li>Personalised strategy</li>
+            <li class="cmp__split">Multiple pathways</li>
+            <li class="cmp__goal">Dream destination</li>
+          </ol>
+        </div>
+        <p class="l-fine">More routes to aim for, not a guarantee of admission.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="l-route" id="demo" aria-labelledby="route-title" tabindex="-1">
+    <div class="l-wrap">
+      <h2 id="route-title" class="l-statement">The route changes. The dream doesn't.</h2>
+      <p class="l-sub">Take HEC Paris. Two documented routes lead there. Reject the first one and watch Parcours+ find the other.</p>
+      <figure class="rmap">
+        <p class="rmap__hint" aria-hidden="true">Swipe to follow the route to HEC Paris.</p>
+        <div class="rmap__scroll" tabindex="0" role="region" aria-label="Route map to HEC Paris, scroll sideways on small screens">
+          <svg id="rmap" viewBox="0 0 960 360" role="img" aria-labelledby="rmap-desc"><desc id="rmap-desc">Two routes from the final year of lycée to HEC Paris: prépa ECG then the competitive exams, or a university licence then admission sur titre at bac+3.</desc></svg>
+        </div>
+        <figcaption class="rmap__bar">
+          <button type="button" class="btn btn--primary" id="l-reject">Simulate a rejection</button>
+          <button type="button" class="btn btn--ghost" id="l-reset" hidden>Start again</button>
+          <p class="rmap__status" id="l-status" role="status" aria-live="polite">Hypothetical simulation. Your current route is the prépa ECG.</p>
+        </figcaption>
+      </figure>
+      <p class="l-fine">Illustrative example. Programme data comes from the official Parcoursup open data (2025 session); durations appear only where documented. Always confirm admission conditions on the school's official admissions page.</p>
+    </div>
+  </section>
+
+  <section class="l-profile" aria-labelledby="profile-title">
+    <div class="l-wrap l-split">
+      <div>
+        <h2 id="profile-title" class="l-h2">Your report, read against real admissions data.</h2>
+        <p class="l-body">Parcours+ reads your grades and compares them with the bac honours of students admitted to thousands of programmes in 2025, using the official Parcoursup open data. Every recommendation shows the reason it appears.</p>
+        <p class="l-body l-honest">This is rules-based analysis, not an AI model: the same grades always give the same, explainable result, and you can correct any grade before it counts.</p>
+      </div>
+      <div class="l-demo2">
+        <div class="report" aria-label="Synthetic academic report">
+          <p class="report__head"><strong>Terminale report</strong><span>Synthetic example</span></p>
+          <table class="report__table" id="l-report"><caption class="sr-only">Grades out of 20</caption><tbody></tbody></table>
+          <p class="report__avg" id="l-avg"></p>
+        </div>
+        <div class="recs" aria-live="polite">
+          <p class="recs__head"><strong>Suggested for HEC Paris, via prépa ECG</strong></p>
+          <ul class="recs__list" id="l-recs"><li class="recs__loading">Reading the 2025 admissions data…</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="l-safety" aria-labelledby="safety-title">
+    <div class="l-wrap">
+      <h2 id="safety-title" class="l-h2">Prepare for the unexpected. Never abandon your ambition.</h2>
+      <p class="l-body l-narrow">A strong application list is diversified. Parcours+ builds yours across four levels, then shows what still leads to your goal if a door closes.</p>
+      <ol class="ladder" id="l-ladder"></ol>
+      <p class="l-body l-narrow">If every application fails, the Safety Net lists parallel admissions, a second prépa year, university master's degrees, reorientation and study abroad, each with its official source.</p>
+    </div>
+  </section>
+
+  <section class="l-asym" aria-labelledby="asym-title">
+    <div class="l-wrap">
+      <h2 id="asym-title" class="l-statement">Same talent. Different access to information.</h2>
+      <div class="asym">
+        <p>Two students with the same grades apply for the same school. One has family and teachers who mention prépa classes, admission sur titre and studying abroad. The other hears "rejected" and assumes the door has closed.</p>
+        <p>Parcours+ gives both of them the same map, built from public data and open to anyone.</p>
+      </div>
+      <p class="l-close">Talent is everywhere. Access to information should be too.</p>
+      <a class="btn btn--primary btn--lg" href="#roadmap" id="cta2">Build my roadmap</a>
     </div>
   </section>
 
@@ -234,5 +315,6 @@
 <script src="js/sync.js"></script>
 <script src="js/graph.js"></script>
 <script src="js/app.js"></script>
+<script src="js/landing.js"></script>
 </body>
 </html>
