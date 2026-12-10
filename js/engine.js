@@ -16,7 +16,8 @@
 
   const norm = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const city = d => String(d.ville_etab ?? "").replace(/\s+\d+(er|e|ème)\s+Arrondissement/i, "").trim();
-  const strength = d => (d.pct_b || 0) + (d.pct_tb || 0) + (d.pct_tbf || 0);
+  // Published bands are rounded and can sum to 101 %; cap so we never display more than 100 %.
+  const strength = d => Math.min(100, (d.pct_b || 0) + (d.pct_tb || 0) + (d.pct_tbf || 0));
 
   const E = {
     ready: false, DATA: [], LIC: [], PLACES: new Map(), CITIES: new Map(),
