@@ -55,6 +55,19 @@
   },
   {
    "aliases": [],
+   "city": "Cergy-Pontoise",
+   "country": "FR",
+   "id": "inst-concours-but-ensea",
+   "kind": "ecole_ingenieur",
+   "name": "Concours B.U.T. (ENSEA, ENS Paris-Saclay, ENSTA, ESTP, ECAM, ESEO, ESIEA, ICAM, ISAT)",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://concours.ensea.fr"
+  },
+  {
+   "aliases": [],
    "city": "France",
    "country": "FR",
    "id": "inst-concours-mines-telecom",
@@ -219,6 +232,7 @@
    "kind": "ens",
    "name": "ENS de Lyon",
    "origins": [
+    "discovery",
     "institutional"
    ],
    "uai": null,
@@ -385,6 +399,19 @@
   },
   {
    "aliases": [],
+   "city": "Gif-sur-Yvette / Lille / Lyon / Nantes / Marseille",
+   "country": "FR",
+   "id": "inst-groupe-centrale",
+   "kind": "ecole_ingenieur",
+   "name": "Groupe des Écoles Centrale (concours universitaire)",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.groupe-centrale.com"
+  },
+  {
+   "aliases": [],
    "city": "France",
    "country": "FR",
    "id": "inst-groupe-insa",
@@ -408,6 +435,19 @@
    ],
    "uai": null,
    "website": "https://www.hec.edu"
+  },
+  {
+   "aliases": [],
+   "city": "Bordeaux / Marseille",
+   "country": "FR",
+   "id": "inst-kedge",
+   "kind": "ecole_commerce",
+   "name": "KEDGE Business School",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.kedge.edu"
   },
   {
    "aliases": [],
@@ -437,6 +477,19 @@
   },
   {
    "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-mines-paris-psl",
+   "kind": "ecole_ingenieur",
+   "name": "Mines Paris - PSL",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.minesparis.psl.eu"
+  },
+  {
+   "aliases": [],
    "city": null,
    "country": "FR",
    "id": "inst-ministere-culture-ensa",
@@ -447,6 +500,32 @@
    ],
    "uai": null,
    "website": "https://www.culture.gouv.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Montpellier",
+   "country": "FR",
+   "id": "inst-montpellier-bs",
+   "kind": "ecole_commerce",
+   "name": "MBS School of Business (Montpellier Business School)",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.montpellier-bs.com"
+  },
+  {
+   "aliases": [],
+   "city": "Reims / Rouen / Paris",
+   "country": "FR",
+   "id": "inst-neoma",
+   "kind": "ecole_commerce",
+   "name": "NEOMA Business School",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.neoma-bs.fr"
   },
   {
    "aliases": [],
@@ -463,6 +542,20 @@
   },
   {
    "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-paris1-pantheon-sorbonne",
+   "kind": "universite",
+   "name": "Université Paris 1 Panthéon-Sorbonne",
+   "opendata_id": "opendata-universite-paris-1-pantheon-sorbonne-paris-5e-arrondissement",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.pantheonsorbonne.fr"
+  },
+  {
+   "aliases": [],
    "city": null,
    "country": "FR",
    "id": "inst-programme-erasmus",
@@ -473,6 +566,20 @@
    ],
    "uai": null,
    "website": "https://www.service-public.gouv.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Rennes / Paris",
+   "country": "FR",
+   "id": "inst-rennes-sb",
+   "kind": "ecole_commerce",
+   "name": "Rennes School of Business",
+   "opendata_id": "opendata-rennes-school-of-business-rennes",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.rennes-sb.com"
   },
   {
    "aliases": [],
@@ -502,16 +609,71 @@
   },
   {
    "aliases": [],
-   "city": "Paris",
+   "city": "Groningue",
+   "country": "NL",
+   "id": "inst-rug-groningen",
+   "kind": "etranger",
+   "name": "Rijksuniversiteit Groningen",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.rug.nl"
+  },
+  {
+   "aliases": [],
+   "city": "Aix-en-Provence",
    "country": "FR",
-   "id": "inst-sciences-po-paris",
+   "id": "inst-sciences-po-aix",
    "kind": "iep",
-   "name": "Sciences Po Paris",
+   "name": "Sciences Po Aix",
    "origins": [
     "institutional"
    ],
    "uai": null,
+   "website": "https://www.sciencespo-aix.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Lyon / Saint-Étienne",
+   "country": "FR",
+   "id": "inst-sciences-po-lyon",
+   "kind": "iep",
+   "name": "Sciences Po Lyon",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.sciencespo-lyon.fr"
+  },
+  {
+   "aliases": [
+    "Sciences Po Paris"
+   ],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-sciences-po-paris",
+   "kind": "iep",
+   "name": "Sciences Po Paris (IEP de Paris)",
+   "origins": [
+    "discovery",
+    "institutional"
+   ],
+   "uai": null,
    "website": "https://www.sciencespo.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Strasbourg",
+   "country": "FR",
+   "id": "inst-sciences-po-strasbourg",
+   "kind": "iep",
+   "name": "Sciences Po Strasbourg",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.sciencespo-strasbourg.fr"
   },
   {
    "aliases": [],
@@ -771,8 +933,8 @@
   }
  ],
  "meta": {
-  "curated": 58,
-  "enriched_from_opendata": 15,
+  "curated": 70,
+  "enriched_from_opendata": 17,
   "field_conflicts": [],
   "name_duplicates": {
    "universite paris dauphine psl": [

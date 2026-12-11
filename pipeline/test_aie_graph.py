@@ -31,3 +31,21 @@ class GraphBuildTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestInvalidVerifiedIsDowngraded(unittest.TestCase):
+    """Revue n°1 : une fiche VERIFIED invalide ne doit jamais devenir une arête VERIFIED."""
+
+    def test_verified_without_eligibility_becomes_unverified(self):
+        import json, tempfile, pathlib
+        with tempfile.TemporaryDirectory() as d:
+            kb = pathlib.Path(d)
+            (kb / "pathways").mkdir()
+            opp = {"id": "x-test", "type": "admission_sur_titre", "title": "t", "from": {"level": "bac+3"},
+                   "to": {"institution_id": "inst-x", "programme": "P"}, "status": "VERIFIED",
+                   "academic_year": "2027-2028", "eligibility": [], "last_verified": "2026-12-11"}
+            (kb / "pathways" / "t.json").write_text(json.dumps({"discipline": "t", "opportunities": [opp]}))
+            g = build_graph(institutions={"institutions": [{"id": "inst-x", "name": "X"}], "meta": {}}, kb_dir=kb)
+            e = [x for x in g["edges"] if x.get("opportunity_id") == "x-test"]
+            self.assertTrue(e)
+            self.assertTrue(all(x["status"] == "UNVERIFIED" for x in e))

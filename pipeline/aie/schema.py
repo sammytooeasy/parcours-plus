@@ -97,6 +97,8 @@ def validate_opportunity(o: dict) -> list[str]:
             errs.append(f"{w}: VERIFIED sans eligibility")
         elif not all(e.get("source_id") for e in o["eligibility"]):
             errs.append(f"{w}: VERIFIED avec eligibility sans source_id")
+        if not o.get("last_verified"):
+            errs.append(f"{w}: VERIFIED sans last_verified")
     return errs
 
 

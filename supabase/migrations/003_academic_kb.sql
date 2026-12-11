@@ -53,7 +53,7 @@ create table if not exists public.academic_levels (
   id text primary key check (id in ('terminale','bac+1','bac+2','bac+3','bac+4','bac+5')),
   rank smallint not null unique,
   label text not null,
-  status text not null default 'VERIFIED' check (status in ('VERIFIED','VERIFIED','OUTDATED','CONFLICTING','UNVERIFIED')),
+  status text not null default 'STRUCTURAL' check (status in ('VERIFIED','STRUCTURAL','DISCOVERED','OUTDATED','CONFLICTING','UNVERIFIED')),
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
@@ -172,7 +172,7 @@ create table if not exists public.pathway_edges (
   freshness text check (freshness in ('current','reconfirm','not_verified')),
   freshness_note text,
   source_ids text[] not null default '{}',
-  status text not null default 'VERIFIED' check (status in ('VERIFIED','VERIFIED','OUTDATED','CONFLICTING','UNVERIFIED')),
+  status text not null default 'UNVERIFIED' check (status in ('VERIFIED','STRUCTURAL','DISCOVERED','OUTDATED','CONFLICTING','UNVERIFIED')),
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );

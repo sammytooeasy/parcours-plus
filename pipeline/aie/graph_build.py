@@ -133,7 +133,7 @@ def build_graph(kb_dir: Path = KB_DIR, out_dir: Path = OUT_DIR, institutions: di
     inst_ids = {i["id"] for i in inst_doc["institutions"]}
     nodes: dict[str, dict] = {}
     edges: dict[str, dict] = {}
-    report = {"dangling_institutions": [], "unparsed_levels": [], "duplicate_opportunities": [], "unverified_edges": [], "invalid_opportunities": [],
+    report = {"dangling_institutions": [], "unparsed_levels": [], "duplicate_opportunities": [], "unverified_edges": [], "invalid_opportunities": [], "downgraded_invalid": [],
               "missing_target": []}
 
     def add_node(n):
@@ -158,6 +158,11 @@ def build_graph(kb_dir: Path = KB_DIR, out_dir: Path = OUT_DIR, institutions: di
                 report["duplicate_opportunities"].append({"id": oid, "file": f.name})
                 continue
             seen_opp.add(oid)
+            # Une fiche qui ne passe pas la validation ne peut jamais produire une arête VERIFIED.
+            status = o.get("status")
+            if status == "VERIFIED" and schema.validate_opportunity(o):
+                status = "UNVERIFIED"
+                report["downgraded_invalid"].append(oid)
             to = o.get("to") or {}
             iid = to.get("institution_id")
             if not iid:
@@ -178,11 +183,11 @@ def build_graph(kb_dir: Path = KB_DIR, out_dir: Path = OUT_DIR, institutions: di
             for lvl in levels:
                 eid = f"{oid}|{lvl}"
                 edges[eid] = {"id": eid, "from": f"level:{lvl}", "to": prog_id, "kind": "opportunity", "type": o.get("type"), "title": o.get("title"),
-                              "opportunity_id": oid, "status": o.get("status"), "academic_year": o.get("academic_year"),
+                              "opportunity_id": oid, "status": status, "academic_year": o.get("academic_year"),
                               "last_verified": o.get("last_verified"), "source_ids": sources,
-                              **freshness(o.get("academic_year"), o.get("status"))}
-                if o.get("status") != "VERIFIED":
-                    report["unverified_edges"].append({"edge": eid, "status": o.get("status")})
+                              **freshness(o.get("academic_year"), status)}
+                if status != "VERIFIED":
+                    report["unverified_edges"].append({"edge": eid, "status": status})
 
     # arêtes Parcoursup : terminale -> type de formation (open data, session 2025)
     fpath = out_dir / f"formations-{SESSION}.json"
@@ -224,7 +229,7 @@ def main(argv=None) -> int:
         (KB_DIR / "graph" / "graph.json").write_text(json.dumps(g, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(json.dumps({"institutions": inst["meta"]["curated"], "enriched": inst["meta"]["enriched_from_opendata"], "nodes": len(g["nodes"]),
                       "edges": len(g["edges"]), "edges_by_status": g["meta"]["edges_by_status"], "freshness": g["meta"]["edges_by_freshness"], "report": g["report"]["summary"]}, ensure_ascii=False))
-    return 0
+    return 1 if g["report"].get("invalid_opportunities") else 0
 
 
 if __name__ == "__main__":

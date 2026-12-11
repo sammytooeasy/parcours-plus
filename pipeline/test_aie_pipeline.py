@@ -306,6 +306,8 @@ class SchemaTests(unittest.TestCase):
              "eligibility": [{"text": "t"}]}
         self.assertTrue(any("source_id" in e for e in schema.validate_opportunity(o)))
         o["eligibility"][0]["source_id"] = "src-x"
+        self.assertTrue(any("last_verified" in e for e in schema.validate_opportunity(o)))
+        o["last_verified"] = "2026-12-11"
         self.assertEqual(schema.validate_opportunity(o), [])
 
     def test_registry_requires_official_sources_format(self):
