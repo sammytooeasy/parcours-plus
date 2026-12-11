@@ -1,0 +1,721 @@
+{
+ "institutions": [
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-42",
+   "kind": "autre",
+   "name": "École 42",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.42.fr"
+  },
+  {
+   "aliases": [],
+   "city": "France",
+   "country": "FR",
+   "id": "inst-arts-et-metiers",
+   "kind": "ecole_ingenieur",
+   "name": "Arts et Métiers",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://artsetmetiers.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-assas",
+   "kind": "universite",
+   "name": "Université Paris-Panthéon-Assas",
+   "opendata_id": "opendata-universite-paris-pantheon-assas-paris-5e-arrondissement",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.assas-universite.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Nantes",
+   "country": "FR",
+   "id": "inst-audencia",
+   "kind": "ecole_commerce",
+   "name": "Audencia Business School",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.audencia.com"
+  },
+  {
+   "aliases": [],
+   "city": "France",
+   "country": "FR",
+   "id": "inst-concours-mines-telecom",
+   "kind": "ecole_ingenieur",
+   "name": "IMT Mines Albi, IMT Mines Alès, IMT Nord Europe (Concours Mines-Télécom)",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.concours-mines-telecom.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Dijon / Caen / Évry",
+   "country": "FR",
+   "id": "inst-concours-passerelle",
+   "kind": "ecole_commerce",
+   "name": "Concours Passerelle (BSB, EM Normandie, IMT Business School)",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://grande-ecole.passerelle-esc.com"
+  },
+  {
+   "aliases": [],
+   "city": null,
+   "country": "FR",
+   "id": "inst-crous",
+   "kind": "autre",
+   "name": "CROUS / réseau des oeuvres universitaires",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.etudiant.gouv.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-dauphine-psl",
+   "kind": "grand_etablissement",
+   "name": "Université Paris Dauphine-PSL",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://dauphine.psl.eu"
+  },
+  {
+   "aliases": [],
+   "city": "Champs-sur-Marne",
+   "country": "FR",
+   "id": "inst-ecole-des-ponts",
+   "kind": "ecole_ingenieur",
+   "name": "École nationale des ponts et chaussées",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://ecoledesponts.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-ecole-du-louvre",
+   "kind": "grand_etablissement",
+   "name": "École du Louvre",
+   "opendata_id": "opendata-ecole-du-louvre-paris-1er-arrondissement",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.ecoledulouvre.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Palaiseau",
+   "country": "FR",
+   "id": "inst-ecole-polytechnique",
+   "kind": "grand_etablissement",
+   "name": "École polytechnique",
+   "opendata_id": "opendata-ecole-polytechnique-palaiseau",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.polytechnique.edu"
+  },
+  {
+   "aliases": [],
+   "city": "Bordeaux / Marseille / Reims / Rouen / Strasbourg",
+   "country": "FR",
+   "id": "inst-ecricome",
+   "kind": "ecole_commerce",
+   "name": "ECRICOME (EM Strasbourg, KEDGE, NEOMA)",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.ecricome.org"
+  },
+  {
+   "aliases": [],
+   "city": "Lille",
+   "country": "FR",
+   "id": "inst-edhec",
+   "kind": "ecole_commerce",
+   "name": "EDHEC Business School",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.edhec.edu"
+  },
+  {
+   "aliases": [],
+   "city": null,
+   "country": "FR",
+   "id": "inst-education-nationale-agregation",
+   "kind": "autre",
+   "name": "Ministère de l'Éducation nationale (concours de l'agrégation)",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.devenirenseignant.gouv.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Écully",
+   "country": "FR",
+   "id": "inst-emlyon",
+   "kind": "ecole_commerce",
+   "name": "emlyon business school",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://em-lyon.com"
+  },
+  {
+   "aliases": [],
+   "city": "Bordeaux",
+   "country": "FR",
+   "id": "inst-enm",
+   "kind": "grand_etablissement",
+   "name": "École nationale de la magistrature",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.enm.justice.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Lyon",
+   "country": "FR",
+   "id": "inst-ens-lyon",
+   "kind": "ens",
+   "name": "ENS de Lyon",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.ens-lyon.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Gif-sur-Yvette",
+   "country": "FR",
+   "id": "inst-ens-paris-saclay",
+   "kind": "ens",
+   "name": "ENS Paris-Saclay",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://ens-paris-saclay.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-ens-psl",
+   "kind": "ens",
+   "name": "ENS-PSL (Ulm)",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.ens.psl.eu"
+  },
+  {
+   "aliases": [],
+   "city": "Bruz",
+   "country": "FR",
+   "id": "inst-ens-rennes",
+   "kind": "ens",
+   "name": "ENS Rennes",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.ens-rennes.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Darnétal",
+   "country": "FR",
+   "id": "inst-ensa-normandie",
+   "kind": "autre",
+   "name": "ENSA Normandie",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://ensa-normandie.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-ensad",
+   "kind": "autre",
+   "name": "École nationale supérieure des arts décoratifs (ENSAD)",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.ensad.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Cergy",
+   "country": "FR",
+   "id": "inst-ensapc",
+   "kind": "autre",
+   "name": "École nationale supérieure d'arts de Paris-Cergy (ENSAPC)",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.ensapc.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Lausanne",
+   "country": "CH",
+   "id": "inst-epfl",
+   "kind": "etranger",
+   "name": "EPFL",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.epfl.ch"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-escp",
+   "kind": "ecole_commerce",
+   "name": "ESCP Business School",
+   "opendata_id": "opendata-escp-business-school-paris-17e-arrondissement",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://escp.eu"
+  },
+  {
+   "aliases": [],
+   "city": "Cergy",
+   "country": "FR",
+   "id": "inst-essec",
+   "kind": "ecole_commerce",
+   "name": "ESSEC Business School",
+   "opendata_id": "opendata-essec-business-school-cergy",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.essec.edu"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-gei-univ",
+   "kind": "grand_etablissement",
+   "name": "GEI-UNIV (admission par voie universitaire, 15 écoles d'ingénieurs)",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.geiuniv.com"
+  },
+  {
+   "aliases": [],
+   "city": null,
+   "country": "CA",
+   "id": "inst-gouv-quebec",
+   "kind": "etranger",
+   "name": "Universités du Québec (cadre du Gouvernement du Québec)",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.quebec.ca"
+  },
+  {
+   "aliases": [],
+   "city": "Grenoble",
+   "country": "FR",
+   "id": "inst-grenoble-em",
+   "kind": "ecole_commerce",
+   "name": "Grenoble École de Management",
+   "opendata_id": "opendata-grenoble-ecole-de-management-grenoble",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.grenoble-em.com"
+  },
+  {
+   "aliases": [],
+   "city": "France",
+   "country": "FR",
+   "id": "inst-groupe-insa",
+   "kind": "ecole_ingenieur",
+   "name": "Groupe INSA",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.groupe-insa.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Jouy-en-Josas",
+   "country": "FR",
+   "id": "inst-hec-paris",
+   "kind": "ecole_commerce",
+   "name": "HEC Paris",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.hec.edu"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-mesr",
+   "kind": "autre",
+   "name": "Ministère chargé de l'enseignement supérieur (MESR / DGESIP)",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.enseignementsup-recherche.gouv.fr"
+  },
+  {
+   "aliases": [],
+   "city": null,
+   "country": "FR",
+   "id": "inst-ministere-culture-ensa",
+   "kind": "autre",
+   "name": "Écoles nationales supérieures d'architecture (ministère de la Culture)",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.culture.gouv.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-paris-dauphine-psl",
+   "kind": "universite",
+   "name": "Université Paris Dauphine-PSL",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://dauphine.psl.eu"
+  },
+  {
+   "aliases": [],
+   "city": null,
+   "country": "FR",
+   "id": "inst-programme-erasmus",
+   "kind": "autre",
+   "name": "Programme Erasmus+",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.service-public.gouv.fr"
+  },
+  {
+   "aliases": [],
+   "city": "France",
+   "country": "FR",
+   "id": "inst-reseau-polytech",
+   "kind": "ecole_ingenieur",
+   "name": "Réseau Polytech",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.polytech-reseau.org"
+  },
+  {
+   "aliases": [],
+   "city": "France",
+   "country": "FR",
+   "id": "inst-reseau-scpo",
+   "kind": "iep",
+   "name": "Réseau ScPo (IEP Aix, Lille, Lyon, Rennes, Saint-Germain-en-Laye, Strasbourg, Toulouse)",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.reseau-scpo.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-sciences-po-paris",
+   "kind": "iep",
+   "name": "Sciences Po Paris",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.sciencespo.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Lille",
+   "country": "FR",
+   "id": "inst-skema",
+   "kind": "ecole_commerce",
+   "name": "SKEMA Business School",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.skema.edu"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-sorbonne-universite",
+   "kind": "universite",
+   "name": "Sorbonne Université",
+   "opendata_id": "opendata-sorbonne-universite-paris-6e-arrondissement",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.sorbonne-universite.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Toulouse",
+   "country": "FR",
+   "id": "inst-tbs-education",
+   "kind": "ecole_commerce",
+   "name": "TBS Education",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.tbs-education.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Louvain-la-Neuve",
+   "country": "BE",
+   "id": "inst-uclouvain",
+   "kind": "etranger",
+   "name": "UCLouvain",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://uclouvain.be"
+  },
+  {
+   "aliases": [],
+   "city": "Caen",
+   "country": "FR",
+   "id": "inst-universite-caen",
+   "kind": "universite",
+   "name": "Université de Caen Normandie",
+   "opendata_id": "opendata-universite-de-caen-normandie-caen",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.unicaen.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Nice",
+   "country": "FR",
+   "id": "inst-universite-cote-azur",
+   "kind": "universite",
+   "name": "Université Côte d'Azur",
+   "opendata_id": "opendata-universite-cote-d-azur-nice",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://univ-cotedazur.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Lille",
+   "country": "FR",
+   "id": "inst-universite-lille",
+   "kind": "universite",
+   "name": "Université de Lille",
+   "opendata_id": "opendata-universite-de-lille-lille",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.univ-lille.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Montpellier",
+   "country": "FR",
+   "id": "inst-universite-montpellier",
+   "kind": "universite",
+   "name": "Université de Montpellier",
+   "opendata_id": "opendata-universite-de-montpellier-montpellier",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.umontpellier.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Saint-Denis",
+   "country": "FR",
+   "id": "inst-universite-paris-8",
+   "kind": "universite",
+   "name": "Université Paris 8 Vincennes-Saint-Denis",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.univ-paris8.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Paris",
+   "country": "FR",
+   "id": "inst-universite-paris-cite",
+   "kind": "universite",
+   "name": "Université Paris Cité",
+   "opendata_id": "opendata-universite-paris-cite-paris-6e-arrondissement",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://u-paris.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Gif-sur-Yvette",
+   "country": "FR",
+   "id": "inst-universite-paris-saclay",
+   "kind": "universite",
+   "name": "Université Paris-Saclay",
+   "opendata_id": "opendata-universite-paris-saclay-palaiseau",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.universite-paris-saclay.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Poitiers",
+   "country": "FR",
+   "id": "inst-universite-poitiers",
+   "kind": "universite",
+   "name": "Université de Poitiers",
+   "opendata_id": "opendata-universite-de-poitiers-poitiers",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.univ-poitiers.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Toulouse",
+   "country": "FR",
+   "id": "inst-universite-toulouse",
+   "kind": "universite",
+   "name": "Université de Toulouse (ex-Toulouse III Paul Sabatier)",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.utoulouse.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Toulouse",
+   "country": "FR",
+   "id": "inst-universite-ut-capitole",
+   "kind": "universite",
+   "name": "Université Toulouse Capitole",
+   "opendata_id": "opendata-universite-toulouse-capitole-toulouse",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.ut-capitole.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Compiègne / Troyes / Belfort-Montbéliard",
+   "country": "FR",
+   "id": "inst-universites-de-technologie",
+   "kind": "ecole_ingenieur",
+   "name": "Universités de technologie (UTC, UTT, UTBM)",
+   "origins": [
+    "institutional"
+   ],
+   "uai": null,
+   "website": "https://www.groupe-ut.fr"
+  }
+ ],
+ "meta": {
+  "curated": 53,
+  "enriched_from_opendata": 15,
+  "field_conflicts": [],
+  "name_duplicates": {
+   "universite paris dauphine psl": [
+    "inst-dauphine-psl",
+    "inst-paris-dauphine-psl"
+   ]
+  },
+  "note": "Fusion de kb/institutions-*.json (+ UAI open data quand le nom correspond exactement).",
+  "opendata_available": 4056
+ }
+}

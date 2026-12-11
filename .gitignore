@@ -6,3 +6,7 @@ node_modules/
 research/overnight/cache/
 pipeline/state/
 data/raw/
+
+# Python
+__pycache__/
+*.pyc
