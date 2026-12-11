@@ -659,6 +659,105 @@
    "accessed": "2026-12-11",
    "academic_year": "2026-2027 / 2027-2028",
    "excerpt": "Bachelor : année 1 uniquement (pas de transfert) ; niveau d'anglais C1 ; trois rounds de candidature (17 sept.-20 oct. 2026, 21 oct. 2026-8 janv. 2027, 8 janv.-8 févr. 2027) ; entretien d'environ 50 minutes en anglais ; candidature via Parcoursup ou plateforme de l'école."
+  },
+  {
+   "id": "src-i-concours-but-2027-brochure",
+   "url": "https://concours.ensea.fr/pdfs/dutbts/BUT27-Brochure.pdf",
+   "title": "Concours B.U.T. session 2027 - notice (vaut règlement)",
+   "publisher": "ENSEA (service concours B.U.T.)",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Concours B.U.T.2 et B.U.T.3 : un dossier pour ECAM-EPMI, ECAM Louis de Broglie, ENS Paris-Saclay, ENSEA, ENSTA, ESEO, ESIEA, ESTP, ICAM Strasbourg Europe, ISAT ; pré-inscription du 10 février au 10 mars 2027 ; frais 40 EUR + 10 EUR par école."
+  },
+  {
+   "id": "src-i-sciencespo-aix-admissions-2027",
+   "url": "https://www.sciencespo-aix.fr/actualites/admission/admissions-2027-2028/",
+   "title": "Sciences Po Aix - Admissions 2027/2028",
+   "publisher": "Sciences Po Aix",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Entrée en 2e année : concours le 20 mars 2027, 30 places, inscriptions du 6 janvier au 17 février 2027, 120 EUR ; entrée en 4e année (bac+3, couplée au M1) : dossier puis entretien, 39 places, inscriptions du 7 janvier au 10 mars 2027."
+  },
+  {
+   "id": "src-i-sciencespo-lyon-concours-2e-annee",
+   "url": "https://www.sciencespo-lyon.fr/admission/les-concours/concours-2-annee/",
+   "title": "Sciences Po Lyon - Concours d'entrée en 2e année",
+   "publisher": "Sciences Po Lyon",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Concours « sciences sociales » ouvert aux candidats ayant au moins 60 ECTS ; samedi 27 mars 2027 (en attente de validation) ; inscriptions début janvier à mi-février 2027 ; 90 EUR (40 EUR boursiers) ; nombre de places communiqué ultérieurement."
+  },
+  {
+   "id": "src-i-sciencespo-strasbourg-4e-annee",
+   "url": "https://www.sciencespo-strasbourg.fr/en/nous-rejoindre/admission-au-diplome-de-sciences-po-strasbourg/competitive-exam-for-entry-into-the-fourth-year",
+   "title": "Sciences Po Strasbourg - Concours d'entrée en 4e année",
+   "publisher": "Sciences Po Strasbourg",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": null,
+   "excerpt": "Concours ouvert aux titulaires (ou futurs titulaires) d'une licence de 180 ECTS ; admissibilité sur dossier (lettre, essai de 2 pages, CV, relevés, deux langues) puis entretien ; candidature par eCandidat ; page sans millésime."
+  },
+  {
+   "id": "src-i-ens-paris-saclay-dossier-2026-2027",
+   "url": "https://ens-paris-saclay.fr/actualite/candidature-sur-dossier-pour-20262027",
+   "title": "ENS Paris-Saclay - Candidature sur dossier pour 2026/2027",
+   "publisher": "ENS Paris-Saclay",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Recrutement des normaliens étudiants sur dossier : candidatures hors CPGE du 1er au 28 avril 2026, CPGE du 12 mai au 10 juin 2026 ; frais 40 EUR sauf boursiers ; entretien possible ; périodes de vœux propres à chaque département."
+  },
+  {
+   "id": "src-i-ens-psl-cnes-2026",
+   "url": "https://www.ens.psl.eu/sites/default/files/2025-93_cost_arrete-dates-cnes-2026_signe.pdf",
+   "title": "ENS-PSL - Arrêté 2025-93-CoST : calendrier 2026 du concours normalien étudiant Sciences",
+   "publisher": "ENS-PSL",
+   "kind": "regulation",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Candidature en ligne du 9 mars au 24 avril 2026 (12h) ; jury d'admissibilité le 18 mai ; épreuves du 25 mai au 26 juin ; jury d'admission le 1er juillet 2026."
+  },
+  {
+   "id": "src-i-ens-psl-cnel-2026",
+   "url": "https://www.ens.psl.eu/sites/default/files/cost_arrete-cnel-2026-dates_signe.pdf",
+   "title": "ENS-PSL - Arrêté 2025-92-CoST : calendrier 2026 du concours normalien étudiant Lettres",
+   "publisher": "ENS-PSL",
+   "kind": "regulation",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Candidature en ligne du 23 février au 31 mars 2026 inclus ; jury d'admissibilité le 12 mai ; épreuves du 1er au 5 juin ; jury d'admission le 16 juin 2026."
+  },
+  {
+   "id": "src-i-ens-psl-eco-cne",
+   "url": "https://economie.ens.psl.eu/concours-normalien-etudiant/",
+   "title": "ENS-PSL Département d'économie - Concours normalien étudiant",
+   "publisher": "ENS-PSL (département d'économie)",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Le département recrute des étudiants d'universités et de CPGE en L3 ou équivalent (M1 en cas de réorientation ou double diplôme) ; dossier en ligne avec projet de recherche ; admissibilité puis épreuves d'admission ; scolarité de 3 ans."
+  },
+  {
+   "id": "src-i-ens-psl-textes-officiels",
+   "url": "https://www.ens.psl.eu/une-formation-d-exception/admission-concours/textes-officiels",
+   "title": "ENS-PSL - Textes officiels des concours",
+   "publisher": "ENS-PSL",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027",
+   "excerpt": "Liste des arrêtés : calendriers 2027 de la Sélection internationale Lettres et Sciences (arrêtés du 17 septembre 2026), notice 2027 des concours ENS ; pour le concours normalien étudiant, seuls les calendriers 2026 sont listés."
   }
  ]
 }

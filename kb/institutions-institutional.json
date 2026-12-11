@@ -287,6 +287,42 @@
    "city": "Paris",
    "website": "https://www.minesparis.psl.eu",
    "uai": null
+  },
+  {
+   "id": "inst-concours-but-ensea",
+   "name": "Concours B.U.T. (ENSEA, ENS Paris-Saclay, ENSTA, ESTP, ECAM, ESEO, ESIEA, ICAM, ISAT)",
+   "kind": "ecole_ingenieur",
+   "country": "FR",
+   "city": "Cergy-Pontoise",
+   "website": "https://concours.ensea.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-sciences-po-aix",
+   "name": "Sciences Po Aix",
+   "kind": "iep",
+   "country": "FR",
+   "city": "Aix-en-Provence",
+   "website": "https://www.sciencespo-aix.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-sciences-po-lyon",
+   "name": "Sciences Po Lyon",
+   "kind": "iep",
+   "country": "FR",
+   "city": "Lyon / Saint-Étienne",
+   "website": "https://www.sciencespo-lyon.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-sciences-po-strasbourg",
+   "name": "Sciences Po Strasbourg",
+   "kind": "iep",
+   "country": "FR",
+   "city": "Strasbourg",
+   "website": "https://www.sciencespo-strasbourg.fr",
+   "uai": null
   }
  ]
 }

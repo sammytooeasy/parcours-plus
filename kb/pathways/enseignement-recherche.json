@@ -148,12 +148,12 @@
   },
   {
    "id": "ens-lyon-admission-sur-dossier-normalien-etudiant",
-   "type": "recherche",
-   "title": "ENS de Lyon : admission sur dossier au diplôme (statut d'étudiant normalien)",
-   "summary": "Admission sur dossier en 1re année du diplôme avec 120 ECTS ou en 2e année avec 180 ECTS, décision de la commission d'admission. Dates 2027 non encore publiées sur la page lue.",
+   "type": "admission_sur_titre",
+   "title": "ENS de Lyon : admission sur dossier au diplôme (statut d'étudiant normalien), campagne 2026",
+   "summary": "Admission sur dossier en 1re année du diplôme avec 120 ECTS ou en 2e année (couplée à un M1) avec 180 ECTS, décision de la commission d'admission ; calendrier de la rentrée 2026/2027 publié, informations 2027 annoncées pour mi-novembre 2026 mais absentes de la page lue.",
    "from": {
     "level": "bac+2",
-    "requirement": "120 ECTS (1re année) ou 180 ECTS (2e année)"
+    "requirement": "L2 inscrit ou validée (120 ECTS, 1re année du diplôme) ou L3 inscrit ou validée (180 ECTS, 2e année du diplôme, liée à une candidature en M1 à l'ENS de Lyon) ; nationalité française, EEE, Suisse, Monaco, Andorre ou non européen diplômé en France"
    },
    "to": {
     "institution_id": "inst-ens-lyon",
@@ -162,15 +162,45 @@
    },
    "eligibility": [
     {
-     "text": "Étudiants français, de l'EEE/Suisse/Monaco/Andorre ou non européens diplômés en France ; titulaire de 120 ECTS ou 180 ECTS ; candidatures soumises à la commission d'admission.",
+     "text": "1re année : justifier d'une inscription en L2 ou de sa validation, 120 ECTS exigés à la rentrée ; 2e année : inscription en L3 ou validation, 180 ECTS exigés, candidature obligatoirement liée à un M1 à l'ENS de Lyon ; deux dossiers pour viser les deux années. Aucune année du diplôme n'est ouverte aux étudiants internationaux en 2026-2027.",
      "source_id": "src-i-ens-lyon-sur-dossier"
     }
    ],
-   "procedure": [],
+   "procedure": [
+    {
+     "text": "Saisie en ligne sur l'application CADENS ; examen par la commission d'admission ; résultats et confirmation sur CADENS ; pièces : identité, CV, lettre de motivation, notes et diplômes post-bac.",
+     "source_id": "src-i-ens-lyon-sur-dossier"
+    }
+   ],
    "dates": [
     {
-     "label": "Candidatures 2026/2027 (hors sciences) : clôture",
+     "label": "1re année : ouverture des candidatures (campagne 2026)",
+     "date": "2026-05-05",
+     "source_id": "src-i-ens-lyon-sur-dossier"
+    },
+    {
+     "label": "1re année : clôture des candidatures (campagne 2026)",
      "date": "2026-06-09",
+     "source_id": "src-i-ens-lyon-sur-dossier"
+    },
+    {
+     "label": "1re année : résultats (campagne 2026)",
+     "date": "2026-07-10",
+     "source_id": "src-i-ens-lyon-sur-dossier"
+    },
+    {
+     "label": "2e année + M1 : ouverture des candidatures (campagne 2026)",
+     "date": "2026-02-17",
+     "source_id": "src-i-ens-lyon-sur-dossier"
+    },
+    {
+     "label": "2e année + M1 : clôture des candidatures (campagne 2026)",
+     "date": "2026-03-16",
+     "source_id": "src-i-ens-lyon-sur-dossier"
+    },
+    {
+     "label": "2e année + M1 : résultats (campagne 2026)",
+     "date": "2026-06-03",
      "source_id": "src-i-ens-lyon-sur-dossier"
     }
    ],
@@ -179,8 +209,8 @@
     "source_id": null
    },
    "statistics": [],
-   "academic_year": "2027-2028",
-   "status": "UNVERIFIED",
+   "academic_year": "2026-2027",
+   "status": "OUTDATED",
    "provenance": "official_site",
    "lead_source_id": null,
    "last_verified": "2026-12-11",
@@ -188,6 +218,10 @@
     {
      "date": "2026-12-11",
      "change": "création"
+    },
+    {
+     "date": "2026-12-11",
+     "change": "A1b : page relue ; calendrier de la rentrée 2026/2027 seul publié (la page annonce les informations 2027 pour mi-novembre 2026) -> OUTDATED"
     }
    ]
   },
@@ -282,9 +316,9 @@
   },
   {
    "id": "ens-paris-saclay-admission-sur-dossier",
-   "type": "recherche",
-   "title": "ENS Paris-Saclay : admission sur dossier (normalien étudiant)",
-   "summary": "Recrutement sur dossier (voie étudiante, doubles diplômes, égalité des chances) avec statut de normalien étudiant ; niveau requis et dates 2027 non confirmés par la page lue.",
+   "type": "admission_sur_titre",
+   "title": "ENS Paris-Saclay : admission sur dossier (normalien étudiant), campagne 2026",
+   "summary": "Recrutement des normaliens étudiants sur dossier, avec éventuellement une épreuve orale d'admission, en 1re ou 2e année selon la discipline ; calendrier 2026/2027 publié, périodes de vœux 2027 non trouvées.",
    "from": {
     "level": "bac+2",
     "requirement": "Étudiants en université et en CPGE (niveau par discipline non lu)"
@@ -294,16 +328,47 @@
     "programme": "Diplôme de l'ENS Paris-Saclay",
     "entry_level": "1re ou 2e année selon la discipline"
    },
-   "eligibility": [],
-   "procedure": [],
-   "dates": [],
+   "eligibility": [
+    {
+     "text": "Recrutement des normaliens étudiants sur dossier, avec entretien possible, pour les étudiants de haut niveau motivés par la recherche et l'enseignement supérieur ; disciplines : biologie, chimie, informatique, mathématiques, physique, sciences pour l'ingénieur, langues (anglais), SHS, design ; niveau (1re ou 2e année) propre à chaque département.",
+     "source_id": "src-i-ens-paris-saclay-dossier-2026-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature en ligne sur e-candidat, frais de dossier 40 EUR sauf boursiers, périodes de vœux propres à chaque département.",
+     "source_id": "src-i-ens-paris-saclay-dossier-2026-2027"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Candidatures hors CPGE : ouverture (campagne 2026)",
+     "date": "2026-04-01",
+     "source_id": "src-i-ens-paris-saclay-dossier-2026-2027"
+    },
+    {
+     "label": "Candidatures hors CPGE : clôture (campagne 2026)",
+     "date": "2026-04-28",
+     "source_id": "src-i-ens-paris-saclay-dossier-2026-2027"
+    },
+    {
+     "label": "Candidatures CPGE : ouverture (campagne 2026)",
+     "date": "2026-05-12",
+     "source_id": "src-i-ens-paris-saclay-dossier-2026-2027"
+    },
+    {
+     "label": "Candidatures CPGE : clôture (campagne 2026)",
+     "date": "2026-06-10",
+     "source_id": "src-i-ens-paris-saclay-dossier-2026-2027"
+    }
+   ],
    "cost": {
-    "text": null,
-    "source_id": null
+    "text": "Frais de dossier voie étudiante 40 EUR (sauf boursiers).",
+    "source_id": "src-i-ens-paris-saclay-dossier-2026-2027"
    },
    "statistics": [],
-   "academic_year": "2027-2028",
-   "status": "UNVERIFIED",
+   "academic_year": "2026-2027",
+   "status": "OUTDATED",
    "provenance": "official_site",
    "lead_source_id": null,
    "last_verified": "2026-12-11",
@@ -311,6 +376,90 @@
     {
      "date": "2026-12-11",
      "change": "création"
+    },
+    {
+     "date": "2026-12-11",
+     "change": "A1b : actualité 2026/2027 lue ; calendrier 2027 non publié sur les pages lues -> OUTDATED"
+    }
+   ]
+  },
+  {
+   "id": "ens-psl-concours-normalien-etudiant-2026",
+   "type": "admission_sur_titre",
+   "title": "ENS-PSL (Ulm) : concours normalien étudiant Lettres et Sciences, calendrier 2026",
+   "summary": "Voie d'accès sur dossier puis épreuves à l'ENS-PSL pour les étudiants en L3 ou équivalent issus d'universités ou de CPGE ; seuls les calendriers 2026 des concours Lettres et Sciences sont publiés sur la page des textes officiels.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "L3 ou équivalent (M1 possible en cas de réorientation ou de double diplôme), d'après le département d'économie"
+   },
+   "to": {
+    "institution_id": "inst-ens-psl",
+    "programme": "Diplôme de l'ENS-PSL (concours normalien étudiant)",
+    "entry_level": "Scolarité de 3 ans (« M0 » puis M1 pour le département d'économie)"
+   },
+   "eligibility": [
+    {
+     "text": "Le département d'économie sélectionne des étudiants d'universités et de CPGE inscrits en L3 ou équivalent ; des étudiants préparant un M1 peuvent candidater en cas de réorientation ou de convention de double diplôme ; il est possible de candidater dans deux départements.",
+     "source_id": "src-i-ens-psl-eco-cne"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier en ligne uniquement (formulaire, CV, lettre de motivation, projet de recherche avec bibliographie, diplômes et relevés) ; admissibilité sur dossier puis épreuves d'admission ; sélection par un jury d'enseignants-chercheurs.",
+     "source_id": "src-i-ens-psl-eco-cne"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Lettres : ouverture des candidatures (campagne 2026)",
+     "date": "2026-02-23",
+     "source_id": "src-i-ens-psl-cnel-2026"
+    },
+    {
+     "label": "Lettres : clôture des candidatures (campagne 2026)",
+     "date": "2026-03-31",
+     "source_id": "src-i-ens-psl-cnel-2026"
+    },
+    {
+     "label": "Lettres : épreuves d'admission (début, campagne 2026)",
+     "date": "2026-06-01",
+     "source_id": "src-i-ens-psl-cnel-2026"
+    },
+    {
+     "label": "Sciences : ouverture des candidatures (campagne 2026)",
+     "date": "2026-03-09",
+     "source_id": "src-i-ens-psl-cnes-2026"
+    },
+    {
+     "label": "Sciences : clôture des candidatures (campagne 2026)",
+     "date": "2026-04-24",
+     "source_id": "src-i-ens-psl-cnes-2026"
+    },
+    {
+     "label": "Sciences : épreuves (début, campagne 2026)",
+     "date": "2026-05-25",
+     "source_id": "src-i-ens-psl-cnes-2026"
+    },
+    {
+     "label": "Sciences : jury d'admission (campagne 2026)",
+     "date": "2026-07-01",
+     "source_id": "src-i-ens-psl-cnes-2026"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "OUTDATED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b) ; OUTDATED : calendriers 2026 ; calendriers 2027 non publiés sur la page des textes officiels"
     }
    ]
   }

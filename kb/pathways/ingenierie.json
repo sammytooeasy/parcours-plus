@@ -1220,6 +1220,176 @@
      "change": "création (AIE A1b)"
     }
    ]
+  },
+  {
+   "id": "concours-but2-ensea-2027",
+   "type": "admission_sur_titre",
+   "title": "Concours B.U.T.2 : entrée en école d'ingénieurs après la 2e année de BUT (10 écoles)",
+   "summary": "Concours commun à un dossier ouvert aux étudiants inscrits en 2e année de BUT pour ECAM-EPMI, ECAM Louis de Broglie, ENS Paris-Saclay, ENSEA, ENSTA, ESEO, ESIEA, ESTP, ICAM Strasbourg Europe et ISAT ; places et frais de scolarité indicatifs par école dans la notice.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Étudiant inscrit en 2e année de BUT dans une spécialité correspondant à l'option choisie"
+   },
+   "to": {
+    "institution_id": "inst-concours-but-ensea",
+    "programme": "Cycles ingénieurs des écoles du concours B.U.T.",
+    "entry_level": "Cycle ingénieur (niveau d'entrée propre à chaque école)"
+   },
+   "eligibility": [
+    {
+     "text": "Concours B.U.T.2 ouvert aux étudiants inscrits en 2e année de BUT ; une école fixe ses conditions particulières d'inscription ; un candidat ne peut pas s'inscrire plus de deux fois ni postuler à une même école par plusieurs voies la même année.",
+     "source_id": "src-i-concours-but-2027-brochure"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Un seul dossier pour l'ensemble des écoles du concours ; choix d'une option unique (génie électrique, génie mécanique ou génie civil) ; après étude du dossier, certaines écoles convoquent à un entretien ou à des oraux spécifiques ; l'admission est définitive sur présentation de la validation du BUT2, BUT3 ou DUT.",
+     "source_id": "src-i-concours-but-2027-brochure"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture de la pré-inscription",
+     "date": "2027-02-10",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Clôture de la pré-inscription",
+     "date": "2027-03-10",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Clôture des inscriptions (aucune inscription après)",
+     "date": "2027-03-11",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Fiches d'appréciation par les professeurs référents (début)",
+     "date": "2027-03-08",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Fiches d'appréciation par les professeurs référents (fin)",
+     "date": "2027-04-02",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Saisie des vœux (fin)",
+     "date": "2027-05-31",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Propositions d'intégration (début)",
+     "date": "2027-06-01",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Propositions d'intégration (fin)",
+     "date": "2027-06-15",
+     "source_id": "src-i-concours-but-2027-brochure"
+    }
+   ],
+   "cost": {
+    "text": "Frais de dossier : 40 EUR fixes + 10 EUR par école (ECAM Louis de Broglie, ENSEA, ESEO, ICAM Strasbourg, ISAT, ECAM-EPMI, ENSTA), 10 EUR pour tous les campus ESIEA, 20 EUR pour tous les campus ESTP, 0 EUR pour l'ENS Paris-Saclay ; boursiers du gouvernement français exonérés de 50 % ; candidats inscrits uniquement à l'ENS Paris-Saclay exonérés.",
+    "source_id": "src-i-concours-but-2027-brochure"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "concours-but3-dut-ensea-2027",
+   "type": "admission_sur_titre",
+   "title": "Concours B.U.T.3 : entrée en école d'ingénieurs après la 3e année de BUT ou un DUT",
+   "summary": "Même concours commun pour les étudiants en 3e année de BUT et les titulaires d'un DUT français ; les élèves d'ATS Génie industriel ou Génie civil peuvent s'inscrire au concours B.U.T.3 pour l'ENS Paris-Saclay uniquement.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Étudiant inscrit en 3e année de BUT, ou titulaire d'un DUT obtenu en France dans une spécialité correspondante"
+   },
+   "to": {
+    "institution_id": "inst-concours-but-ensea",
+    "programme": "Cycles ingénieurs des écoles du concours B.U.T.",
+    "entry_level": "Cycle ingénieur (niveau d'entrée propre à chaque école)"
+   },
+   "eligibility": [
+    {
+     "text": "Concours B.U.T.3 ouvert aux étudiants inscrits en 3e année de BUT et aux titulaires d'un DUT obtenu en France dans une spécialité indiquée ; élèves ATS Génie industriel ou Génie civil de 2026-2027 admis pour l'ENS Paris-Saclay uniquement (nouvelle inscription sur le site du SCEI).",
+     "source_id": "src-i-concours-but-2027-brochure"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Un seul dossier pour l'ensemble des écoles du concours ; choix d'une option unique (génie électrique, génie mécanique ou génie civil) ; après étude du dossier, certaines écoles convoquent à un entretien ou à des oraux spécifiques ; l'admission est définitive sur présentation de la validation du BUT2, BUT3 ou DUT.",
+     "source_id": "src-i-concours-but-2027-brochure"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture de la pré-inscription",
+     "date": "2027-02-10",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Clôture de la pré-inscription",
+     "date": "2027-03-10",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Clôture des inscriptions (aucune inscription après)",
+     "date": "2027-03-11",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Fiches d'appréciation par les professeurs référents (début)",
+     "date": "2027-03-08",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Fiches d'appréciation par les professeurs référents (fin)",
+     "date": "2027-04-02",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Saisie des vœux (fin)",
+     "date": "2027-05-31",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Propositions d'intégration (début)",
+     "date": "2027-06-01",
+     "source_id": "src-i-concours-but-2027-brochure"
+    },
+    {
+     "label": "Propositions d'intégration (fin)",
+     "date": "2027-06-15",
+     "source_id": "src-i-concours-but-2027-brochure"
+    }
+   ],
+   "cost": {
+    "text": "Frais de dossier : 40 EUR fixes + 10 EUR par école (ECAM Louis de Broglie, ENSEA, ESEO, ICAM Strasbourg, ISAT, ECAM-EPMI, ENSTA), 10 EUR pour tous les campus ESIEA, 20 EUR pour tous les campus ESTP, 0 EUR pour l'ENS Paris-Saclay ; boursiers du gouvernement français exonérés de 50 % ; candidats inscrits uniquement à l'ENS Paris-Saclay exonérés.",
+    "source_id": "src-i-concours-but-2027-brochure"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
   }
  ]
 }

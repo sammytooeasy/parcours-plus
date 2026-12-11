@@ -354,6 +354,229 @@
      "change": "création (AIE A1b)"
     }
    ]
+  },
+  {
+   "id": "sciences-po-aix-concours-2e-annee-2027",
+   "type": "concours_candidat_libre",
+   "title": "Sciences Po Aix : concours d'entrée en 2e année (60 ECTS)",
+   "summary": "Concours écrit de 3 épreuves pour les candidats ayant validé au moins 60 ECTS, pour 30 places à Sciences Po Aix, le 20 mars 2027.",
+   "from": {
+    "level": "bac+1",
+    "requirement": "60 ECTS validés ou en cours de validation lors du concours"
+   },
+   "to": {
+    "institution_id": "inst-sciences-po-aix",
+    "programme": "Diplôme de Sciences Po Aix",
+    "entry_level": "2e année"
+   },
+   "eligibility": [
+    {
+     "text": "Accès exclusivement réservé aux candidats ayant validé, ou en cours de validation lors du concours, au minimum 60 ECTS.",
+     "source_id": "src-i-sciencespo-aix-admissions-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription sur la plateforme de Sciences Po Aix ; trois épreuves écrites : questions contemporaines (3 h, thèmes 2027 « Le pouvoir » et/ou « Les âges de la vie »), langue (1 h 30 : anglais, allemand, espagnol ou italien), spécialité (3 h : histoire, économie, science politique ou droit constitutionnel).",
+     "source_id": "src-i-sciencespo-aix-admissions-2027"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2027-01-06",
+     "source_id": "src-i-sciencespo-aix-admissions-2027"
+    },
+    {
+     "label": "Clôture des inscriptions",
+     "date": "2027-02-17",
+     "source_id": "src-i-sciencespo-aix-admissions-2027"
+    },
+    {
+     "label": "Concours écrit",
+     "date": "2027-03-20",
+     "source_id": "src-i-sciencespo-aix-admissions-2027"
+    }
+   ],
+   "cost": {
+    "text": "Frais d'inscription 120 EUR (60 EUR pour les boursiers).",
+    "source_id": "src-i-sciencespo-aix-admissions-2027"
+   },
+   "statistics": [
+    {
+     "label": "Places offertes",
+     "value": "30",
+     "year": 2027,
+     "source_id": "src-i-sciencespo-aix-admissions-2027"
+    }
+   ],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "sciences-po-aix-4e-annee-bac3-2027",
+   "type": "admission_sur_titre",
+   "title": "Sciences Po Aix : entrée en 4e année (couplée au Master 1) après un Bac+3",
+   "summary": "Recrutement sur dossier puis entretien pour les titulaires d'un Bac+3 (180 ECTS) ; 39 places ; la 4e année du diplôme est couplée au Master 1.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Bac+3 validé ou en cours d'obtention (180 ECTS)"
+   },
+   "to": {
+    "institution_id": "inst-sciences-po-aix",
+    "programme": "Diplôme de Sciences Po Aix",
+    "entry_level": "4e année (couplée au M1)"
+   },
+   "eligibility": [
+    {
+     "text": "Étudiants ayant validé, ou en cours d'obtention, un Bac+3 de 180 ECTS ; la 4e année du diplôme est couplée avec le Master 1.",
+     "source_id": "src-i-sciencespo-aix-admissions-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier en ligne (admissibilité), puis entretien de motivation et de connaissances pour les admissibles ; entretiens de fin mai à mi-juin ; résultats d'admission fin juin.",
+     "source_id": "src-i-sciencespo-aix-admissions-2027"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2027-01-07",
+     "source_id": "src-i-sciencespo-aix-admissions-2027"
+    },
+    {
+     "label": "Clôture des inscriptions",
+     "date": "2027-03-10",
+     "source_id": "src-i-sciencespo-aix-admissions-2027"
+    }
+   ],
+   "cost": {
+    "text": "Frais d'inscription 120 EUR (60 EUR pour les boursiers).",
+    "source_id": "src-i-sciencespo-aix-admissions-2027"
+   },
+   "statistics": [
+    {
+     "label": "Places offertes",
+     "value": "39",
+     "year": 2027,
+     "source_id": "src-i-sciencespo-aix-admissions-2027"
+    }
+   ],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "sciences-po-lyon-concours-2e-annee-2027",
+   "type": "concours_candidat_libre",
+   "title": "Sciences Po Lyon : concours « sciences sociales » d'entrée en 2e année",
+   "summary": "Concours écrit de 3 épreuves pour les candidats ayant 60 ECTS, destiné plus particulièrement aux étudiants issus de formations en sciences sociales ; nombre de places 2027 non encore communiqué.",
+   "from": {
+    "level": "bac+1",
+    "requirement": "60 ECTS validés ou en cours de validation à la rentrée suivant le concours"
+   },
+   "to": {
+    "institution_id": "inst-sciences-po-lyon",
+    "programme": "Diplôme de Sciences Po Lyon",
+    "entry_level": "2e année"
+   },
+   "eligibility": [
+    {
+     "text": "Ouvert aux candidats ayant validé, ou en cours de validation, au minimum une année d'enseignement supérieur (60 ECTS) à la rentrée qui suit le test.",
+     "source_id": "src-i-sciencespo-lyon-concours-2e-annee"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription en ligne sur le site dédié du concours ; trois épreuves écrites : dissertation de sciences sociales (3 h, coef. 3, thème 2027 « Décider »), épreuve sur ouvrage (2 h, coef. 3), langue vivante (1 h 30, coef. 2) ; résultats début mai 2027.",
+     "source_id": "src-i-sciencespo-lyon-concours-2e-annee"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Concours écrit (date en attente de validation selon la page)",
+     "date": "2027-03-27",
+     "source_id": "src-i-sciencespo-lyon-concours-2e-annee"
+    }
+   ],
+   "cost": {
+    "text": "Frais d'inscription 90 EUR (40 EUR pour les boursiers).",
+    "source_id": "src-i-sciencespo-lyon-concours-2e-annee"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "sciences-po-strasbourg-concours-4e-annee",
+   "type": "admission_sur_titre",
+   "title": "Sciences Po Strasbourg : concours d'entrée en 4e année",
+   "summary": "Concours ouvert aux titulaires d'une licence (180 ECTS) : admissibilité sur dossier (lettre, essai de deux pages, CV, relevés, deux langues), puis entretien ; une candidature distincte par filière ; page sans millésime ni dates.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Licence ou équivalent de 180 ECTS (ou en cours d'obtention)"
+   },
+   "to": {
+    "institution_id": "inst-sciences-po-strasbourg",
+    "programme": "Diplôme de Sciences Po Strasbourg",
+    "entry_level": "4e année"
+   },
+   "eligibility": [
+    {
+     "text": "Étudiants titulaires, ou en cours d'obtention, d'une licence ou équivalent d'au moins 180 ECTS ; les étudiants inscrits dans un autre IEP (hors Paris) ne peuvent pas passer le concours.",
+     "source_id": "src-i-sciencespo-strasbourg-4e-annee"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature via la plateforme eCandidat ; étape 1 d'éligibilité sur dossier ; frais à payer pour chaque candidature de filière ; entretien de motivation et de compétences pour les lauréats d'éligibilité.",
+     "source_id": "src-i-sciencespo-strasbourg-4e-annee"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": null,
+   "status": "UNVERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b) ; UNVERIFIED : page sans millésime ni calendrier 2027"
+    }
+   ]
   }
  ]
 }
