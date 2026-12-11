@@ -1,0 +1,52 @@
+/* Parcours+ — design tokens for the mockups (proposal, awaiting approval) */
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Hanken+Grotesk:wght@400;500;600&display=swap");
+
+:root {
+  --paper: #FFFFFF;
+  --mist: #F4F5FF;        /* panels, input halo */
+  --ink: #15163A;         /* text, deep indigo ink */
+  --ink-2: #565A7A;       /* secondary text */
+  --line: #E3E5F3;
+  --bleu: #2238F5;        /* the single accent: CTA, focus, active route */
+  --bleu-2: #8F98FF;      /* pixel field, mid */
+  --bleu-3: #CDD1FF;      /* pixel field, light */
+  --vert: #13A46B;        /* "vérifié" dot only */
+  --ambre: #B25E00;       /* "à vérifier" only */
+
+  --serif: "Instrument Serif", "Times New Roman", serif;
+  --sans: "Hanken Grotesk", system-ui, sans-serif;
+
+  /* type scale (ratio 1.25, base 16) */
+  --t-xs: .8rem; --t-s: .875rem; --t-m: 1rem; --t-l: 1.25rem; --t-xl: 1.95rem; --t-2xl: 3rem;
+  --t-display: clamp(3.4rem, 8.4vw, 7.6rem);
+
+  --r-s: 8px; --r-m: 14px; --r-pill: 999px;
+  --ease: cubic-bezier(.2, .7, .1, 1);
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-font-smoothing: antialiased; }
+body { background: var(--paper); color: var(--ink); font: 400 var(--t-m)/1.5 var(--sans); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--bleu); outline-offset: 3px; border-radius: 6px; }
+
+.brand { font: 400 1.7rem/1 var(--serif); letter-spacing: -.01em; text-decoration: none; }
+.brand b { font-weight: 400; color: var(--bleu); }
+
+/* pixel field canvas */
+.field { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+
+/* word-by-word reveal, the one orchestrated moment */
+.reveal .w { display: inline-block; opacity: 0; color: #B9BBD0; transform: translateY(.12em); filter: blur(2px);
+  animation: word .55s var(--ease) forwards; animation-delay: calc(var(--i) * 70ms); }
+@keyframes word { 60% { opacity: 1; filter: blur(0); } to { opacity: 1; color: var(--ink); transform: none; filter: none; } }
+.rise { opacity: 0; animation: rise .6s var(--ease) forwards; animation-delay: var(--d, 0ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal .w, .rise { animation: none; opacity: 1; color: var(--ink); transform: none; filter: none; }
+}
+
+/* ?still : final state, for screenshots and review */
+.still .reveal .w, .still .rise, .still .tag { animation: none !important; opacity: 1; transform: none; filter: none; }
+.still .reveal .w { color: var(--ink); }

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcours+ · Maquette accueil</title>
+<link rel="stylesheet" href="tokens.css">
+<script>if (/still/.test(location.search)) document.documentElement.classList.add("still")</script>
+<style>
+  body { min-height: 100svh; display: grid; grid-template-rows: auto 1fr auto; overflow-x: hidden; }
+  header, main, footer { position: relative; z-index: 1; }
+
+  header { display: flex; align-items: center; justify-content: space-between; padding: 22px clamp(18px, 3vw, 34px); }
+  nav { display: flex; gap: clamp(14px, 2.2vw, 30px); font-size: var(--t-s); font-weight: 500; }
+  nav a { text-decoration: none; display: inline-flex; align-items: center; gap: 7px; }
+  nav a:hover { color: var(--bleu); }
+  nav svg { width: 15px; height: 15px; }
+  .login { padding: 7px 14px; border: 1px solid var(--line); border-radius: var(--r-pill); background: #fff; }
+
+  main { display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; justify-items: center; text-align: center; padding: 2vh 20px 3vh; }
+  .eyebrow { font-size: var(--t-s); font-weight: 500; color: var(--ink-2); display: inline-flex; gap: 8px; align-items: center;
+    padding: 6px 13px 6px 10px; border-radius: var(--r-pill); background: rgba(255,255,255,.85); border: 1px solid var(--line); }
+  .eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: var(--bleu); }
+  h1 { font: 400 var(--t-display)/.9 var(--serif); letter-spacing: -.025em; margin: 22px 0 22px; }
+  h1 span.l { display: block; }
+  .sub { max-width: 34em; font-size: var(--t-l); line-height: 1.45; color: var(--ink); text-wrap: balance; }
+
+  form { margin-top: 30px; width: min(660px, 100%); padding: 5px; border-radius: 18px; background: var(--mist);
+    box-shadow: 0 0 0 1px #DADDFE; }
+  .box { display: flex; align-items: center; gap: 8px; background: #fff; border: 2px solid var(--bleu); border-radius: 14px; padding: 7px 7px 7px 18px; }
+  .box svg { width: 20px; flex: none; color: var(--ink-2); }
+  .box input { flex: 1; min-width: 0; border: 0; outline: 0; font: 400 1.15rem var(--sans); color: var(--ink); background: transparent; padding: 12px 4px; }
+  .box input::placeholder { color: #8B8FA8; }
+  .cta { border: 0; background: var(--bleu); color: #fff; font: 600 1.05rem var(--sans); padding: 15px 24px; border-radius: 10px; cursor: pointer; white-space: nowrap; }
+  .cta:hover { background: #142BD9; }
+
+  .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 16px; }
+  .chips button { font: 500 var(--t-s) var(--sans); color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: var(--r-pill);
+    padding: 7px 14px; cursor: pointer; transition: border-color .2s, color .2s; }
+  .chips button:hover { border-color: var(--bleu); color: var(--bleu); }
+
+  .demo { margin-top: 16px; font: 600 var(--t-s) var(--sans); color: var(--bleu); background: none; border: 0; cursor: pointer;
+    text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+
+  .pillars { display: flex; justify-content: center; margin-top: 34px; list-style: none; padding: 0; }
+  .pillars li { display: flex; align-items: center; gap: 10px; padding: 0 clamp(14px, 2.4vw, 30px); font-weight: 600; font-size: var(--t-m); }
+  .pillars li + li { border-left: 1px solid var(--line); }
+  .pillars .ic { width: 28px; height: 28px; border-radius: 50%; background: var(--mist); color: var(--bleu); display: grid; place-items: center; }
+  .pillars .ic svg { width: 15px; height: 15px; }
+
+  footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 16px clamp(18px, 3vw, 34px) 20px;
+    font-size: var(--t-xs); color: var(--ink-2); }
+  footer .src { display: inline-flex; gap: 7px; align-items: center; }
+  footer .src i { width: 6px; height: 6px; border-radius: 50%; background: var(--vert); }
+
+  /* floating pathway tags in the pixel field (real pathway types, not testimonials) */
+  .tag { position: fixed; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 8px; opacity: 0;
+    animation: pop .5s var(--ease) forwards; pointer-events: none; }
+  .tag .pill { font-size: var(--t-xs); font-weight: 600; background: #fff; border: 1px solid var(--line); border-radius: var(--r-pill);
+    padding: 5px 11px; display: flex; gap: 6px; align-items: center; white-space: nowrap; box-shadow: 0 6px 18px -10px rgba(21,22,58,.35); }
+  .tag .pill i { width: 6px; height: 6px; border-radius: 50%; background: var(--vert); }
+  .tag .pill em { font-style: normal; color: var(--ink-2); font-weight: 500; }
+  .tag .node { width: 40px; height: 40px; border-radius: 50%; background: #fff; border: 1px solid var(--line); display: grid; place-items: center;
+    font: 400 1.25rem var(--serif); color: var(--bleu); box-shadow: 0 0 0 7px rgba(255,255,255,.7); }
+  @keyframes pop { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+
+  @media (max-width: 900px) { .tag { display: none; } }
+  @media (max-width: 640px) {
+    h1 { font-size: 11.6vw; }
+    .box input { font-size: 1rem; }
+    header { padding: 16px 18px; }
+    nav a:not(.login) { display: none; }
+    .sub { font-size: var(--t-m); }
+    .box { flex-wrap: wrap; padding: 6px; } .box svg { display: none; }
+    .box input { flex-basis: 100%; padding: 12px; } .cta { width: 100%; }
+    .pillars { flex-direction: column; gap: 12px; align-items: center; margin-top: 26px; }
+    .pillars li + li { border: 0; }
+  }
+  @media (max-width: 380px) { .box input { font-size: .94rem; } } /* full placeholder readable on 360 px phones */
+  @media (prefers-reduced-motion: reduce) { .tag { animation: none; opacity: 1; } }
+</style>
+</head>
+<body>
+<canvas class="field" aria-hidden="true"></canvas>
+
+<header>
+  <a class="brand" href="#">Parcours<b>+</b></a>
+  <nav aria-label="Navigation principale">
+    <a href="#">Comment ça marche</a>
+    <a href="#">Les voies parallèles</a>
+    <a href="#" class="login"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg>Connexion</a>
+  </nav>
+</header>
+
+<main>
+  <p class="eyebrow rise" style="--d:0ms"><i></i>Votre stratégie Parcoursup, optimisée.</p>
+  <h1 class="reveal" aria-label="10 vœux stratégiques. Bien plus de possibilités.">
+    <span class="l"><span class="w" style="--i:1">10</span> <span class="w" style="--i:2">vœux</span> <span class="w" style="--i:3">stratégiques.</span></span>
+    <span class="l"><span class="w" style="--i:4">Bien</span> <span class="w" style="--i:5">plus</span> <span class="w" style="--i:6">de</span> <span class="w" style="--i:7">possibilités.</span></span>
+  </h1>
+  <p class="sub rise" style="--d:480ms">Optimisez vos vœux selon votre profil, et découvrez les voies méconnues vers votre école de rêve.</p>
+
+  <form class="rise" style="--d:600ms" role="search" onsubmit="return false">
+    <div class="box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" aria-label="Formation de rêve" placeholder="Quelle est votre formation de rêve ?" autocomplete="off">
+      <button class="cta">Créer ma stratégie</button>
+    </div>
+  </form>
+
+  <div class="chips rise" style="--d:700ms" aria-label="Exemples">
+    <button>HEC Paris</button><button>Polytechnique</button><button>Médecine</button><button>Sciences Po</button><button>Dauphine</button>
+  </div>
+
+  <button class="demo rise" style="--d:760ms">Découvrir un exemple de stratégie</button>
+
+  <ul class="pillars rise" style="--d:820ms">
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h10v2H4z"/></svg></span>10 vœux stratégiques</li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4v6a6 6 0 0 0 6 6h8m-4-4 4 4-4 4M5 4h0"/></svg></span>Admissions parallèles</li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.4 7.6H22l-6.2 4.5 2.4 7.6L12 17.2l-6.2 4.5 2.4-7.6L2 9.6h7.6z"/></svg></span>Opportunités méconnues</li>
+  </ul>
+</main>
+
+<!-- Pathway tags: generic pathway types documented in the engine, appear after the headline -->
+<div class="tag" style="left:9%; top:13%; animation-delay:1.3s"><span class="pill"><i></i>Admission sur titre <em>après une licence</em></span><span class="node">+</span></div>
+<div class="tag" style="right:8%; top:58%; animation-delay:1.9s"><span class="pill"><i></i>Double licence <em>éco-maths</em></span><span class="node">+</span></div>
+<div class="tag" style="left:11%; top:66%; animation-delay:2.5s"><span class="pill"><i></i>Bachelor <em>à l'étranger</em></span><span class="node">+</span></div>
+
+<footer>
+  <span class="src"><i></i>Basé sur les données ouvertes de Parcoursup, session 2025</span>
+  <span>Service indépendant, non affilié à Parcoursup ni au ministère.</span>
+</footer>
+
+<script src="field.js"></script>
+</body>
+</html>

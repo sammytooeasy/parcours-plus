@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcours+ · Maquette résultats</title>
+<link rel="stylesheet" href="tokens.css">
+<script>if (/still/.test(location.search)) document.documentElement.classList.add("still")</script>
+<style>
+  header, main, footer { position: relative; z-index: 1; }
+  .field { position: absolute; height: 520px; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 22px clamp(18px, 3vw, 34px); }
+  header nav { display: flex; gap: 10px; font-size: var(--t-s); font-weight: 500; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 10px; border: 1px solid var(--line); background: #fff;
+    font: 600 var(--t-s) var(--sans); color: var(--ink); text-decoration: none; cursor: pointer; }
+  .btn.primary { background: var(--bleu); border-color: var(--bleu); color: #fff; }
+  .btn svg { width: 15px; height: 15px; }
+
+  main { width: min(1120px, 100% - 36px); margin: 0 auto; }
+
+  /* dream block */
+  .dream { text-align: center; padding: 34px 0 30px; }
+  .dream .kicker { font-size: var(--t-s); color: var(--ink-2); font-weight: 500; }
+  .dream h1 { font: 400 clamp(3.6rem, 10vw, 8.2rem)/.88 var(--serif); letter-spacing: -.025em; margin: 10px 0 18px; }
+  .profile { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .profile span { font-size: var(--t-s); padding: 6px 12px; border-radius: var(--r-pill); background: rgba(255,255,255,.9); border: 1px solid var(--line); }
+  .profile b { font-weight: 600; }
+  .profile .edit { color: var(--bleu); font-weight: 600; border-color: transparent; background: none; text-decoration: underline; text-underline-offset: 3px; }
+
+  /* the 10 wishes as 10 squares: the pixel motif becomes the counter */
+  .slots { margin: 34px auto 0; width: min(760px, 100%); background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px;
+    display: grid; grid-template-columns: auto 1fr; gap: 6px 22px; align-items: center; box-shadow: 0 18px 40px -28px rgba(21,22,58,.35); }
+  .slots .count { grid-row: span 2; font: 400 3.2rem/1 var(--serif); }
+  .slots .count small { font: 500 var(--t-s) var(--sans); color: var(--ink-2); display: block; margin-top: 2px; }
+  .squares { display: flex; gap: 6px; }
+  .squares i { flex: 1; height: 26px; border-radius: 4px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: var(--t-xs); color: var(--ink-2); }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend i { width: 10px; height: 10px; border-radius: 2px; }
+  .c-amb { background: var(--bleu); } .c-coeur { background: #7F89FF; }
+  .c-alt { background: #fff; box-shadow: inset 0 0 0 2px #7F89FF; } .c-filet { background: repeating-linear-gradient(135deg, #C9CDFF 0 3px, #fff 3px 6px); box-shadow: inset 0 0 0 1px #9AA2FF; }
+
+  .data-note { text-align: center; font-size: var(--t-xs); color: var(--ink-2); margin-top: 12px; }
+  .data-note i { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--vert); margin-right: 6px; vertical-align: 1px; }
+
+  /* categories */
+  .cat { margin-top: 64px; }
+  .cat-head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
+  .cat-head h2 { font: 400 var(--t-2xl)/1 var(--serif); letter-spacing: -.01em; }
+  .cat-head .n { font-weight: 600; font-size: var(--t-s); display: inline-flex; gap: 7px; align-items: center; }
+  .cat-head .n i { width: 12px; height: 12px; border-radius: 3px; }
+  .cat-head p { margin-left: auto; max-width: 30em; color: var(--ink-2); font-size: var(--t-s); }
+
+  .wish { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) 150px; gap: 20px; align-items: center; padding: 18px 4px; border-bottom: 1px solid var(--line); }
+  .wish h3 { font: 600 var(--t-l)/1.25 var(--sans); }
+  .wish .prog { color: var(--ink-2); font-size: var(--t-s); margin-top: 3px; }
+  .ind { font-size: var(--t-s); }
+  .ind .rate { font: 400 var(--t-xl)/1 var(--serif); }
+  .ind .rate small { font: 500 var(--t-xs) var(--sans); color: var(--ink-2); margin-left: 6px; }
+  .bar { height: 6px; border-radius: 3px; background: var(--mist); margin: 8px 0 5px; overflow: hidden; display: flex; }
+  .bar b { background: var(--bleu); } .bar s { background: #A9B0FF; }
+  .ind .cap { font-size: var(--t-xs); color: var(--ink-2); }
+  .wish .act { display: flex; justify-content: flex-end; gap: 8px; }
+  .icon-btn { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 10px; border: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer; }
+  .icon-btn svg { width: 16px; height: 16px; }
+  .icon-btn.on { background: var(--bleu); border-color: var(--bleu); color: #fff; }
+
+  /* expanded detail */
+  .detail { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; margin-top: 6px; padding: 18px 20px;
+    background: var(--mist); border-radius: var(--r-m); font-size: var(--t-s); }
+  .detail h4 { font: 600 var(--t-xs)/1.3 var(--sans); color: var(--ink-2); margin-bottom: 6px; }
+  .detail ul { padding-left: 1em; } .detail li + li { margin-top: 3px; }
+  .steps { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+  .steps span { padding: 2px 8px; border-radius: 6px; background: #fff; border: 1px solid var(--line); font-size: var(--t-xs); font-weight: 600; }
+  .steps em { font-style: normal; color: var(--bleu); }
+  .detail a { color: var(--bleu); font-weight: 600; }
+  .flag { display: inline-flex; gap: 6px; align-items: center; font-size: var(--t-xs); font-weight: 600; color: var(--ambre); margin-top: 6px; }
+  .note { margin-top: 12px; font-size: var(--t-xs); color: var(--ink-2); }
+
+  /* parallel routes */
+  .routes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 22px; }
+  .route { min-width: 0; padding: 22px; border-radius: 18px; border: 1px solid var(--line); background: #fff; display: flex; flex-direction: column; gap: 12px; }
+  .route.lead { grid-column: 1 / -1; border: 2px solid var(--bleu); }
+  .route h3 { font: 400 var(--t-xl)/1.1 var(--serif); }
+  .route p { font-size: var(--t-s); color: var(--ink-2); }
+  .track { display: flex; align-items: center; gap: 0; overflow-x: auto; padding: 4px 0; }
+  .track span { flex: none; font-size: var(--t-xs); font-weight: 600; padding: 7px 11px; border-radius: 8px; background: var(--mist); }
+  .track span.goal { background: var(--bleu); color: #fff; }
+  .track i { flex: none; width: 26px; height: 2px; background: var(--bleu); }
+  .track i.dash { background: repeating-linear-gradient(90deg, var(--bleu) 0 5px, transparent 5px 9px); }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: var(--t-xs); margin-top: auto; }
+  .meta a { color: var(--bleu); font-weight: 600; }
+  .ok { color: var(--vert); font-weight: 600; } .tbv { color: var(--ambre); font-weight: 600; }
+
+  /* overlooked */
+  .gems { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 22px; border-top: 1px solid var(--line); }
+  .gem { padding: 20px 20px 20px 0; border-bottom: 1px solid var(--line); }
+  .gem:not(:nth-child(3n+1)) { padding-left: 20px; border-left: 1px solid var(--line); }
+  .gem .rate { font: 400 2.4rem/1 var(--serif); color: var(--bleu); }
+  .gem .rate small { font: 500 var(--t-xs) var(--sans); color: var(--ink-2); margin-left: 6px; }
+  .gem h3 { font: 600 var(--t-m)/1.3 var(--sans); margin-top: 10px; }
+  .gem p { font-size: var(--t-s); color: var(--ink-2); }
+
+  .save { margin: 70px auto 0; text-align: center; padding: 40px 20px; border-radius: 22px; background: var(--mist); }
+  .save h2 { font: 400 var(--t-2xl)/1 var(--serif); }
+  .save p { color: var(--ink-2); margin: 10px auto 20px; max-width: 34em; }
+
+  footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 40px clamp(18px, 3vw, 34px) 26px; font-size: var(--t-xs); color: var(--ink-2); }
+
+  @media (max-width: 900px) {
+    .wish { grid-template-columns: 1fr auto; }
+    .wish .ind { grid-column: 1 / -1; grid-row: 2; }
+    .detail { grid-template-columns: 1fr 1fr; }
+    .routes, .gems { grid-template-columns: 1fr; }
+    .gem:not(:nth-child(3n+1)) { padding-left: 0; border-left: 0; }
+    .cat-head p { margin-left: 0; }
+  }
+  @media (max-width: 560px) {
+    header nav .btn:not(.primary) { display: none; }
+    .slots { grid-template-columns: 1fr; } .slots .count { grid-row: auto; }
+    .detail { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<canvas class="field" aria-hidden="true"></canvas>
+<script>window.FIELD_BLOBS = [{x:.1,y:.35,r:260,p:0},{x:.9,y:.45,r:280,p:2},{x:.55,y:-.1,r:220,p:1}]; window.FIELD_CLEAR = {x:.5,y:.45,rx:.32,ry:.5};</script>
+
+<header>
+  <a class="brand" href="accueil.html">Parcours<b>+</b></a>
+  <nav>
+    <a class="btn" href="#">Modifier mon profil</a>
+    <a class="btn primary" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Enregistrer ma stratégie</a>
+  </nav>
+</header>
+
+<main>
+  <section class="dream">
+    <p class="kicker rise">Votre objectif</p>
+    <h1 class="reveal" aria-label="HEC Paris"><span class="w" style="--i:1">HEC</span> <span class="w" style="--i:2">Paris</span></h1>
+    <div class="profile rise" style="--d:300ms">
+      <span>Moyenne <b>14,5</b></span><span>Maths <b>15</b></span><span>Lieu <b>Île-de-France</b></span><span>Voie principale <b>prépa ECG</b></span>
+      <a class="edit" href="#">Modifier</a>
+    </div>
+
+    <div class="slots rise" style="--d:450ms">
+      <div class="count">10<small>vœux sur 10</small></div>
+      <div class="squares" aria-label="3 Ambition, 4 Cœur de stratégie, 2 Alternatives, 1 Filet de sécurité">
+        <i class="c-amb"></i><i class="c-amb"></i><i class="c-amb"></i>
+        <i class="c-coeur"></i><i class="c-coeur"></i><i class="c-coeur"></i><i class="c-coeur"></i>
+        <i class="c-alt"></i><i class="c-alt"></i><i class="c-filet"></i>
+      </div>
+      <div class="legend">
+        <span><i class="c-amb"></i>Ambition 3</span><span><i class="c-coeur"></i>Cœur de stratégie 4</span>
+        <span><i class="c-alt"></i>Alternatives 2</span><span><i class="c-filet"></i>Filet de sécurité 1</span>
+      </div>
+    </div>
+    <p class="data-note"><i></i>Basé sur les données ouvertes de Parcoursup, session 2025. Indicateurs historiques : ce ne sont pas des probabilités d'admission.</p>
+  </section>
+
+  <!-- AMBITION -->
+  <section class="cat" aria-labelledby="h-amb">
+    <div class="cat-head">
+      <h2 id="h-amb">Ambition</h2><span class="n"><i class="c-amb"></i>3 vœux</span>
+      <p>Les admis 2025 avaient presque tous une mention Bien ou Très bien, ou le taux d'accès est bas.</p>
+    </div>
+
+    <article class="wish">
+      <div><h3>Lycée Notre Dame du Grandchamp</h3><p class="prog">Prépa ECG · Mathématiques approfondies + HGG · Versailles</p></div>
+      <div class="ind"><span class="rate">22 %<small>taux d'accès 2025</small></span>
+        <div class="bar"><b style="width:83%"></b><s style="width:17%"></s></div>
+        <span class="cap">100 % des admis avec au moins la mention Bien</span></div>
+      <div class="act"><button class="icon-btn on" aria-label="Retirer de ma liste"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="icon-btn" aria-expanded="true" aria-label="Masquer le détail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 15 6-6 6 6"/></svg></button></div>
+      <div class="detail">
+        <div><h4>Pourquoi ce vœu</h4><ul><li>Prépa ECG, la voie principale vers les concours de HEC Paris.</li><li>Dans le lieu choisi.</li><li>Votre moyenne est sous celle de la plupart des admis.</li></ul></div>
+        <div><h4>Chemin vers HEC Paris</h4><div class="steps"><span>Terminale</span><em>›</em><span>Prépa ECG, 2 ans</span><em>›</em><span>Concours</span><em>›</em><span>HEC Paris</span></div></div>
+        <div><h4>Conditions</h4><p>Formation sélective, examen du dossier. 67 places en 2025.</p><p class="note">Option maths approfondies : à choisir selon votre vrai niveau.</p></div>
+        <div><h4>Sources</h4><p><a href="https://dossierappel.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=31268&typeBac=0&originePc=0">Fiche Parcoursup de la formation</a></p><p><a href="https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-parcoursup/">Données ouvertes Parcoursup 2025</a></p></div>
+      </div>
+    </article>
+    <article class="wish">
+      <div><h3>Lycée Madeleine Daniélou</h3><p class="prog">Prépa ECG · Mathématiques appliquées + ESH · Rueil-Malmaison</p></div>
+      <div class="ind"><span class="rate">11 %<small>taux d'accès 2025</small></span><div class="bar"><b style="width:88%"></b><s style="width:12%"></s></div><span class="cap">100 % des admis avec au moins la mention Bien</span></div>
+      <div class="act"><button class="icon-btn" aria-label="Ajouter à ma liste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="icon-btn" aria-expanded="false" aria-label="Voir le détail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button></div>
+    </article>
+    <article class="wish">
+      <div><h3>Lycée Hoche</h3><p class="prog">Prépa ECG · Mathématiques appliquées + HGG · Versailles</p></div>
+      <div class="ind"><span class="rate">24 %<small>taux d'accès 2025</small></span><div class="bar"><b style="width:58%"></b><s style="width:42%"></s></div><span class="cap">100 % des admis avec au moins la mention Bien</span></div>
+      <div class="act"><button class="icon-btn" aria-label="Ajouter à ma liste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="icon-btn" aria-expanded="false" aria-label="Voir le détail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button></div>
+    </article>
+  </section>
+
+  <!-- COEUR -->
+  <section class="cat" aria-labelledby="h-coeur">
+    <div class="cat-head">
+      <h2 id="h-coeur">Cœur de stratégie</h2><span class="n"><i class="c-coeur"></i>4 vœux</span>
+      <p>Votre moyenne est dans la fourchette des admis 2025.</p>
+    </div>
+    <article class="wish">
+      <div><h3>Lycée Carnot</h3><p class="prog">Prépa ECG · Mathématiques appliquées + ESH · Paris 17e</p></div>
+      <div class="ind"><span class="rate">29 %<small>taux d'accès 2025</small></span><div class="bar"><b style="width:40%"></b><s style="width:53%"></s></div><span class="cap">93 % des admis avec au moins la mention Bien</span></div>
+      <div class="act"><button class="icon-btn on" aria-label="Retirer de ma liste"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="icon-btn" aria-expanded="false" aria-label="Voir le détail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button></div>
+    </article>
+    <article class="wish">
+      <div><h3>Lycée Montaigne</h3><p class="prog">Prépa ECG · Mathématiques appliquées + ESH · Paris 6e</p></div>
+      <div class="ind"><span class="rate">26 %<small>taux d'accès 2025</small></span><div class="bar"><b style="width:38%"></b><s style="width:54%"></s></div><span class="cap">92 % des admis avec au moins la mention Bien</span></div>
+      <div class="act"><button class="icon-btn" aria-label="Ajouter à ma liste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="icon-btn" aria-expanded="false" aria-label="Voir le détail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button></div>
+    </article>
+    <article class="wish">
+      <div><h3>Lycée Saint Michel de Picpus</h3><p class="prog">Prépa ECG · Mathématiques approfondies + ESH · Paris 12e</p></div>
+      <div class="ind"><span class="rate">30 %<small>taux d'accès 2025</small></span><div class="bar"><b style="width:48%"></b><s style="width:43%"></s></div><span class="cap">91 % des admis avec au moins la mention Bien</span></div>
+      <div class="act"><button class="icon-btn" aria-label="Ajouter à ma liste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="icon-btn" aria-expanded="false" aria-label="Voir le détail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button></div>
+    </article>
+    <article class="wish">
+      <div><h3>Lycée Marcelin Berthelot</h3><p class="prog">Prépa ECG · Mathématiques appliquées + ESH · Saint-Maur-des-Fossés</p></div>
+      <div class="ind"><span class="rate">23 %<small>taux d'accès 2025</small></span><div class="bar"><b style="width:19%"></b><s style="width:71%"></s></div><span class="cap">90 % des admis avec au moins la mention Bien</span></div>
+      <div class="act"><button class="icon-btn" aria-label="Ajouter à ma liste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="icon-btn" aria-expanded="false" aria-label="Voir le détail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button></div>
+    </article>
+  </section>
+
+  <!-- ALTERNATIVES -->
+  <section class="cat" aria-labelledby="h-alt">
+    <div class="cat-head">
+      <h2 id="h-alt">Alternatives</h2><span class="n"><i class="c-alt"></i>2 vœux</span>
+      <p>Votre moyenne est au-dessus de la plupart des admis 2025. Une autre porte vers le même objectif.</p>
+    </div>
+    <article class="wish">
+      <div><h3>Lycée Lavoisier</h3><p class="prog">Prépa ECG · Mathématiques approfondies + HGG · Paris 5e</p></div>
+      <div class="ind"><span class="rate">54 %<small>taux d'accès 2025</small></span><div class="bar"><b style="width:12%"></b><s style="width:53%"></s></div><span class="cap">65 % des admis avec au moins la mention Bien</span></div>
+      <div class="act"><button class="icon-btn" aria-label="Ajouter à ma liste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="icon-btn" aria-expanded="false" aria-label="Voir le détail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button></div>
+    </article>
+    <article class="wish">
+      <div><h3>Université Panthéon-Assas, antenne de Melun</h3><p class="prog">Licence Économie et gestion · Sciences numériques pour l'économie et la gestion · Melun</p></div>
+      <div class="ind"><span class="rate">43 %<small>taux d'accès 2025</small></span><div class="bar"><b style="width:0%"></b><s style="width:20%"></s></div><span class="cap">20 % des admis avec au moins la mention Bien</span></div>
+      <div class="act"><button class="icon-btn" aria-label="Ajouter à ma liste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="icon-btn" aria-expanded="true" aria-label="Masquer le détail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 15 6-6 6 6"/></svg></button></div>
+      <div class="detail">
+        <div><h4>Pourquoi ce vœu</h4><ul><li>Une licence d'économie-gestion ouvre l'admission sur titre à bac+3.</li><li>Votre moyenne est au-dessus de la plupart des admis.</li></ul></div>
+        <div><h4>Chemin vers HEC Paris</h4><div class="steps"><span>Licence, 3 ans</span><em>›</em><span>Admission sur titre</span><em>›</em><span>HEC Paris, M1</span></div></div>
+        <div><h4>Conditions</h4><p>Licence : examen du dossier. Admission sur titre : bac+3 (180 ECTS).</p></div>
+        <div><h4>Sources</h4><p><a href="https://dossierappel.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=47502&typeBac=0&originePc=0">Fiche Parcoursup</a></p><p><a href="https://www.hec.edu/fr/grande-ecole-master-management/admissions">HEC Paris : admissions Grande École</a></p></div>
+      </div>
+    </article>
+  </section>
+
+  <!-- FILET -->
+  <section class="cat" aria-labelledby="h-filet">
+    <div class="cat-head">
+      <h2 id="h-filet">Filet de sécurité</h2><span class="n"><i class="c-filet"></i>1 vœu</span>
+      <p>Licence non sélective, taux d'accès de 90 % ou plus. Les candidats de l'académie sont prioritaires.</p>
+    </div>
+    <article class="wish">
+      <div><h3>Université d'Artois</h3><p class="prog">Licence Économie et gestion · Arras</p>
+        <p class="flag"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 1 21h22zm-1 7h2v6h-2zm0 8h2v2h-2z"/></svg>Hors Île-de-France : aucune licence d'économie-gestion non sélective dans vos lieux en 2025</p></div>
+      <div class="ind"><span class="rate">100 %<small>taux d'accès 2025</small></span><div class="bar"><b style="width:3%"></b><s style="width:7%"></s></div><span class="cap">10 % des admis avec au moins la mention Bien</span></div>
+      <div class="act"><button class="icon-btn" aria-label="Ajouter à ma liste"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="icon-btn" aria-expanded="false" aria-label="Voir le détail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg></button></div>
+    </article>
+  </section>
+
+  <!-- VOIES PARALLELES -->
+  <section class="cat" aria-labelledby="h-voies">
+    <div class="cat-head">
+      <h2 id="h-voies">Vos voies parallèles</h2>
+      <p>Si la prépa ne mène pas à HEC Paris, ces voies y mènent aussi, ou vers une école proche.</p>
+    </div>
+    <div class="routes">
+      <article class="route lead">
+        <h3>Licence, puis admission sur titre</h3>
+        <div class="track"><span>Terminale</span><i></i><span>L1</span><i></i><span>L2</span><i></i><span>L3, candidature</span><i class="dash"></i><span class="goal">HEC Paris, entrée en M1</span></div>
+        <p>Une licence d'économie ou de gestion, puis une candidature en admission sur titre à bac+3 (180 ECTS). Visez la tête de promo dès le premier semestre, construisez votre dossier en L2 : anglais, test d'aptitude demandé par l'école, premier stage.</p>
+        <div class="meta"><span class="ok">● Source officielle</span><a href="https://www.hec.edu/fr/grande-ecole-master-management/admissions">HEC Paris : admissions Grande École</a><a href="https://em-lyon.com/fr/etudiant/guides/admission-parallele-ecole-decommerce">emlyon : guide de l'admission parallèle</a></div>
+      </article>
+      <article class="route">
+        <h3>Refaire la deuxième année de prépa</h3>
+        <div class="track"><span>Prépa ECG, 2 ans</span><i></i><span>Concours</span><i class="dash"></i><span>Cube</span><i></i><span class="goal">HEC Paris</span></div>
+        <p>Le « cube » : refaire la deuxième année et repasser les concours. Ou intégrer la meilleure école obtenue aux mêmes concours : ESSEC, ESCP, EDHEC, emlyon.</p>
+        <div class="meta"><span class="tbv">● Source officielle à ajouter</span></div>
+      </article>
+      <article class="route">
+        <h3>Bachelor HEC Lausanne, à l'UNIL</h3>
+        <div class="track"><span>Terminale</span><i></i><span class="goal">Bachelor, Suisse</span></div>
+        <p>CHF 580 par semestre. Date limite : 30/04/2027. Conditions de notes selon votre bac : à vérifier.</p>
+        <div class="meta"><span class="ok">● Vérifié le 10/12/2026</span><a href="https://www.unil.ch/unil/fr/home/menuinst/etudier/bachelors/management.html">Université de Lausanne</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- OPPORTUNITES -->
+  <section class="cat" aria-labelledby="h-gems">
+    <div class="cat-head">
+      <h2 id="h-gems">Opportunités méconnues</h2>
+      <p>Prépas ECG d'Île-de-France avec un taux d'accès de 50 % ou plus en 2025. Moins citées, souvent plus accessibles.</p>
+    </div>
+    <div class="gems">
+      <article class="gem"><span class="rate">64 %<small>taux d'accès 2025</small></span><h3>Lycée Alexandre Dumas</h3><p>Prépa ECG, maths appliquées + ESH · Saint-Cloud</p></article>
+      <article class="gem"><span class="rate">54 %<small>taux d'accès 2025</small></span><h3>Lycée Alfred Kastler</h3><p>Prépa ECG, maths appliquées + ESH · Cergy</p></article>
+      <article class="gem"><span class="rate">53 %<small>taux d'accès 2025</small></span><h3>Lycée Jeanne d'Albret</h3><p>Prépa ECG, maths appliquées + HGG · Saint-Germain-en-Laye</p></article>
+    </div>
+  </section>
+
+  <section class="save">
+    <h2>Gardez votre stratégie à jour.</h2>
+    <p>Enregistrez-la dans votre espace pour l'ajuster jusqu'à la confirmation des vœux, et la partager avec un professeur ou un parent.</p>
+    <a class="btn primary" href="#">Enregistrer ma stratégie</a>
+  </section>
+</main>
+
+<footer>
+  <span>Basé sur les données ouvertes de Parcoursup, session 2025 (Licence Ouverte).</span>
+  <span>Service indépendant, non affilié à Parcoursup ni au ministère.</span>
+</footer>
+<script src="field.js"></script>
+</body>
+</html>
