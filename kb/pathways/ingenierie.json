@@ -723,33 +723,501 @@
    "id": "ponts-admission-licence-1re-annee-cycle-ingenieur",
    "type": "admission_sur_titre",
    "title": "École des Ponts ParisTech : admission sur titres après une licence",
-   "summary": "Piste : brochure 2026-2027 (lue seulement via un résumé de recherche) indiquant 10 places pour une licence scientifique avec mention bien ; non confirmée pour 2027.",
+   "summary": "Admission en 1re année du cycle ingénieur pour les licenciés d'une licence scientifique ; deux pages officielles divergent sur le seuil de mention (Assez Bien sur la page web, Bien sur la brochure 2026-2027).",
    "from": {
     "level": "bac+3",
-    "requirement": "Licence française scientifique avec mention Bien (à confirmer)"
+    "requirement": "Licence française en mathématiques, mécanique, physique, informatique, génie civil ou sciences de l'ingénieur, avec mention Assez Bien (page web) ou Bien (brochure 2026-2027)"
    },
    "to": {
     "institution_id": "inst-ecole-des-ponts",
     "programme": "Cycle ingénieur",
     "entry_level": "1re année"
    },
-   "eligibility": [],
-   "procedure": [],
+   "eligibility": [
+    {
+     "text": "Page web : étudiants en dernière année de licence en mathématiques, mécanique, physique, informatique, génie civil ou sciences de l'ingénieur, avec au moins une mention « Assez Bien » ; admission définitive sous réserve de validation de la licence.",
+     "source_id": "src-i-ponts-licence-en"
+    },
+    {
+     "text": "Brochure 2026-2027 : admissibilité sous réserve d'une licence d'une université française avec mention bien ; 10 places offertes.",
+     "source_id": "src-i-ponts-plaquette-2026-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Calendrier de la page web : ouverture des candidatures en janvier, clôture mi-mars, épreuves écrites (QCM et français) en avril, oraux de mi-mai à mi-juin, résultats mi-juin. La brochure renvoie à GEI-UNIV pour la procédure.",
+     "source_id": "src-i-ponts-licence-en"
+    }
+   ],
    "dates": [],
    "cost": {
     "text": null,
     "source_id": null
    },
-   "statistics": [],
+   "statistics": [
+    {
+     "label": "Places offertes en 1re année par la voie licence",
+     "value": "10",
+     "year": 2026,
+     "source_id": "src-i-ponts-plaquette-2026-2027"
+    }
+   ],
    "academic_year": "2027-2028",
-   "status": "UNVERIFIED",
-   "provenance": "search",
+   "status": "CONFLICTING",
+   "provenance": "official_site",
    "lead_source_id": null,
    "last_verified": "2026-12-11",
    "history": [
     {
      "date": "2026-12-11",
      "change": "création"
+    },
+    {
+     "date": "2026-12-11",
+     "change": "A1b : brochure 2026-2027 et page web Ponts lues ; seuil de mention divergent (Bien vs Assez Bien) -> CONFLICTING ; la page web mentionne aussi 2025-2026 pour le niveau M1, millésime ancien"
+    }
+   ]
+  },
+  {
+   "id": "polytech-peip2-concours-sur-titres-bac1",
+   "type": "admission_sur_titre",
+   "title": "Réseau Polytech : entrée en 2e année du PeiP après un Bac+1 (concours sur titres)",
+   "summary": "Concours sur titres, dossier unique, pour intégrer la 2e année du PeiP généraliste (PeiP A) des écoles Polytech ; la validation du PeiP donne ensuite accès au cycle ingénieur sous statut étudiant.",
+   "from": {
+    "level": "bac+1",
+    "requirement": "Bac+1 en cours (L1 scientifique/technique dont LAS, double licence, CUPGE, CPGE scientifique hors BCPST/TB/TPC, cycle préparatoire intégré hors Geipi Polytech) ou bac général scientifique"
+   },
+   "to": {
+    "institution_id": "inst-reseau-polytech",
+    "programme": "PeiP généraliste (PeiP A) puis cycle ingénieur",
+    "entry_level": "PeiP 2 (rentrée fin août - début sept. 2027)"
+   },
+   "eligibility": [
+    {
+     "text": "Profils acceptés : bac général scientifique (la page indique « obtenu en 2025 »), ou bac+1 en cours avec inscription en France : 1re année de licence scientifique ou technique (LAS incluse), double licence, CUPGE, CPGE scientifique (sauf BCPST, TB, TPC), cycle préparatoire intégré hors écoles du concours Geipi Polytech ; validation du bac+1 demandée en cas d'admission. Pas d'accès au PeiP B (biologie) après un bac+1.",
+     "source_id": "src-i-polytech-apres-bac1"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier unique de candidature ; admissibilité sur dossier puis entretien obligatoire ; après validation du PeiP, affectation en cycle ingénieur selon les vœux, les résultats depuis le bac et les places (environ 80 % obtiennent leur premier choix).",
+     "source_id": "src-i-polytech-apres-bac1"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2027-01-13",
+     "source_id": "src-i-polytech-apres-bac1"
+    },
+    {
+     "label": "Clôture des inscriptions",
+     "date": "2027-04-02",
+     "source_id": "src-i-polytech-apres-bac1"
+    },
+    {
+     "label": "Date limite de dépôt du dossier en ligne",
+     "date": "2027-05-05",
+     "source_id": "src-i-polytech-apres-bac1"
+    },
+    {
+     "label": "Publication de l'admissibilité à l'entretien",
+     "date": "2027-06-04",
+     "source_id": "src-i-polytech-apres-bac1"
+    },
+    {
+     "label": "Entretiens (début)",
+     "date": "2027-06-09",
+     "source_id": "src-i-polytech-apres-bac1"
+    },
+    {
+     "label": "Entretiens (fin)",
+     "date": "2027-06-16",
+     "source_id": "src-i-polytech-apres-bac1"
+    },
+    {
+     "label": "Résultats et 1re phase d'admission",
+     "date": "2027-06-22",
+     "source_id": "src-i-polytech-apres-bac1"
+    },
+    {
+     "label": "Phases suivantes d'admission (1re)",
+     "date": "2027-07-01",
+     "source_id": "src-i-polytech-apres-bac1"
+    },
+    {
+     "label": "Phases suivantes d'admission (2e)",
+     "date": "2027-07-09",
+     "source_id": "src-i-polytech-apres-bac1"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [
+    {
+     "label": "Places en PeiP 2 après un bac+1 (réseau Polytech)",
+     "value": "90",
+     "year": 2027,
+     "source_id": "src-i-polytech-apres-bac1"
+    }
+   ],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "polytech-concours-sur-titres-m1-bac4-2026",
+   "type": "admission_sur_titre",
+   "title": "Réseau Polytech : concours sur titres série M1 (Bac+4) en 2e année du cycle ingénieur",
+   "summary": "Entrée en 4e année (2e année du cycle ingénieur) pour les étudiants en Bac+4 en France ou l'ayant validé, sur dossier et entretien de motivation ; données de la campagne 2026, la campagne 2027 n'est pas encore publiée.",
+   "from": {
+    "level": "bac+4",
+    "requirement": "Bac+4 en cours ou validé en France (série M1) ; série DE4 pour un Bac+4 à l'étranger"
+   },
+   "to": {
+    "institution_id": "inst-reseau-polytech",
+    "programme": "Cycle ingénieur Polytech sous statut étudiant",
+    "entry_level": "4e année (2e année du cycle ingénieur)"
+   },
+   "eligibility": [
+    {
+     "text": "Admission ouverte aux étudiants en Bac+4 ou plus, en 4e année ; série M1 pour un Bac+4 en France ou validé en France ; un élève déjà entré en cycle ingénieur Polytech sous statut étudiant ne peut pas s'inscrire au concours.",
+     "source_id": "src-i-polytech-guide-admissions-2026"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription sur le site des admissions du réseau Polytech ; étude de dossier et entretien de motivation ; jusqu'à 3 spécialités classées par ordre de préférence ; l'admission ne se conserve pas d'une année sur l'autre.",
+     "source_id": "src-i-polytech-guide-admissions-2026"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Pré-inscription : ouverture (campagne 2026)",
+     "date": "2026-01-14",
+     "source_id": "src-i-polytech-guide-admissions-2026"
+    },
+    {
+     "label": "Pré-inscription : clôture (campagne 2026)",
+     "date": "2026-04-03",
+     "source_id": "src-i-polytech-guide-admissions-2026"
+    },
+    {
+     "label": "Dépôt du dossier en ligne (campagne 2026)",
+     "date": "2026-05-06",
+     "source_id": "src-i-polytech-guide-admissions-2026"
+    },
+    {
+     "label": "Entretiens (début, campagne 2026)",
+     "date": "2026-06-10",
+     "source_id": "src-i-polytech-guide-admissions-2026"
+    },
+    {
+     "label": "Résultats et 1re période d'admission (campagne 2026)",
+     "date": "2026-06-23",
+     "source_id": "src-i-polytech-guide-admissions-2026"
+    }
+   ],
+   "cost": {
+    "text": "Frais de concours 95 EUR (gratuit pour les boursiers du gouvernement français en 2025-2026).",
+    "source_id": "src-i-polytech-guide-admissions-2026"
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "OUTDATED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b) ; OUTDATED : guide des admissions 2026, campagne 2027 non publiée sur la page lue"
+    }
+   ]
+  },
+  {
+   "id": "cuec-ecoles-centrale-l3-bachelor-but3",
+   "type": "admission_sur_titre",
+   "title": "Concours universitaire des Écoles Centrale : L3, bachelor 3 et BUT3 vers les cycles ingénieurs Centrale",
+   "summary": "Voie de recrutement commune aux Écoles Centrale (CentraleSupélec, Lyon, Lille, Nantes, Méditerranée, Casablanca) pour les étudiants de dernière année de licence, de bachelor ou de BUT ; calendrier 2026 publié, calendrier 2027 non trouvé.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Étudiant en L3, bachelor 3 (grade de licence) ou 3e année de BUT"
+   },
+   "to": {
+    "institution_id": "inst-groupe-centrale",
+    "programme": "Cycle ingénieur des Écoles Centrale (5 écoles françaises + Casablanca)",
+    "entry_level": "Entrée en cycle ingénieur (niveau 1re année)"
+   },
+   "eligibility": [
+    {
+     "text": "Concours destiné aux étudiants en dernière année de licence ou de cursus bachelor, BUT3 inclus, qui souhaitent intégrer l'une des six Écoles Centrale ; un choix de voie parmi 5 à l'inscription (mathématiques, physique, mécanique-génie civil, EEA, informatique).",
+     "source_id": "src-i-cuec-webinaire-2026"
+    },
+    {
+     "text": "Page CentraleSupélec : 48 places (statut étudiant) et 5 places (apprentissage) au concours universitaire des Écoles Centrale ; recrutement spécifique des sportifs et artistes de haut niveau inclus dans ce nombre.",
+     "source_id": "src-i-cs-ingenieur-generaliste"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription via le site SCEI ; admissibilité sur dossier ; 5 épreuves orales (3 oraux scientifiques, anglais en visio, entretien en visio) ; coefficients 10/10/10/5/5.",
+     "source_id": "src-i-cuec-webinaire-2026"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Clôture des inscriptions (session 2026)",
+     "date": "2026-02-19",
+     "source_id": "src-i-cuec-webinaire-2026"
+    },
+    {
+     "label": "Épreuves orales (début, session 2026)",
+     "date": "2026-04-20",
+     "source_id": "src-i-cuec-webinaire-2026"
+    },
+    {
+     "label": "Épreuves orales (fin, session 2026)",
+     "date": "2026-04-24",
+     "source_id": "src-i-cuec-webinaire-2026"
+    }
+   ],
+   "cost": {
+    "text": "Frais d'inscription 120 EUR + frais d'épreuves 200 EUR (session 2026) ; exonérations prévues (boursiers CROUS).",
+    "source_id": "src-i-cuec-webinaire-2026"
+   },
+   "statistics": [
+    {
+     "label": "Places au concours universitaire (6 écoles, session 2026)",
+     "value": "113",
+     "year": 2026,
+     "source_id": "src-i-cuec-webinaire-2026"
+    }
+   ],
+   "academic_year": "2026-2027",
+   "status": "OUTDATED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b) ; OUTDATED : dates et frais de la session 2026, session 2027 non publiée sur les pages lues"
+    }
+   ]
+  },
+  {
+   "id": "mines-paris-ic-voie-generaliste-2plus2",
+   "type": "double_diplome",
+   "title": "Mines Paris - PSL : voie généraliste 2+2 du cycle ingénieur civil pour élèves de grandes écoles partenaires",
+   "summary": "Recrutement en cycle ingénieur civil (2e et 3e années) d'élèves de l'ENS, HEC, ESCP, AgroParisTech, ENSA Paris-Malaquais, ESPCI et UPC Santé, après validation par leur établissement d'origine ; test écrit puis oraux.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Élève d'un établissement partenaire (ENS, HEC, ESCP, AgroParisTech, ENSA Paris-Malaquais, ESPCI, UPC Santé) validé par son école"
+   },
+   "to": {
+    "institution_id": "inst-mines-paris-psl",
+    "programme": "Cycle ingénieur civil - voie généraliste (2+2)",
+    "entry_level": "2e année du cycle"
+   },
+   "eligibility": [
+    {
+     "text": "Étudiants des établissements en convention de double diplôme avec Mines Paris (ENS, HEC, ESCP, AgroParisTech, ENSA Paris-Malaquais, ESPCI, UPC Santé) ; seuls les candidats validés par leur établissement d'origine sont invités ; durée 2 ans, commune aux 2e et 3e années du cycle.",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature en ligne, test écrit à Mines Paris (sauf dispense), admissibilité puis oraux.",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des candidatures",
+     "date": "2027-01-25",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    },
+    {
+     "label": "Clôture des candidatures",
+     "date": "2027-02-26",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    },
+    {
+     "label": "Test écrit",
+     "date": "2027-03-18",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    },
+    {
+     "label": "Résultats d'admissibilité",
+     "date": "2027-03-22",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    },
+    {
+     "label": "Oraux (début)",
+     "date": "2027-03-30",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    },
+    {
+     "label": "Oraux (fin)",
+     "date": "2027-04-02",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "mines-paris-ic-voie-specialisee-3plus1-5",
+   "type": "double_diplome",
+   "title": "Mines Paris - PSL : voie spécialisée 3+1,5 du cycle ingénieur civil pour élèves de X, des ENS et de l'ESPCI",
+   "summary": "Double diplôme de 21 mois, stage dans l'école d'origine compris, pour les élèves de l'École polytechnique, des quatre ENS et de l'ESPCI qui veulent approfondir un domaine (16 options en 2026).",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Élève de l'École polytechnique, d'une des quatre ENS ou de l'ESPCI"
+   },
+   "to": {
+    "institution_id": "inst-mines-paris-psl",
+    "programme": "Cycle ingénieur civil - voie spécialisée (3+1,5)",
+    "entry_level": "Cycle ingénieur civil (21 mois)"
+   },
+   "eligibility": [
+    {
+     "text": "Étudiants de l'École polytechnique, des quatre ENS et de l'ESPCI souhaitant approfondir un domaine ; 16 options proposées en 2026 ; durée 21 mois dont le stage à l'école d'origine.",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature en ligne puis oraux.",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture du lien de candidature",
+     "date": "2027-01-05",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    },
+    {
+     "label": "Clôture des candidatures",
+     "date": "2027-01-18",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    },
+    {
+     "label": "Oraux (début)",
+     "date": "2027-02-24",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    },
+    {
+     "label": "Oraux (fin)",
+     "date": "2027-03-11",
+     "source_id": "src-i-minesparis-recrutement-ic"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "x-bachelor-of-science-year1-candidature-directe",
+   "type": "hors_parcoursup",
+   "title": "École polytechnique : Bachelor of Science, candidature directe ou Parcoursup en année 1",
+   "summary": "Bachelor en 3 ans (en anglais) accessible en année 1 uniquement, sans transfert en années 2 et 3 ; candidature sur la plateforme de l'école en trois rounds, ou via Parcoursup (une seule voie par année), entretien de 50 minutes en anglais pour les candidats présélectionnés.",
+   "from": {
+    "level": "terminale",
+    "requirement": "Élève en terminale (bac français, OIB, IB, maturité…) ou bachelier scientifique ; moyenne solide, mathématiques avancées, au moins une science avancée, anglais C1"
+   },
+   "to": {
+    "institution_id": "inst-ecole-polytechnique",
+    "programme": "Bachelor of Science",
+    "entry_level": "Année 1"
+   },
+   "eligibility": [
+    {
+     "text": "Être en cours de diplôme de fin de lycée reconnu, ou en cours de certificat d'entrée à l'université scientifique, ou titulaire d'un tel certificat ; bonne moyenne générale, cours avancés de mathématiques et au moins une science avancée ; anglais C1 prouvé par TOEFL iBT 90, IELTS 6,5 ou Cambridge B-176 (exemptions possibles) ; candidature une seule fois par an, via Parcoursup ou la plateforme de l'école.",
+     "source_id": "src-i-x-bachelor-admissions"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier en ligne (relevés officiels, lettre, CV, pièce d'identité, photo, frais de dossier, deux référents) ; entretien à distance d'environ 50 minutes en anglais pour les présélectionnés ; décision d'un jury de professeurs et de doyens ; aucun quota par round ni par nationalité ; exonération des frais pour les boursiers du lycée.",
+     "source_id": "src-i-x-bachelor-admissions"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Round 1 : ouverture",
+     "date": "2026-09-17",
+     "source_id": "src-i-x-bachelor-admissions"
+    },
+    {
+     "label": "Round 1 : clôture",
+     "date": "2026-10-20",
+     "source_id": "src-i-x-bachelor-admissions"
+    },
+    {
+     "label": "Round 2 : clôture",
+     "date": "2027-01-08",
+     "source_id": "src-i-x-bachelor-admissions"
+    },
+    {
+     "label": "Round 3 : clôture",
+     "date": "2027-02-08",
+     "source_id": "src-i-x-bachelor-admissions"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
     }
    ]
   }

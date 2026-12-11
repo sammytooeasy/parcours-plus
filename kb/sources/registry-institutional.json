@@ -571,6 +571,94 @@
    "accessed": "2026-12-11",
    "academic_year": "2027-2028",
    "excerpt": "Bac+3 (180 ECTS) en gestion, économie ou sciences sociales ; admission en 3 étapes (candidature, admissibilité sur dossier, admission) ; candidatures 2027 du 14 janvier au 24 février ; les BBA ne sont pas équivalents à un M1."
+  },
+  {
+   "id": "src-i-polytech-apres-bac1",
+   "url": "https://www.polytech-reseau.org/apres-un-bac1/",
+   "title": "Réseau Polytech - Après un bac+1 (concours sur titres PeiP 2)",
+   "publisher": "Réseau Polytech",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Concours sur titres pour entrer en 2e année du PeiP généraliste ; 90 places en PeiP 2 en 2027 ; inscriptions du 13 janvier au 2 avril 2027, dossier avant le 5 mai, entretiens du 9 au 16 juin 2027, résultats le 22 juin 2027."
+  },
+  {
+   "id": "src-i-polytech-guide-admissions-2026",
+   "url": "https://www.polytech-reseau.org/wp-content/uploads/reseauPolytech_GuideAdmissions-1-1.pdf",
+   "title": "Réseau Polytech - Guide des admissions 2026 (formation initiale sous statut étudiant)",
+   "publisher": "Réseau Polytech",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Série M1 (Bac+4 en France) : concours Polytech sur titres, entrée en 4e année (2e année du cycle ingénieur) ; candidatures du 14 janvier au 3 avril 2026 ; frais 95 EUR ; dossier et entretien de motivation."
+  },
+  {
+   "id": "src-i-cs-ingenieur-generaliste",
+   "url": "https://www.centralesupelec.fr/programmes/ingenieur-generaliste",
+   "title": "CentraleSupélec - Ingénieur généraliste (admissions parallèles)",
+   "publisher": "CentraleSupélec",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": null,
+   "excerpt": "Concours universitaire des Écoles Centrale pour les L3, bachelor 3 et BUT3 : 48 places statut étudiant et 5 en apprentissage ; recrutement sur dossier pour les licences double diplôme de l'Université Paris-Saclay."
+  },
+  {
+   "id": "src-i-cuec-webinaire-2026",
+   "url": "https://www.centrale-mediterranee.fr/sites/default/files/2026-02/Pr%C3%A9sentation%20Concours%20Universitaire%20des%20%C3%89coles%20Centrale_webinaire%204%20f%C3%A9vrier%202026.pdf",
+   "title": "Concours universitaire des Écoles Centrale - webinaire du 4 février 2026",
+   "publisher": "Groupe des Écoles Centrale",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Session 2026 : L3 et bachelor 3 (BUT3 inclus) ; inscriptions jusqu'au 19 février (SCEI) ; frais 120 EUR + 200 EUR ; admissibilité sur dossier ; oraux du 20 au 24 avril sur le campus de Saclay ; 113 places."
+  },
+  {
+   "id": "src-i-ponts-licence-en",
+   "url": "https://ecoledesponts.fr/en/admissions/engineering-degree-program/university",
+   "title": "École nationale des ponts et chaussées - Admission at university (L3)",
+   "publisher": "École nationale des ponts et chaussées",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": null,
+   "excerpt": "Final-year Bachelors in maths, mechanics, physics, computer science, civil engineering, engineering sciences can join the first year ; at least an Assez Bien score ; applications January to mid-March, orals mid-May to mid-June."
+  },
+  {
+   "id": "src-i-ponts-plaquette-2026-2027",
+   "url": "https://ecoledesponts.fr/sites/default/files/pages/Ecole/ENPC-PlaquetteIngenieur2026-2027.pdf",
+   "title": "Devenir ingénieur des Ponts 2026/2027 (brochure)",
+   "publisher": "École nationale des ponts et chaussées",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Recrutement en 1re année au niveau licence (université française) : admissibilité sous réserve d'une licence avec mention bien ; 10 places ; clôture en mars, concours d'avril à juin ; procédure via GEI-UNIV."
+  },
+  {
+   "id": "src-i-minesparis-recrutement-ic",
+   "url": "https://www.minesparis.psl.eu/formations/le-cycle-ingenieur-civil/recrutement-dans-le-cycle-ingenieur-civil-ic/",
+   "title": "Mines Paris - PSL : recrutement dans le cycle ingénieur civil",
+   "publisher": "Mines Paris - PSL",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Voie spécialisée 3+1,5 (X, ENS, ESPCI) : candidatures du 5 au 18 janvier 2027 ; voie généraliste 2+2 (ENS, HEC, ESCP, AgroParisTech, ENSA Paris-Malaquais, ESPCI, UPC Santé) : candidatures du 25 janvier au 26 février 2027."
+  },
+  {
+   "id": "src-i-x-bachelor-admissions",
+   "url": "https://programmes.polytechnique.edu/en/bachelors-admissions/bachelor-of-science/admissions-criteria-and-procedure",
+   "title": "École polytechnique - Bachelor of Science : admission criteria and procedure",
+   "publisher": "École polytechnique",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027 / 2027-2028",
+   "excerpt": "Bachelor : année 1 uniquement (pas de transfert) ; niveau d'anglais C1 ; trois rounds de candidature (17 sept.-20 oct. 2026, 21 oct. 2026-8 janv. 2027, 8 janv.-8 févr. 2027) ; entretien d'environ 50 minutes en anglais ; candidature via Parcoursup ou plateforme de l'école."
   }
  ]
 }

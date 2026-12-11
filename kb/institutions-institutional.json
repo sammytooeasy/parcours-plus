@@ -269,6 +269,24 @@
    "city": "Rennes / Paris",
    "website": "https://www.rennes-sb.com",
    "uai": null
+  },
+  {
+   "id": "inst-groupe-centrale",
+   "name": "Groupe des Écoles Centrale (concours universitaire)",
+   "kind": "ecole_ingenieur",
+   "country": "FR",
+   "city": "Gif-sur-Yvette / Lille / Lyon / Nantes / Marseille",
+   "website": "https://www.groupe-centrale.com",
+   "uai": null
+  },
+  {
+   "id": "inst-mines-paris-psl",
+   "name": "Mines Paris - PSL",
+   "kind": "ecole_ingenieur",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://www.minesparis.psl.eu",
+   "uai": null
   }
  ]
 }
