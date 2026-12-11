@@ -766,6 +766,39 @@
       "excerpt": "Césure d'au plus deux semestres, une par cycle ; demande motivée auprès de l'établissement, convention de réintégration ; droits à taux réduit ; maintien de bourse sous conditions ; demande possible via Parcoursup.",
       "official": true,
       "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-sorbonne-lettres-cpge-2026",
+      "url": "https://lettres.sorbonne-universite.fr/sites/default/files/media/2026-05/Proc%C3%A9dure%20n%C2%B0%202%20Inscription%20et%20R%C3%A9inscription%20CPGE%20cumulatif%2026-27.pdf",
+      "title": "Procédure CPGE 2026/2027 : inscription et réinscription en cumulatif (Faculté des Lettres, Sorbonne Université)",
+      "publisher": "Sorbonne Université",
+      "academic_year": "2026-2027",
+      "excerpt": "Fin de 1re année de CPGE : candidater en L2 ; fin de 2e année : candidater en L3 ; jusqu'à deux voeux hors doubles licences, via eCandidat ; l'avis du conseil de classe doit mentionner la formation pour laquelle les ECTS sont accordés.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-sorbonne-sciences-cpge-2026",
+      "url": "https://sciences.sorbonne-universite.fr/formation-sciences/candidatures-et-inscriptions/cumulatifs-cpge/inscription-des-cumulatifs-cpge",
+      "title": "Inscription des cumulatifs CPGE 2026-2027 (Faculté des Sciences et Ingénierie, Sorbonne Université)",
+      "publisher": "Sorbonne Université",
+      "academic_year": "2026-2027",
+      "excerpt": "Élèves de CPGE d'un lycée conventionné : réorientation après examen du dossier par une commission pédagogique ; inscription cumulative sans ECTS ; date limite 11 décembre 2026 ; réorientation semestrielle impossible en 2e année de CPGE.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-toulouse-cpge-licence-2026",
+      "url": "https://www.univ-tlse3.fr/medias/fichier/procedure-ia-reo-cpge-reins_1781075566033-pdf",
+      "title": "Procédure de réorientation CPGE vers licence UT, réinscription (Université de Toulouse), 2026",
+      "publisher": "Université de Toulouse",
+      "academic_year": "2026-2027",
+      "excerpt": "Pré-inscription eCandidat du 22/06 au 07/07/2026 ; CPGE 1re année : demandes en L1 et L2 ; CPGE 2e année : L2 et L3 ; CPGE 5/2 : L3 uniquement ; une proposition de formation est obligatoirement faite.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
     }
   ]
 }

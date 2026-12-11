@@ -573,6 +573,166 @@
           "change": "création (A2b)"
         }
       ]
+    },
+    {
+      "id": "transverse-cpge-vers-licence-sorbonne-lettres-2026-2027",
+      "type": "cpge_vers_universite",
+      "title": "Sorbonne Université (Lettres) : de la CPGE vers une licence en L2 ou L3 (cumulatif), campagne 2026-2027",
+      "summary": "Les élèves de CPGE (cumulatif) candidatent sur eCandidat : en L2 à la fin de la 1re année, en L3 à la fin de la 2e année, avec jusqu'à deux voeux hors doubles licences ; l'avis du conseil de classe doit préciser la formation pour laquelle les ECTS sont accordés.",
+      "from": {
+        "level": "CPGE 1re ou 2e année",
+        "requirement": "Élève de CPGE (cumulatif) ; avis du conseil de classe mentionnant la formation et les ECTS accordés"
+      },
+      "to": {
+        "institution_id": "inst-sorbonne-universite",
+        "programme": "Licences de la Faculté des Lettres (hors doubles licences)",
+        "entry_level": "L2 ou L3"
+      },
+      "eligibility": [
+        {
+          "text": "Fin de 1re année de CPGE : candidature en L2 ; fin de 2e année : candidature en L3 ; deux voeux maximum parmi les licences proposées en cumulatif, hors doubles licences.",
+          "source_id": "src-d-sorbonne-lettres-cpge-2026"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Compte eCandidat (centre « Faculté des Lettres - Élève CPGE/en cumulatif »), pièces justificatives, confirmation sous 10 jours après avis favorable, lettre d'admission à présenter à l'inscription administrative.",
+          "source_id": "src-d-sorbonne-lettres-cpge-2026"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Candidature eCandidat, 1re fenêtre (début, campagne 2026)",
+          "date": "2026-06-09",
+          "source_id": "src-d-sorbonne-lettres-cpge-2026"
+        },
+        {
+          "label": "Candidature eCandidat, 1re fenêtre (fin)",
+          "date": "2026-07-09",
+          "source_id": "src-d-sorbonne-lettres-cpge-2026"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "statistics": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
+    },
+    {
+      "id": "transverse-cpge-vers-licence-sorbonne-sciences-2026-2027",
+      "type": "cpge_vers_universite",
+      "title": "Sorbonne Université (Sciences) : inscription des élèves de CPGE (cumulatif) et réorientation vers la licence, 2026-2027",
+      "summary": "Les élèves de CPGE d'un lycée conventionné s'inscrivent en cumulatif (sans diplôme ni ECTS) ; la réorientation vers une licence est décidée par une commission pédagogique d'après le dossier et les voeux ; date limite du 11 décembre 2026.",
+      "from": {
+        "level": "CPGE",
+        "requirement": "CPGE d'un lycée ayant une convention avec Sorbonne Université"
+      },
+      "to": {
+        "institution_id": "inst-sorbonne-universite",
+        "programme": "Licences STS (Sciences et Ingénierie)",
+        "entry_level": "L2 ou L3 selon décision de la commission"
+      },
+      "eligibility": [
+        {
+          "text": "Réorientation après examen du dossier par une commission pédagogique, qui décide du niveau ; l'inscription en cumulatif ne donne droit ni à un diplôme ni à des ECTS ; la réorientation semestrielle n'est pas possible en 2e année de CPGE.",
+          "source_id": "src-d-sorbonne-sciences-cpge-2026"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Ouverture des inscriptions des CPGE 2e année",
+          "date": "2026-10-01",
+          "source_id": "src-d-sorbonne-sciences-cpge-2026"
+        },
+        {
+          "label": "Date limite d'inscription (sans exception)",
+          "date": "2026-12-11",
+          "source_id": "src-d-sorbonne-sciences-cpge-2026"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "statistics": [],
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
+    },
+    {
+      "id": "transverse-cpge-vers-licence-toulouse-2026-2027",
+      "type": "cpge_vers_universite",
+      "title": "Université de Toulouse : réorientation de la CPGE vers la licence (L1 à L3), campagne 2026",
+      "summary": "Élèves en double inscription : CPGE 1re année vers L1 ou L2, CPGE 2e année vers L2 ou L3, CPGE 5/2 vers L3 uniquement ; pré-inscription eCandidat du 22 juin au 7 juillet 2026 et proposition de formation obligatoire.",
+      "from": {
+        "level": "CPGE",
+        "requirement": "Double inscription à l'Université de Toulouse"
+      },
+      "to": {
+        "institution_id": "inst-universite-toulouse",
+        "programme": "Licences (tableau annexé à la convention)",
+        "entry_level": "L1, L2 ou L3"
+      },
+      "eligibility": [
+        {
+          "text": "Demandes portant sur plusieurs mentions du tableau annexé à la convention ; une proposition de formation est obligatoirement faite à l'issue de la procédure (1re année : L1/L2 ; 2e année : L2/L3 ; CPGE 5/2 : L3).",
+          "source_id": "src-d-toulouse-cpge-licence-2026"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Pré-inscription eCandidat (début, campagne 2026)",
+          "date": "2026-06-22",
+          "source_id": "src-d-toulouse-cpge-licence-2026"
+        },
+        {
+          "label": "Pré-inscription eCandidat (fin)",
+          "date": "2026-07-07",
+          "source_id": "src-d-toulouse-cpge-licence-2026"
+        },
+        {
+          "label": "Réinscription en ligne (fin)",
+          "date": "2026-09-25",
+          "source_id": "src-d-toulouse-cpge-licence-2026"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "statistics": [],
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
   ]
 }
