@@ -18,3 +18,4 @@
 - 02:45Z : branche poussée (push via `git -c credential.helper='!gh auth git-credential' push` : le trousseau macOS attendait une validation manuelle). Skill .claude/skills/academic-research ajoutée.
 - 02:56Z : A2 terminé (55 opportunités, 39 VERIFIED, 47 sources ; Reddit : collecte automatisée non autorisée sans accord écrit, connecteur désactivé testé). A2b lancé (maths, sciences, lettres-SHS, hors Parcoursup, international, re-vérification 2027).
 - 02:56Z : LIMITE D'USAGE ATTEINTE. A1, A3, A2b tournaient encore (commits incrémentaux, non poussés). Reprise : relire ce fichier, `git log --oneline`, logs/A*.md ; puis pousser, fusionner les registres et lancer le graphe (A3 étape 3) si non fait.
+- 05:02Z : quota rétabli. A1, A3, A2b relancés là où ils s'étaient arrêtés ; échéance de leurs rapports 09:30Z. Ensuite : fusion, tests complets, revue Codex, rapport, push, arrêt avant 10:41Z.
