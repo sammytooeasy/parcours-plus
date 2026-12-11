@@ -411,6 +411,19 @@
   },
   {
    "aliases": [],
+   "city": "Montréal",
+   "country": "CA",
+   "id": "inst-mcgill",
+   "kind": "etranger",
+   "name": "McGill University",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.mcgill.ca"
+  },
+  {
+   "aliases": [],
    "city": "Paris",
    "country": "FR",
    "id": "inst-mesr",
@@ -542,6 +555,19 @@
   },
   {
    "aliases": [],
+   "city": null,
+   "country": "GB",
+   "id": "inst-ucas-uk",
+   "kind": "etranger",
+   "name": "Royaume-Uni (candidatures via UCAS)",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.ucas.com"
+  },
+  {
+   "aliases": [],
    "city": "Louvain-la-Neuve",
    "country": "BE",
    "id": "inst-uclouvain",
@@ -552,6 +578,32 @@
    ],
    "uai": null,
    "website": "https://uclouvain.be"
+  },
+  {
+   "aliases": [],
+   "city": "Québec",
+   "country": "CA",
+   "id": "inst-ulaval",
+   "kind": "etranger",
+   "name": "Université Laval",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://www.ulaval.ca"
+  },
+  {
+   "aliases": [],
+   "city": "Montréal",
+   "country": "CA",
+   "id": "inst-umontreal",
+   "kind": "etranger",
+   "name": "Université de Montréal",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://umontreal.ca"
   },
   {
    "aliases": [],
@@ -703,10 +755,23 @@
    ],
    "uai": null,
    "website": "https://www.groupe-ut.fr"
+  },
+  {
+   "aliases": [],
+   "city": "Amsterdam",
+   "country": "NL",
+   "id": "inst-vu-amsterdam",
+   "kind": "etranger",
+   "name": "Vrije Universiteit Amsterdam",
+   "origins": [
+    "discovery"
+   ],
+   "uai": null,
+   "website": "https://vu.nl"
   }
  ],
  "meta": {
-  "curated": 53,
+  "curated": 58,
   "enriched_from_opendata": 15,
   "field_conflicts": [],
   "name_duplicates": {

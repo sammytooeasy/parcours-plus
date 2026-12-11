@@ -132,3 +132,11 @@ test("fraîcheur : un fait vérifié pour une année antérieure est signalé «
 test("cible inconnue : erreur claire", () => {
   assert.equal(run("zzz inconnue").ok, false);
 });
+
+test("HEC Paris : voie vérifiée du graphe réel exposée avec sa fraîcheur", () => {
+  const r = run("HEC Paris");
+  if (GRAPH.has("inst:inst-hec-paris") && GRAPH.directEntryLevels("inst-hec-paris").length) {
+    assert.ok(r.pathways.length >= 1);
+    assert.ok(r.pathways.every(p => p.verified && ["current", "reconfirm"].includes(p.freshness)));
+  }
+});
