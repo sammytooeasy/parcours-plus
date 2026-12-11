@@ -250,6 +250,84 @@
           "change": "création (A2b)"
         }
       ]
+    },
+    {
+      "id": "shs-paris1-doubles-licences-economie-2027",
+      "type": "double_diplome",
+      "title": "Paris 1 : doubles licences Économie-Droit / Géographie / Histoire / Philosophie / Science politique, et double diplôme Complutense (rentrée 2027)",
+      "summary": "Doubles licences à accès sélectif en L1, L2 et L3, et double diplôme de deux ans avec l'Université Complutense de Madrid accessible en L3 ; la filière est exigeante en mathématiques et statistiques.",
+      "from": {
+        "level": "terminale / bac+2",
+        "requirement": "Accès sélectif ; solide bagage en mathématiques conseillé"
+      },
+      "to": {
+        "institution_id": "inst-paris1-pantheon-sorbonne",
+        "programme": "Licence Économie : doubles licences et double diplôme Complutense",
+        "entry_level": "L1 (doubles licences) ou L3 (Complutense, magistère)"
+      },
+      "eligibility": [
+        {
+          "text": "Cinq doubles licences à accès sélectif (L1 à L3) ; double diplôme avec Complutense sur 2 ans, accès en L3 ; la double licence Économie-Science politique exige de solides bases en mathématiques.",
+          "source_id": "src-d-paris1-fiche-eco-2027"
+        }
+      ],
+      "academic_year": "2027-2028",
+      "dates": [],
+      "statistics": [],
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
+    },
+    {
+      "id": "shs-paris1-doubles-licences-histoire-2027",
+      "type": "double_diplome",
+      "title": "Paris 1 : doubles licences avec l'Histoire (Droit, Économie, Géographie, Gestion, Histoire de l'art, Lettres, Philosophie, Science politique, Allemand, Arabe), rentrée 2027",
+      "summary": "Dix doubles licences à accès sélectif adossées à la licence d'histoire (certaines avec Sorbonne Nouvelle ou l'INALCO) ; la double licence Histoire-Arabe est sous réserve d'ouverture en 2027 ; la double licence Histoire-Économie exige de solides bases en mathématiques.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Accès sélectif sur dossier"
+      },
+      "to": {
+        "institution_id": "inst-paris1-pantheon-sorbonne",
+        "programme": "Licence Histoire : doubles licences",
+        "entry_level": "L1"
+      },
+      "eligibility": [
+        {
+          "text": "Doubles licences à accès sélectif ; Histoire-Arabe sous réserve d'ouverture en 2027 ; passerelle après L2 vers le magistère RIAE ou Aménagement (très sélectif).",
+          "source_id": "src-d-paris1-fiche-histoire-2027"
+        }
+      ],
+      "academic_year": "2027-2028",
+      "dates": [],
+      "statistics": [],
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
   ]
 }
