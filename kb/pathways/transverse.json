@@ -178,17 +178,42 @@
         {
           "text": "Le dispositif concerne les étudiants de 1re année d'une université française, de BUT, BTS ou CPGE ; il est un droit mais soumis à candidature et commission pédagogique.",
           "source_id": "src-d-uparis-reorientation"
+        },
+        {
+          "text": "Conditions par formation : être inscrit au 1er semestre dans une université française ou une filière post-bac ; certaines formations exigent un niveau précis (ex. L2 Informatique : L2 ou CPGE).",
+          "source_id": "src-d-uparis-reorientation-2026"
         }
       ],
-      "procedure": [],
-      "dates": [],
+      "procedure": [
+        {
+          "text": "Dossier sur eCandidat (pièce d'identité, certificat de scolarité, lettre de motivation, relevés dont le bac) ; la page conseille de faire plusieurs demandes ; la page mélange des dates 2025 et 2026, à vérifier sur eCandidat.",
+          "source_id": "src-d-uparis-reorientation-2026"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Exemple L1 Droit : ouverture eCandidat",
+          "date": "2026-11-20",
+          "source_id": "src-d-uparis-reorientation-2026"
+        },
+        {
+          "label": "Exemple L1 Droit : clôture eCandidat",
+          "date": "2026-12-10",
+          "source_id": "src-d-uparis-reorientation-2026"
+        },
+        {
+          "label": "Exemple L1 Physique : clôture eCandidat",
+          "date": "2027-01-09",
+          "source_id": "src-d-uparis-reorientation-2026"
+        }
+      ],
       "cost": {
         "text": null,
         "source_id": null
       },
       "statistics": [],
-      "academic_year": "2025-2026",
-      "status": "OUTDATED",
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
       "provenance": "official_site",
       "lead_source_id": null,
       "last_verified": "2026-12-11",
@@ -196,6 +221,10 @@
         {
           "date": "2026-12-11",
           "change": "création ; page citant la campagne Parcoursup 2026 ; calendrier 2026-2027 à vérifier"
+        },
+        {
+          "date": "2026-12-11",
+          "change": "A2b : re-vérifié, dates 2026-2027 par formation relevées (OUTDATED -> VERIFIED)"
         }
       ]
     },
@@ -361,6 +390,10 @@
         {
           "date": "2026-12-11",
           "change": "création ; preuve manquante : page officielle d'une université pour 2026-2027 (calendrier et formations concernées)"
+        },
+        {
+          "date": "2026-12-11",
+          "change": "A2b : preuves officielles désormais disponibles (Paris 1, Paris Cité 2026-2027), voir transverse-reorientation-semestrielle-paris1-2026-2027 et ...-paris-cite ; piste générique conservée DISCOVERED (aucune université documentant une L1 S2 hors réorientation)"
         }
       ]
     },
@@ -412,6 +445,124 @@
         "text": null,
         "source_id": null
       },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
+    },
+    {
+      "id": "transverse-reorientation-semestrielle-paris1-2026-2027",
+      "type": "rentree_decalee",
+      "title": "Paris 1 : réorientation semestrielle 2026-2027 (entrée en licence au 2e semestre, janvier 2027)",
+      "summary": "Étudiants de 1re ou 2e année inscrits en 2026-2027 en licence, BTS, BUT ou CPGE : candidature eCandidat du 2 au 30 novembre 2026, commissions du 1er au 15 décembre, début des cours du S2 les 18 ou 25 janvier 2027. Les étudiants en 1re année du supérieur ne peuvent viser que la L1.",
+      "from": {
+        "level": "bac+1/bac+2",
+        "requirement": "Inscrit en 2026-2027 en licence, BTS, BUT ou CPGE dans un établissement français"
+      },
+      "to": {
+        "institution_id": "inst-paris1-pantheon-sorbonne",
+        "programme": "Licences (hors doubles licences)",
+        "entry_level": "S2 de L1 ou L2"
+      },
+      "eligibility": [
+        {
+          "text": "Seuls les étudiants inscrits dans le supérieur au titre de 2026-2027 peuvent candidater ; les inscrits en 1re année ne peuvent demander que la L1 ; une demande vers une licence déjà proposée par l'université d'origine est refusée ; les doubles licences n'accueillent pas de candidats en réorientation.",
+          "source_id": "src-d-paris1-reorientation-2026-2027"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Dépôt sur eCandidat, attestation de suivi de réorientation visée par le service d'orientation de l'établissement d'origine, avis de commission, confirmation puis inscription administrative ; équivalence du S1 possible après réception du relevé.",
+          "source_id": "src-d-paris1-reorientation-2026-2027"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Ouverture des demandes",
+          "date": "2026-11-02",
+          "source_id": "src-d-paris1-reorientation-2026-2027"
+        },
+        {
+          "label": "Clôture des demandes",
+          "date": "2026-11-30",
+          "source_id": "src-d-paris1-reorientation-2026-2027"
+        },
+        {
+          "label": "Fin des commissions",
+          "date": "2026-12-15",
+          "source_id": "src-d-paris1-reorientation-2026-2027"
+        },
+        {
+          "label": "Début des cours du S2 (Droit)",
+          "date": "2027-01-18",
+          "source_id": "src-d-paris1-reorientation-2026-2027"
+        },
+        {
+          "label": "Début des cours du S2 (autres licences)",
+          "date": "2027-01-25",
+          "source_id": "src-d-paris1-reorientation-2026-2027"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "statistics": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
+    },
+    {
+      "id": "transverse-cesure-etudiants-cadre-national",
+      "type": "hors_parcoursup",
+      "title": "Césure : suspendre temporairement ses études (cadre national et demande via Parcoursup)",
+      "summary": "Tout étudiant en formation initiale peut demander une césure d'au plus deux semestres, une fois par cycle ; décision de l'établissement après examen d'une lettre de motivation, convention de réintégration, droits d'inscription à taux réduit.",
+      "from": {
+        "level": "tous niveaux (formation initiale)",
+        "requirement": "Demande motivée acceptée par l'établissement"
+      },
+      "to": {
+        "institution_id": "inst-mesr",
+        "programme": "Césure",
+        "entry_level": "n/a"
+      },
+      "eligibility": [
+        {
+          "text": "Réservée aux étudiants en formation initiale ; durée maximale de deux semestres universitaires, une par cycle (licence, master, doctorat) ; l'accord de l'établissement n'est pas automatique.",
+          "source_id": "src-d-etudiant-gouv-cesure"
+        },
+        {
+          "text": "Admis sur Parcoursup : option « Demander une année de césure », transmise à l'établissement après acceptation de la proposition ; l'établissement examine la lettre de motivation.",
+          "source_id": "src-d-etudiant-gouv-cesure"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Lettre de motivation au chef d'établissement, avis d'une commission, décision écrite, convention de réintégration au semestre ou à l'année suivant ceux validés avant la suspension ; CVEC à acquitter ; maintien de la bourse possible sous conditions.",
+          "source_id": "src-d-etudiant-gouv-cesure"
+        }
+      ],
+      "cost": {
+        "text": "Droits d'inscription à taux réduit dans les établissements publics ; CVEC due ou exonération.",
+        "source_id": "src-d-etudiant-gouv-cesure"
+      },
+      "academic_year": "2026-2027",
+      "dates": [],
+      "statistics": [],
       "status": "VERIFIED",
       "provenance": "official_site",
       "lead_source_id": null,
