@@ -20,3 +20,4 @@
 - 02:56Z : LIMITE D'USAGE ATTEINTE. A1, A3, A2b tournaient encore (commits incrémentaux, non poussés). Reprise : relire ce fichier, `git log --oneline`, logs/A*.md ; puis pousser, fusionner les registres et lancer le graphe (A3 étape 3) si non fait.
 - 05:02Z : quota rétabli. A1, A3, A2b relancés là où ils s'étaient arrêtés ; échéance de leurs rapports 09:30Z. Ensuite : fusion, tests complets, revue Codex, rapport, push, arrêt avant 10:41Z.
 - 05:03Z : A1 terminé (61 règles 2027 : 37 VERIFIED ; 4 disciplines). A1b lancé (écoles non couvertes). Sous-vœux plafonnés : UNVERIFIED (pages Parcoursup bloquées).
+- 05:05Z : A3 terminé (pipeline, graphe 159 nœuds / 238 arêtes, rules.js, optimizer.js, migration 003 non appliquée ; tests Node 51/51, Python OK). Revue Codex lancée. Exports open data bloqués par robots.txt → DECISIONS.md.
