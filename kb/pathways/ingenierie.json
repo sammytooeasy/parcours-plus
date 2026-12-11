@@ -1,0 +1,757 @@
+{
+ "discipline": "ingenierie",
+ "opportunities": [
+  {
+   "id": "gei-univ-2027-l3",
+   "type": "admission_sur_titre",
+   "title": "GEI-UNIV 2027 : admission en école d'ingénieurs après une L3 (15 écoles)",
+   "summary": "Procédure commune de 15 grandes écoles d'ingénieurs pour les étudiants de 3e année de licence scientifique : une inscription, écrits communs, oraux par école.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Étudiant en L3 scientifique (ou économique pour l'ENSAE) en 2026-2027"
+   },
+   "to": {
+    "institution_id": "inst-gei-univ",
+    "programme": "Cycle ingénieur (15 écoles)",
+    "entry_level": "1re ou 2e année du cycle ingénieur selon l'école"
+   },
+   "eligibility": [
+    {
+     "text": "Être inscrit en 2026-2027 en L3 ou bachelor international (ou M1), suivre une formation universitaire scientifique (économique pour l'ENSAE), préparer une licence ou un master 2, ne pas avoir fait 2 ans de classes préparatoires, ne pas être inscrit au concours CCMP en parallèle. Les BUT ne sont pas éligibles. Critères d'âge, de moyennes ou de mentions propres à chaque école.",
+     "source_id": "src-i-gei-univ-notice-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription unique pour 15 écoles, épreuves écrites mutualisées (sauf X et ENSTA), oraux individuels par école, classement des vœux.",
+     "source_id": "src-i-gei-univ-notice-2027"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2027-01-05",
+     "source_id": "src-i-gei-univ-notice-2027"
+    },
+    {
+     "label": "Clôture des inscriptions (17h)",
+     "date": "2027-02-18",
+     "source_id": "src-i-gei-univ-notice-2027"
+    },
+    {
+     "label": "Épreuves écrites",
+     "date": "2027-03-24",
+     "source_id": "src-i-gei-univ-notice-2027"
+    },
+    {
+     "label": "Admissibilité",
+     "date": "2027-04-28",
+     "source_id": "src-i-gei-univ-notice-2027"
+    },
+    {
+     "label": "Oraux (début)",
+     "date": "2027-05-03",
+     "source_id": "src-i-gei-univ-notice-2027"
+    },
+    {
+     "label": "Oraux (fin)",
+     "date": "2027-05-30",
+     "source_id": "src-i-gei-univ-notice-2027"
+    },
+    {
+     "label": "Propositions d'admission",
+     "date": "2027-06-04",
+     "source_id": "src-i-gei-univ-notice-2027"
+    }
+   ],
+   "cost": {
+    "text": "Frais de gestion du dossier : 110 EUR pour l'ensemble des 15 écoles.",
+    "source_id": "src-i-gei-univ-notice-2027"
+   },
+   "statistics": [
+    {
+     "label": "Places offertes",
+     "value": "333",
+     "year": 2026,
+     "source_id": "src-i-gei-univ-notice-2027"
+    },
+    {
+     "label": "Candidats inscrits",
+     "value": "995",
+     "year": 2026,
+     "source_id": "src-i-gei-univ-notice-2027"
+    },
+    {
+     "label": "Candidats intégrés",
+     "value": "224",
+     "year": 2026,
+     "source_id": "src-i-gei-univ-notice-2027"
+    }
+   ],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "gei-univ-2027-m1",
+   "type": "admission_sur_titre",
+   "title": "GEI-UNIV 2027 : admission en école d'ingénieurs après un M1",
+   "summary": "Même procédure GEI-UNIV pour les étudiants de M1 vers la 2e année de plusieurs écoles (ISAE-SUPAERO, ENSTA, Mines Saint-Étienne, Mines Nancy, IMT Atlantique, Chimie ParisTech, SupOptique, ESTP...).",
+   "from": {
+    "level": "bac+4",
+    "requirement": "Étudiant en M1 scientifique en 2026-2027, master 1 validé en 4 années d'études supérieures"
+   },
+   "to": {
+    "institution_id": "inst-gei-univ",
+    "programme": "Cycle ingénieur (écoles ouvertes au M1)",
+    "entry_level": "2e année du cycle ingénieur"
+   },
+   "eligibility": [
+    {
+     "text": "Critères communs identiques à la L3 ; critères M1 par école, par exemple moyenne minimale de 12 ou 14 en L3 et M1 selon l'école.",
+     "source_id": "src-i-gei-univ-notice-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Même inscription, mêmes écrits et mêmes oraux que pour la voie L3.",
+     "source_id": "src-i-gei-univ-notice-2027"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2027-01-05",
+     "source_id": "src-i-gei-univ-notice-2027"
+    },
+    {
+     "label": "Clôture des inscriptions (17h)",
+     "date": "2027-02-18",
+     "source_id": "src-i-gei-univ-notice-2027"
+    },
+    {
+     "label": "Propositions d'admission",
+     "date": "2027-06-04",
+     "source_id": "src-i-gei-univ-notice-2027"
+    }
+   ],
+   "cost": {
+    "text": "Frais de gestion du dossier : 110 EUR pour l'ensemble des 15 écoles.",
+    "source_id": "src-i-gei-univ-notice-2027"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "x-fuf-voie-universitaire-2027",
+   "type": "admission_sur_titre",
+   "title": "École polytechnique : voie universitaire française (X-ENSTA), concours 2027",
+   "summary": "Recrutement par la filière universitaire française dans le cycle ingénieur polytechnicien, via l'inscription GEI-UNIV.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "L3 scientifique ou magistère, moins de 23 ans au 1er janvier"
+   },
+   "to": {
+    "institution_id": "inst-ecole-polytechnique",
+    "programme": "Cycle ingénieur polytechnicien",
+    "entry_level": "1re année"
+   },
+   "eligibility": [
+    {
+     "text": "Candidats français de moins de 23 ans au 1er janvier de l'année du concours, inscrits en France en 3e année de licence de sciences ou magistère, sans avoir fait de seconde année de CPGE ni être dans une grande école scientifique ou une prépa intégrée.",
+     "source_id": "src-i-gei-univ-fuf-notice-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier sur le site d'inscription GEI-UNIV ; admissibilité X-ENSTA mi-avril ; oraux sur une semaine spécifique incluant épreuves sportives et visite médicale.",
+     "source_id": "src-i-gei-univ-fuf-notice-2027"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Dépôt des dossiers (début)",
+     "date": "2027-01-05",
+     "source_id": "src-i-gei-univ-fuf-notice-2027"
+    },
+    {
+     "label": "Dépôt des dossiers (fin)",
+     "date": "2027-02-18",
+     "source_id": "src-i-gei-univ-fuf-notice-2027"
+    },
+    {
+     "label": "Oraux (début)",
+     "date": "2027-05-10",
+     "source_id": "src-i-gei-univ-fuf-notice-2027"
+    },
+    {
+     "label": "Oraux (fin)",
+     "date": "2027-05-23",
+     "source_id": "src-i-gei-univ-fuf-notice-2027"
+    },
+    {
+     "label": "Résultats d'admission",
+     "date": "2027-06-04",
+     "source_id": "src-i-gei-univ-fuf-notice-2027"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "x-fui-concours-international-2027",
+   "type": "concours_externe",
+   "title": "École polytechnique : concours international FUI (rentrée 2027)",
+   "summary": "Concours réservé aux candidats de nationalité étrangère en premier cycle universitaire, sélection sur dossier puis oraux par visioconférence. Les inscriptions de la session étaient closes à la date de vérification.",
+   "from": {
+    "level": "bac+1",
+    "requirement": "Premier cycle universitaire (licence/bachelor) hors France, moins de 25 ans au 1er janvier 2027"
+   },
+   "to": {
+    "institution_id": "inst-ecole-polytechnique",
+    "programme": "Cycle ingénieur polytechnicien",
+    "entry_level": "1re année"
+   },
+   "eligibility": [
+    {
+     "text": "Nationalité étrangère exclusivement (les Français y compris binationaux passent par la FUF ou la voie CPGE) ; moins de 25 ans au 1er janvier 2027 ; inscrit en premier cycle universitaire sans master en sciences ou ingénierie.",
+     "source_id": "src-i-polytechnique-fui-notice-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription en ligne mi-mai à mi-septembre 2026 ; admissibilité sur dossier ; oraux par visioconférence dans un centre d'examen officiel ; rentrée en septembre 2027.",
+     "source_id": "src-i-polytechnique-fui-notice-2027"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Clôture des inscriptions : 'mi-septembre 2026' (jour exact non publié, date indicative)",
+     "date": "2026-09-15",
+     "source_id": "src-i-polytechnique-fui-notice-2027"
+    },
+    {
+     "label": "Oraux (début)",
+     "date": "2026-11-02",
+     "source_id": "src-i-polytechnique-fui-notice-2027"
+    },
+    {
+     "label": "Oraux (fin)",
+     "date": "2026-11-15",
+     "source_id": "src-i-polytechnique-fui-notice-2027"
+    },
+    {
+     "label": "Résultats d'admission (à confirmer)",
+     "date": "2026-11-26",
+     "source_id": "src-i-polytechnique-fui-notice-2027"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "polytech-concours-sur-titres-but-l2",
+   "type": "admission_sur_titre",
+   "title": "Réseau Polytech : concours sur titres BUT, L2 et autres Bac+2/3",
+   "summary": "Entrée en 1re année du cycle ingénieur du réseau Polytech sous statut étudiant, dossier unique, entretien obligatoire en cas d'admissibilité.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "BUT, licence 2 ou autre Bac+2/Bac+3 (spécialités accessibles selon le cursus)"
+   },
+   "to": {
+    "institution_id": "inst-reseau-polytech",
+    "programme": "Cycle ingénieur Polytech",
+    "entry_level": "3e ou 4e année (rentrée 7 septembre 2027)"
+   },
+   "eligibility": [
+    {
+     "text": "Séries BUT et licence : le cursus après le bac détermine la validité de la candidature et les spécialités accessibles ; places offertes : 300 pour les BUT, 350 pour les L2.",
+     "source_id": "src-i-polytech-bac2-bac3"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier unique de candidature ; admissibilité sur dossier puis entretien obligatoire ; phases d'admission successives jusqu'au 31 août 2027.",
+     "source_id": "src-i-polytech-bac2-bac3"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2027-01-13",
+     "source_id": "src-i-polytech-bac2-bac3"
+    },
+    {
+     "label": "Clôture des inscriptions",
+     "date": "2027-04-02",
+     "source_id": "src-i-polytech-bac2-bac3"
+    },
+    {
+     "label": "Date limite de dépôt du dossier",
+     "date": "2027-05-05",
+     "source_id": "src-i-polytech-bac2-bac3"
+    },
+    {
+     "label": "Admissibilité",
+     "date": "2027-06-04",
+     "source_id": "src-i-polytech-bac2-bac3"
+    },
+    {
+     "label": "Entretiens (début)",
+     "date": "2027-06-09",
+     "source_id": "src-i-polytech-bac2-bac3"
+    },
+    {
+     "label": "Résultats et 1re phase d'admission",
+     "date": "2027-06-22",
+     "source_id": "src-i-polytech-bac2-bac3"
+    },
+    {
+     "label": "Rentrée",
+     "date": "2027-09-07",
+     "source_id": "src-i-polytech-bac2-bac3"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "insa-3e-annee-autres-bac2",
+   "type": "but_vers_ecole",
+   "title": "Groupe INSA : entrée en 3e année après un Bac+2 hors CPGE",
+   "summary": "Procédure commune des INSA (7 écoles et 3 partenaires) pour les titulaires d'un Bac+2 hors CPGE, jusqu'à 6 vœux, examen du dossier par commission.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Bac+2 hors CPGE (BUT, L2, BTS...) ; vérification de l'éligibilité du diplôme sur le site"
+   },
+   "to": {
+    "institution_id": "inst-groupe-insa",
+    "programme": "Cycle ingénieur INSA",
+    "entry_level": "3e année"
+   },
+   "eligibility": [
+    {
+     "text": "Le diplôme ou la formation doit permettre la candidature en 3e année (vérification en ligne) ; niveau C1 en français exigé pour les diplômes Bac+2 non français ; dossier : notes du bac, notes et appréciations du supérieur, une lettre de motivation.",
+     "source_id": "src-i-insa-3e-annee-autres-bac2"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature en ligne, jusqu'à 6 vœux d'écoles et de filières, jury de sélection, listes complémentaires.",
+     "source_id": "src-i-insa-3e-annee-autres-bac2"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des dépôts",
+     "date": "2027-01-18",
+     "source_id": "src-i-insa-3e-annee-autres-bac2"
+    },
+    {
+     "label": "Fermeture des dépôts",
+     "date": "2027-03-18",
+     "source_id": "src-i-insa-3e-annee-autres-bac2"
+    },
+    {
+     "label": "Date limite de modification des vœux",
+     "date": "2027-03-30",
+     "source_id": "src-i-insa-3e-annee-autres-bac2"
+    },
+    {
+     "label": "Résultats du jury",
+     "date": "2027-05-11",
+     "source_id": "src-i-insa-3e-annee-autres-bac2"
+    },
+    {
+     "label": "Date limite de réponse des admis",
+     "date": "2027-05-18",
+     "source_id": "src-i-insa-3e-annee-autres-bac2"
+    },
+    {
+     "label": "Début des appels sur listes complémentaires",
+     "date": "2027-05-26",
+     "source_id": "src-i-insa-3e-annee-autres-bac2"
+    }
+   ],
+   "cost": {
+    "text": "Droits de candidature : 105 EUR ; gratuit pour les boursiers sur critères sociaux 2026-2027.",
+    "source_id": "src-i-insa-3e-annee-autres-bac2"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "imt-mines-albi-ales-nord-europe-ast",
+   "type": "admission_sur_titre",
+   "title": "Concours Mines-Télécom : admission sur titres IMT Mines Albi, Alès et IMT Nord Europe",
+   "summary": "Admission sur titres commune à trois écoles, en 1re année du cycle ingénieur après une L3 ou un BUT (certaines spécialités) ou en 2e année après un M1.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Licence (L3) ou BUT dans certaines spécialités ; M1 pour la 2e année"
+   },
+   "to": {
+    "institution_id": "inst-concours-mines-telecom",
+    "programme": "Cycle ingénieur (3 écoles)",
+    "entry_level": "1re ou 2e année"
+   },
+   "eligibility": [
+    {
+     "text": "1re année : diplôme ou titre français de niveau Licence (L3) ou BUT, dans certaines spécialités ; 2e année : titre Bac+4, M1 validé dans certaines spécialités, ou équivalent d'au moins 4 ans d'études après le bac.",
+     "source_id": "src-i-mines-telecom-ast"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier de candidature en ligne sur la plateforme AST du concours.",
+     "source_id": "src-i-mines-telecom-ast"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Date limite de dépôt du dossier",
+     "date": "2027-03-01",
+     "source_id": "src-i-mines-telecom-ast"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ut-utc-utt-utbm-admission-sur-titre",
+   "type": "admission_sur_titre",
+   "title": "Universités de technologie : admission sur titre en cycle ingénieur (Bac+2 et plus)",
+   "summary": "Procédure commune à l'UTC, l'UTT et l'UTBM : un dossier unique, un vœu avec choix ordonné des établissements, dossier scolaire et entretien de motivation.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Bac+2 et plus"
+   },
+   "to": {
+    "institution_id": "inst-universites-de-technologie",
+    "programme": "Diplôme d'ingénieur UTC / UTT / UTBM",
+    "entry_level": "Branche ingénieur"
+   },
+   "eligibility": [
+    {
+     "text": "Étudiants admis sur titre, dossier scolaire et entretien de motivation, pour candidater en branches (Bac+2 et plus) ; conditions par école et par filière non détaillées sur la page lue.",
+     "source_id": "src-i-utt-candidater-ingenieur"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier en ligne unique pour les trois UT ; entretiens à partir de fin février ; résultats à partir de mi-mai 2027.",
+     "source_id": "src-i-utt-candidater-ingenieur"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des candidatures",
+     "date": "2027-01-20",
+     "source_id": "src-i-utt-candidater-ingenieur"
+    },
+    {
+     "label": "Date limite de dépôt et de paiement",
+     "date": "2027-03-20",
+     "source_id": "src-i-utt-candidater-ingenieur"
+    }
+   ],
+   "cost": {
+    "text": "Frais de candidature 105 EUR (gratuit pour les boursiers du gouvernement français) ; droits d'inscription ingénieur 630 EUR en 2027/2028.",
+    "source_id": "src-i-utt-candidater-ingenieur"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "arts-et-metiers-ambition-ingenieur-but3",
+   "type": "but_vers_ecole",
+   "title": "Arts et Métiers : AMBition Ingénieur, admission après un BUT 3e année",
+   "summary": "Admission en Programme Grande École après un BUT 3e année, sur dossier puis entretien à distance, deux sessions.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "BUT 3e année"
+   },
+   "to": {
+    "institution_id": "inst-arts-et-metiers",
+    "programme": "Programme Grande École Arts et Métiers",
+    "entry_level": "Cycle ingénieur"
+   },
+   "eligibility": [
+    {
+     "text": "Voie d'admission dédiée aux BUT 3e année (procédure AMBition Ingénieur) ; le règlement détaillé (diplômés BUT depuis moins d'un an, etc.) n'a pas été lu : conditions fines à confirmer.",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription en ligne, admissibilité sur dossier en 2 sessions, entretiens à distance.",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2027-01-14",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    },
+    {
+     "label": "Date limite de dépôt",
+     "date": "2027-04-19",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    },
+    {
+     "label": "Décision d'admission session 1",
+     "date": "2027-03-29",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    },
+    {
+     "label": "Décision d'admission session 2",
+     "date": "2027-05-25",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "arts-et-metiers-ambition-ingenieur-but2-bts-bsi",
+   "type": "but_vers_ecole",
+   "title": "Arts et Métiers : AMBition Ingénieur, admission après BUT 2e année, BTS ou BSI",
+   "summary": "Admission en Programme Grande École pour BUT 2e année, BTS, BSI : QCM d'admissibilité puis entretien à distance, session unique.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "BUT 2e année, BTS ou BSI"
+   },
+   "to": {
+    "institution_id": "inst-arts-et-metiers",
+    "programme": "Programme Grande École Arts et Métiers",
+    "entry_level": "Cycle ingénieur"
+   },
+   "eligibility": [
+    {
+     "text": "Voie dédiée aux BUT 2e année, BTS et BSI ; possibilité de postuler dès la 2e année de BUT et de reporter l'admission d'un an par césure.",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Deux QCM de 1h30 (dont sciences de l'ingénieur) puis entretien à distance.",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2027-01-14",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    },
+    {
+     "label": "Date limite d'inscription",
+     "date": "2027-03-02",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    },
+    {
+     "label": "QCM d'admissibilité",
+     "date": "2027-04-01",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    },
+    {
+     "label": "Décision d'admission",
+     "date": "2027-05-25",
+     "source_id": "src-i-arts-et-metiers-admissions-pge"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "concours-ats-ingenierie-industrielle-arts-et-metiers",
+   "type": "concours_externe",
+   "title": "Concours ATS Ingénierie industrielle (voie ATS, dont Arts et Métiers)",
+   "summary": "Arts et Métiers recrute 25 élèves par le concours ATS Ingénierie industrielle, commun à plus de quarante écoles ; conditions et calendrier non lus.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Prépa ATS (non confirmé par la page lue)"
+   },
+   "to": {
+    "institution_id": "inst-arts-et-metiers",
+    "programme": "Programme Grande École Arts et Métiers",
+    "entry_level": "Cycle ingénieur"
+   },
+   "eligibility": [],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "UNVERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ponts-admission-licence-1re-annee-cycle-ingenieur",
+   "type": "admission_sur_titre",
+   "title": "École des Ponts ParisTech : admission sur titres après une licence",
+   "summary": "Piste : brochure 2026-2027 (lue seulement via un résumé de recherche) indiquant 10 places pour une licence scientifique avec mention bien ; non confirmée pour 2027.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Licence française scientifique avec mention Bien (à confirmer)"
+   },
+   "to": {
+    "institution_id": "inst-ecole-des-ponts",
+    "programme": "Cycle ingénieur",
+    "entry_level": "1re année"
+   },
+   "eligibility": [],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "UNVERIFIED",
+   "provenance": "search",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  }
+ ]
+}

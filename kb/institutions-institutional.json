@@ -107,6 +107,78 @@
    "city": "Paris",
    "website": "https://dauphine.psl.eu",
    "uai": null
+  },
+  {
+   "id": "inst-gei-univ",
+   "name": "GEI-UNIV (admission par voie universitaire, 15 écoles d'ingénieurs)",
+   "kind": "grand_etablissement",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://www.geiuniv.com",
+   "uai": null
+  },
+  {
+   "id": "inst-ecole-polytechnique",
+   "name": "École polytechnique",
+   "kind": "grand_etablissement",
+   "country": "FR",
+   "city": "Palaiseau",
+   "website": "https://www.polytechnique.edu",
+   "uai": null
+  },
+  {
+   "id": "inst-reseau-polytech",
+   "name": "Réseau Polytech",
+   "kind": "ecole_ingenieur",
+   "country": "FR",
+   "city": "France",
+   "website": "https://www.polytech-reseau.org",
+   "uai": null
+  },
+  {
+   "id": "inst-groupe-insa",
+   "name": "Groupe INSA",
+   "kind": "ecole_ingenieur",
+   "country": "FR",
+   "city": "France",
+   "website": "https://www.groupe-insa.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-concours-mines-telecom",
+   "name": "IMT Mines Albi, IMT Mines Alès, IMT Nord Europe (Concours Mines-Télécom)",
+   "kind": "ecole_ingenieur",
+   "country": "FR",
+   "city": "France",
+   "website": "https://www.concours-mines-telecom.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-universites-de-technologie",
+   "name": "Universités de technologie (UTC, UTT, UTBM)",
+   "kind": "ecole_ingenieur",
+   "country": "FR",
+   "city": "Compiègne / Troyes / Belfort-Montbéliard",
+   "website": "https://www.groupe-ut.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-arts-et-metiers",
+   "name": "Arts et Métiers",
+   "kind": "ecole_ingenieur",
+   "country": "FR",
+   "city": "France",
+   "website": "https://artsetmetiers.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-ecole-des-ponts",
+   "name": "École nationale des ponts et chaussées",
+   "kind": "ecole_ingenieur",
+   "country": "FR",
+   "city": "Champs-sur-Marne",
+   "website": "https://ecoledesponts.fr",
+   "uai": null
   }
  ]
 }

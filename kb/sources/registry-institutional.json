@@ -263,6 +263,94 @@
    "accessed": "2026-12-11",
    "academic_year": "2027-2028",
    "excerpt": "Accessible aux étudiants Bac+2 (DUT, BTS, L2) ayant validé 120 ECTS dans les domaines économie-gestion, AES, mathématiques appliquées, commerce, ou CPGE admissibles ; candidature sur MyCandidature."
+  },
+  {
+   "id": "src-i-gei-univ-notice-2027",
+   "url": "https://www.geiuniv.com/wp-content/uploads/2026/11/Notice-GEI-UNIV-2027.pdf",
+   "title": "Notice informative GEI-UNIV 2027 (version 09/11)",
+   "publisher": "GEI-UNIV",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "campagne 2027",
+   "excerpt": "Inscription du 5 janvier au 18 février 2027 ; écrits le 24 mars 2027 ; oraux du 3 au 30 mai ; propositions d'admission le 4 juin 2027 ; frais de gestion 110 EUR pour 15 écoles ; 2026 : 333 places, 995 inscrits, 224 intégrés."
+  },
+  {
+   "id": "src-i-gei-univ-fuf-notice-2027",
+   "url": "https://www.geiuniv.com/wp-content/uploads/2026/11/2027-FUF-NOTICE-CANDIDATS-1.pdf",
+   "title": "Notice candidats X-ENSTA, voie universitaire française (concours 2027)",
+   "publisher": "GEI-UNIV / École polytechnique",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "campagne 2027",
+   "excerpt": "Dépôt des dossiers du 5 janvier au 18 février 2027 ; oraux du 10 au 23 mai 2027 ; résultats d'admission le 4 juin 2027 ; moins de 23 ans au 1er janvier pour les candidats français."
+  },
+  {
+   "id": "src-i-polytechnique-fui-notice-2027",
+   "url": "https://www.polytechnique.edu/admission-cycle-ingenieur/sites/admission/files/content/NOTICE_Concours%20international_FUI%202027_VF%20_Finale.pdf",
+   "title": "Notice concours international FUI 2027 (École polytechnique)",
+   "publisher": "École polytechnique",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Réservé aux candidats de nationalité étrangère, moins de 25 ans au 1er janvier 2027 ; inscriptions mi-mai à mi-septembre 2026 ; oraux du 2 au 15 novembre 2026 ; rentrée septembre 2027."
+  },
+  {
+   "id": "src-i-polytech-bac2-bac3",
+   "url": "https://www.polytech-reseau.org/niveau-bac2-et-3/",
+   "title": "Réseau Polytech - BUT, licences, autre Bac+2 et Bac+3",
+   "publisher": "Réseau Polytech",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Concours sur titres, 1re année du cycle ingénieur : 300 places BUT, 350 places L2 ; inscriptions du 13 janvier au 2 avril 2027 ; entretiens du 9 au 16 juin 2027 ; rentrée le 7 septembre 2027."
+  },
+  {
+   "id": "src-i-insa-3e-annee-autres-bac2",
+   "url": "https://www.groupe-insa.fr/preparer/comment-candidater/les-procedures/integrer-le-groupe-insa-en-3e-annee/autres-bac2-hors-cpge",
+   "title": "Groupe INSA - Intégrer en 3e année, autres Bac+2 (hors CPGE)",
+   "publisher": "Groupe INSA",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Droits de candidature 105 EUR (gratuit pour les boursiers) ; jusqu'à 6 vœux ; dépôt du 18 janvier au 18 mars 2027 ; résultats du jury le 11 mai 2027."
+  },
+  {
+   "id": "src-i-mines-telecom-ast",
+   "url": "https://www.concours-mines-telecom.fr/autres-voies-admissions/admissions-sur-titres/",
+   "title": "Concours Mines-Télécom - Admissions sur titres",
+   "publisher": "Concours Mines-Télécom",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Admissions sur titres communes à IMT Mines Albi, IMT Mines Alès et IMT Nord Europe : 1re année avec Licence (L3) ou BUT dans certaines spécialités ; 2e année avec M1 ; dossier en ligne jusqu'au 1er mars 2027."
+  },
+  {
+   "id": "src-i-utt-candidater-ingenieur",
+   "url": "https://www.utt.fr/formations/diplome-d-ingenieur/candidater-en-branche-ingenieur",
+   "title": "UTT - Candidater en branche Ingénieur (procédure commune UTT, UTBM, UTC)",
+   "publisher": "Université de technologie de Troyes",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Admission sur titre, dossier scolaire et entretien ; candidature commune aux trois UT du 20 janvier au 20 mars 2027 ; frais de candidature 105 EUR ; droits d'inscription ingénieur 630 EUR en 2027/2028."
+  },
+  {
+   "id": "src-i-arts-et-metiers-admissions-pge",
+   "url": "https://artsetmetiers.fr/fr/formation/admissions-programme-grande-ecole",
+   "title": "Arts et Métiers - Admissions Programme Grande École",
+   "publisher": "Arts et Métiers",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Admission BUT 3e année et BUT 2e année/BTS/BSI par la procédure AMBition Ingénieur ; inscriptions dès le 14 janvier 2027 ; L3/M1 via le concours GEI-UNIV ; 25 élèves par le concours ATS Ingénierie Industrielle."
   }
  ]
 }
