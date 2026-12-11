@@ -9,8 +9,8 @@
 
   const setStatus = s => { status = s; statusCbs.forEach(cb => { try { cb(s); } catch (e) { console.error(e); } }); };
   const emit = ev => remoteCbs.forEach(cb => { try { cb(ev); } catch (e) { console.error(e); } });
-  const need = () => { if (!client || !user) throw new Error("Sign in to save and sync."); if (!ws) throw new Error("Workspace not open."); };
-  const fail = (error, what) => { if (error) { console.error(what, error); setStatus("error"); throw new Error(`Could not ${what}. Please try again.`); } };
+  const need = () => { if (!client || !user) throw new Error("Connecte-toi pour sauvegarder."); if (!ws) throw new Error("Espace non ouvert."); };
+  const fail = (error, what) => { if (error) { console.error(what, error); setStatus("error"); throw new Error(`Impossible de ${what}. Réessaie.`); } };
 
   const toState = row => ({
     dream_school: row.dream_school, domain: row.domain, route_key: row.route_key,
@@ -21,7 +21,7 @@
 
   async function listWishes() {
     const { data, error } = await client.from("wishlist_items").select("*").eq("workspace_id", ws.id).order("created_at");
-    fail(error, "load the wishlist");
+    fail(error, "charger tes vœux");
     return data.map(toWish);
   }
 
@@ -56,7 +56,7 @@
     onRemote(cb) { remoteCbs.push(cb); },
 
     async init() {
-      if (!window.supabase || !cfg) { setStatus("error"); throw new Error("Supabase library failed to load."); }
+      if (!window.supabase || !cfg) { setStatus("error"); throw new Error("Le service de compte n'a pas pu se charger."); }
       client = window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseKey, { auth: { persistSession: true } });
       const { data } = await client.auth.getSession();
       user = data.session ? data.session.user : null;
@@ -64,11 +64,46 @@
     },
 
     async signIn(email, password) {
-      if (!client) throw new Error("Supabase is not initialised.");
+      if (!client) throw new Error("Service de compte non initialisé.");
       setStatus("connecting");
       const { data, error } = await client.auth.signInWithPassword({ email: String(email).trim().slice(0, 200), password: String(password).slice(0, 200) });
-      if (error) { setStatus("signed-out"); throw new Error("Sign-in failed: check the email and password."); }
+      if (error) { setStatus("signed-out"); throw new Error(/confirm/i.test(error.message) ? "Confirme d'abord ton adresse avec le lien reçu par e-mail." : "Connexion impossible : vérifie l'e-mail et le mot de passe."); }
       user = data.user;
+    },
+
+    // Inscription : session immédiate si la confirmation d'e-mail est désactivée, sinon e-mail de confirmation.
+    async signUp(email, password, redirectTo) {
+      if (!client) throw new Error("Service de compte non initialisé.");
+      const { data, error } = await client.auth.signUp({ email: String(email).trim().slice(0, 200), password: String(password).slice(0, 200), options: { emailRedirectTo: redirectTo } });
+      if (error) throw new Error(/registered|exists/i.test(error.message) ? "Un compte existe déjà avec cet e-mail : connecte-toi." : /password/i.test(error.message) ? "Mot de passe trop faible : 8 caractères minimum." : /rate|limit/i.test(error.message) ? "Trop de tentatives : réessaie dans quelques minutes." : "Inscription impossible. Vérifie l'e-mail et réessaie.");
+      user = data.session ? data.user : null;
+      return { confirmed: !!data.session };
+    },
+    async resetPassword(email, redirectTo) {
+      if (!client) throw new Error("Service de compte non initialisé.");
+      const { error } = await client.auth.resetPasswordForEmail(String(email).trim().slice(0, 200), { redirectTo });
+      if (error) throw new Error("Envoi impossible pour le moment. Réessaie dans quelques minutes.");
+    },
+    async updatePassword(password) {
+      const { error } = await client.auth.updateUser({ password: String(password).slice(0, 200) });
+      if (error) throw new Error("Mot de passe non modifié : 8 caractères minimum, ou lien expiré.");
+    },
+    onAuth(cb) { if (client) client.auth.onAuthStateChange((ev, session) => { user = session ? session.user : null; cb(ev, !!session); }); },
+
+    async deleteAccount() {
+      if (!client || !user) throw new Error("Connecte-toi d'abord.");
+      const { error } = await client.rpc("delete_my_account");
+      if (error) throw new Error(/demo/.test(error.message) ? "Le compte de démonstration ne peut pas être supprimé." : "Suppression impossible pour le moment. Réessaie.");
+      if (channel) { await client.removeChannel(channel); channel = null; }
+      await client.auth.signOut({ scope: "local" });
+      user = null; ws = null; setStatus("signed-out");
+    },
+    async clearData() {
+      need();
+      const del = await client.from("wishlist_items").delete().eq("workspace_id", ws.id);
+      fail(del.error, "effacer tes vœux");
+      const up = await client.from("strategies").update({ profile: {} }).eq("workspace_id", ws.id);
+      fail(up.error, "effacer tes réponses");
     },
 
     async signOut() {
@@ -78,20 +113,20 @@
     },
 
     async openWorkspace() {
-      if (!client || !user) throw new Error("Sign in to save and sync.");
+      if (!client || !user) throw new Error("Connecte-toi pour sauvegarder.");
       setStatus("connecting");
       let { data, error } = await client.from("workspace_members")
         .select("role, workspaces(id, name, created_at)").eq("user_id", user.id);
-      fail(error, "open your workspace");
+      fail(error, "ouvrir ton espace");
       let row = (data || []).filter(r => r.workspaces).sort((a, b) => a.workspaces.created_at.localeCompare(b.workspaces.created_at))[0];
       if (!row) {
-        const ins = await client.from("workspaces").insert({ name: "My roadmap" }).select("id, name, created_at").single();
-        fail(ins.error, "create your workspace");
+        const ins = await client.from("workspaces").insert({ name: "Mon projet" }).select("id, name, created_at").single();
+        fail(ins.error, "créer ton espace");
         row = { role: "student", workspaces: ins.data };
       }
       ws = { ...row.workspaces, role: row.role };
       const st = await client.from("strategies").select("*").eq("workspace_id", ws.id).single();
-      fail(st.error, "load your strategy");
+      fail(st.error, "charger ton projet");
       const state = toState(st.data);
       lastWritten = sig(state);
       state.wishes = await listWishes();
@@ -105,7 +140,7 @@
       const patch = Object.fromEntries(Object.entries(partial || {}).filter(([k]) => allowed.includes(k)));
       if (!Object.keys(patch).length) return;
       const { data, error } = await client.from("strategies").update(patch).eq("workspace_id", ws.id).select("*").single();
-      fail(error, "save your strategy");
+      fail(error, "sauvegarder ton projet");
       lastWritten = sig(toState(data));
       return toState(data);
     },
@@ -118,14 +153,14 @@
         tier: c.tier, url: /^https:\/\//.test(c.url || "") ? String(c.url).slice(0, 500) : null
       };
       const { data, error } = await client.from("wishlist_items").upsert(row, { onConflict: "workspace_id,choice_id" }).select("*").single();
-      fail(error, "add this choice to your wishlist");
+      fail(error, "ajouter ce vœu");
       return toWish(data);
     },
 
     async removeWish(id) {
       need();
       const { error } = await client.from("wishlist_items").delete().eq("workspace_id", ws.id).eq("id", id);
-      fail(error, "remove this choice");
+      fail(error, "retirer ce vœu");
     },
 
     async logRejection(route_key, alternative_key) {
@@ -134,7 +169,7 @@
       const id = crypto.randomUUID();
       ownRejections.add(id);
       const { error } = await client.from("rejection_events").insert({ id, workspace_id: ws.id, route_key, alternative_key: alternative_key || null });
-      fail(error, "record the simulation");
+      fail(error, "enregistrer la simulation");
     }
   };
 })();
