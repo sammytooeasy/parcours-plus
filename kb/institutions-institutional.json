@@ -233,6 +233,42 @@
    "city": "Gif-sur-Yvette",
    "website": "https://ens-paris-saclay.fr",
    "uai": null
+  },
+  {
+   "id": "inst-kedge",
+   "name": "KEDGE Business School",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Bordeaux / Marseille",
+   "website": "https://www.kedge.edu",
+   "uai": null
+  },
+  {
+   "id": "inst-neoma",
+   "name": "NEOMA Business School",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Reims / Rouen / Paris",
+   "website": "https://www.neoma-bs.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-montpellier-bs",
+   "name": "MBS School of Business (Montpellier Business School)",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Montpellier",
+   "website": "https://www.montpellier-bs.com",
+   "uai": null
+  },
+  {
+   "id": "inst-rennes-sb",
+   "name": "Rennes School of Business",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Rennes / Paris",
+   "website": "https://www.rennes-sb.com",
+   "uai": null
   }
  ]
 }

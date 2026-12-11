@@ -472,6 +472,39 @@
    "accessed": "2026-12-11",
    "academic_year": null,
    "excerpt": "Recrutement des normaliens étudiants sur dossier avec, le cas échéant, épreuve orale ; voies : étudiante, doubles diplômes, égalité des chances."
+  },
+  {
+   "id": "src-i-mbs-pge2",
+   "url": "https://www.montpellier-bs.com/?post_type=programme&p=161918",
+   "title": "MBS - Admissions PGE2 (Programme Grande Ecole, 2e année)",
+   "publisher": "MBS School of Business",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Concours en 2e année du PGE (285 places, rentrée sept. 2027) ouvert aux Bac+3/180 ECTS ; candidatures du 1er nov. 2026 au 16 août 2027 ; frais 60 EUR ; test d anglais (coef 15) + entretien vidéo (coef 30)."
+  },
+  {
+   "id": "src-i-mbs-pge1-international",
+   "url": "https://www.mbs-education.com/programmes-formations/pge-grande-ecole/admissions-pge-mbs/admissions-pge1/",
+   "title": "MBS - Admissions PGE1 (concours international, 1re année)",
+   "publisher": "MBS School of Business",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Concours international en 1re année du PGE pour candidats internationaux Bac+2/120 ECTS ; rentrée sept. 2027 ; frais 90 EUR ; dates limites selon la zone (21 mai, 18 juin, 20 août 2027)."
+  },
+  {
+   "id": "src-i-rsb-master-in-management",
+   "url": "https://www.rennes-sb.com/programmes/master-of-science/master-in-management/",
+   "title": "Rennes School of Business - Master in Management (PGE)",
+   "publisher": "Rennes School of Business",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": null,
+   "excerpt": "Entry requirements : Bac+2 and Bac+3 ; entry into Master 1 - PGE2 : a Bachelor degree or equivalent ; dossier en ligne (CV, lettre de recommandation, relevés) puis entretien en ligne. Aucun calendrier publie."
   }
  ]
 }

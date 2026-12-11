@@ -450,7 +450,7 @@
      "source_id": "src-i-skema-ast-faq"
     },
     {
-     "label": "Clôture session 3 (la FAQ indique deux dates : 5 avril et 12 avril 2027)",
+     "label": "Clôture des inscriptions session 3 (la FAQ distingue ce 5 avril de la date limite de dépôt des scores aux tests, le 12 avril 2027)",
      "date": "2027-04-05",
      "source_id": "src-i-skema-ast-faq"
     },
@@ -468,13 +468,36 @@
      "label": "Oraux session 3 (début)",
      "date": "2027-05-19",
      "source_id": "src-i-skema-ast-session"
+    },
+    {
+     "label": "Oraux session 3 (fin)",
+     "date": "2027-05-20",
+     "source_id": "src-i-skema-ast-session"
+    },
+    {
+     "label": "Date limite de dépôt du score d'anglais / du test de management - session 3",
+     "date": "2027-04-12",
+     "source_id": "src-i-skema-ast-faq"
     }
    ],
    "cost": {
     "text": "Frais de candidature 130 EUR, gratuit pour les boursiers.",
     "source_id": "src-i-skema-ast-session"
    },
-   "statistics": [],
+   "statistics": [
+    {
+     "label": "Candidats au concours AST1 (session 2026)",
+     "value": "736",
+     "year": 2026,
+     "source_id": "src-i-skema-ast-session"
+    },
+    {
+     "label": "Rang du dernier affecté AST1 (concours 2026)",
+     "value": "203",
+     "year": 2026,
+     "source_id": "src-i-skema-ast-session"
+    }
+   ],
    "academic_year": "2027-2028",
    "status": "VERIFIED",
    "provenance": "official_site",
@@ -484,6 +507,10 @@
     {
      "date": "2026-12-11",
      "change": "création"
+    },
+    {
+     "date": "2026-12-11",
+     "change": "A1b : conflit session 3 résolu (5 avril = clôture des inscriptions ; 12 avril = dépôt des scores aux tests, FAQ SKEMA) ; statistiques 2026 ajoutées"
     }
    ]
   },
@@ -534,7 +561,20 @@
     "text": "Frais de candidature 130 EUR, gratuit pour les boursiers.",
     "source_id": "src-i-skema-ast-session"
    },
-   "statistics": [],
+   "statistics": [
+    {
+     "label": "Candidats au concours AST2 (session 2026)",
+     "value": "4267",
+     "year": 2026,
+     "source_id": "src-i-skema-ast-session"
+    },
+    {
+     "label": "Rang du dernier affecté AST2 (concours 2026)",
+     "value": "779",
+     "year": 2026,
+     "source_id": "src-i-skema-ast-session"
+    }
+   ],
    "academic_year": "2027-2028",
    "status": "VERIFIED",
    "provenance": "official_site",
@@ -544,6 +584,10 @@
     {
      "date": "2026-12-11",
      "change": "création"
+    },
+    {
+     "date": "2026-12-11",
+     "change": "A1b : statistiques 2026 ajoutées (page session SKEMA)"
     }
    ]
   },
@@ -715,7 +759,7 @@
      "source_id": "src-i-passerelle-reglement-2027"
     },
     {
-     "label": "Clôture des inscriptions (règlement : 25 juin 2027 12h ; page PM/M1 : 26 juin 2027)",
+     "label": "Clôture des inscriptions (règlement 2027 art. 4.3 : 25 juin 2027 12h ; la page PM/M1 indique 26 juin 12h : le règlement, texte contractuel du concours, fait foi)",
      "date": "2027-06-25",
      "source_id": "src-i-passerelle-reglement-2027"
     }
@@ -734,6 +778,10 @@
     {
      "date": "2026-12-11",
      "change": "création"
+    },
+    {
+     "date": "2026-12-11",
+     "change": "A1b : écart 25/26 juin re-vérifié sur les deux pages officielles ; date du règlement retenue"
     }
    ]
   },
@@ -841,8 +889,8 @@
     }
    ],
    "cost": {
-    "text": null,
-    "source_id": null
+    "text": "Frais d'inscription 190 EUR (30 EUR pour les boursiers) ; tests TAGE MAGE/TAGE 2 et TOEIC en sus, sans frais supplémentaires pour les oraux.",
+    "source_id": "src-i-ecricome-tremplin-bac2"
    },
    "statistics": [],
    "academic_year": "2027-2028",
@@ -854,6 +902,10 @@
     {
      "date": "2026-12-11",
      "change": "création"
+    },
+    {
+     "date": "2026-12-11",
+     "change": "A1b : frais ajoutés"
     }
    ]
   },
@@ -911,8 +963,8 @@
     }
    ],
    "cost": {
-    "text": null,
-    "source_id": null
+    "text": "Frais d'inscription 190 EUR (30 EUR pour les boursiers) ; tests TAGE MAGE/TAGE 2 et TOEIC en sus, sans frais supplémentaires pour les oraux.",
+    "source_id": "src-i-ecricome-tremplin-bac3"
    },
    "statistics": [],
    "academic_year": "2027-2028",
@@ -924,6 +976,10 @@
     {
      "date": "2026-12-11",
      "change": "création"
+    },
+    {
+     "date": "2026-12-11",
+     "change": "A1b : frais ajoutés"
     }
    ]
   },
@@ -1067,6 +1123,550 @@
     {
      "date": "2026-12-11",
      "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "tremplin-bac3-kedge-pge-m1",
+   "type": "admission_sur_titre",
+   "title": "KEDGE Business School : Programme Grande École en M1 via ECRICOME Tremplin Bac+3",
+   "summary": "Admission parallèle en PGE (2 ans) pour les titulaires d'un Bac+3 ou Bac+4, par le concours commun ECRICOME Tremplin Bac+3 ; KEDGE Business School exige le dossier académique, un test de logique et un test d'anglais.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Diplôme Bac+3 ou Bac+4 (ou en cours d'obtention pour la rentrée 2027)"
+   },
+   "to": {
+    "institution_id": "inst-kedge",
+    "programme": "Programme Grande École (2 ans)",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Concours ouvert aux titulaires, ou en cours d'obtention pour la rentrée 2027, d'un diplôme de niveau Bac+3 ou Bac+4 ; PGE sur 2 ans dans l'une des 3 écoles membres (EM Strasbourg, KEDGE, NEOMA).",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Épreuves écrites obligatoires pour KEDGE Business School : dossier académique (notes du bac et du cycle en cours), test de logique (TAGE MAGE, GMAT ou GRE) et test d'anglais au choix ; coefficients 2027 : dossier 4, logique 4, anglais 4 (total 12) ; admissibilité puis oraux.",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2026-12-07",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Clôture session 1",
+     "date": "2027-02-01",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Admissibilité session 1",
+     "date": "2027-02-23",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Épreuves orales session 1 (début)",
+     "date": "2027-02-26",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Épreuves orales session 1 (fin)",
+     "date": "2027-03-06",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Clôture session 2",
+     "date": "2027-04-19",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Admissibilité session 2",
+     "date": "2027-05-13",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Admission session 2",
+     "date": "2027-06-09",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    }
+   ],
+   "cost": {
+    "text": "Frais d'inscription 190 EUR (30 EUR pour les boursiers de l'enseignement supérieur français 2026-2027) ; tests en sus : TAGE MAGE 70 EUR, TOEIC 149 EUR avec ECRICOME ; pas de frais supplémentaires pour les oraux.",
+    "source_id": "src-i-ecricome-tremplin-bac3"
+   },
+   "statistics": [
+    {
+     "label": "Places offertes (concours commun, ordre d'affichage de la page)",
+     "value": "650",
+     "year": 2027,
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    }
+   ],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "tremplin-bac2-kedge-pge-l3",
+   "type": "admission_sur_titre",
+   "title": "KEDGE Business School : Programme Grande École en 1re année via ECRICOME Tremplin Bac+2",
+   "summary": "Admission parallèle en PGE (3 ans) après un Bac+2 par le concours commun ECRICOME Tremplin Bac+2 ; KEDGE Business School exige le dossier, un test de logique (TAGE 2, GMAT ou GRE) et un test d'anglais.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "BTS, BUT 2, DUT ou Licence 2 (120 ECTS à la rentrée 2027)"
+   },
+   "to": {
+    "institution_id": "inst-kedge",
+    "programme": "Programme Grande École (3 ans)",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Concours accessible aux titulaires (ou en cours d'obtention pour la rentrée 2027) d'un Bac+2 : BTS, BUT 2, DUT, Licence 2 sur présentation des 120 ECTS à la rentrée ; PGE sur 3 ans.",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Épreuves obligatoires pour KEDGE Business School : dossier scolaire, test de logique (TAGE 2, GMAT ou GRE), test d'anglais ; coefficients 2027 : dossier 4, logique 4, anglais 4 (total 12) ; admissibilité puis oraux.",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2026-12-07",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Clôture session 1",
+     "date": "2027-02-01",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Admissibilité session 1",
+     "date": "2027-02-23",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Épreuves orales session 1 (début)",
+     "date": "2027-02-26",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Épreuves orales session 1 (fin)",
+     "date": "2027-03-06",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Clôture session 2",
+     "date": "2027-04-19",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Admissibilité session 2",
+     "date": "2027-05-13",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Admission session 2",
+     "date": "2027-06-09",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    }
+   ],
+   "cost": {
+    "text": "Frais d'inscription 190 EUR (30 EUR pour les boursiers de l'enseignement supérieur français 2026-2027) ; tests en sus : TAGE 2 / TOEIC selon la page ; pas de frais supplémentaires pour les oraux.",
+    "source_id": "src-i-ecricome-tremplin-bac2"
+   },
+   "statistics": [
+    {
+     "label": "Places offertes (concours commun, ordre d'affichage de la page)",
+     "value": "40",
+     "year": 2027,
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    }
+   ],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "tremplin-bac3-neoma-pge-m1",
+   "type": "admission_sur_titre",
+   "title": "NEOMA Business School : Programme Grande École en M1 via ECRICOME Tremplin Bac+3",
+   "summary": "Admission parallèle en PGE (2 ans) pour les titulaires d'un Bac+3 ou Bac+4, par le concours commun ECRICOME Tremplin Bac+3 ; NEOMA Business School exige le dossier académique, un test de logique et un test d'anglais.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Diplôme Bac+3 ou Bac+4 (ou en cours d'obtention pour la rentrée 2027)"
+   },
+   "to": {
+    "institution_id": "inst-neoma",
+    "programme": "Programme Grande École (2 ans)",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Concours ouvert aux titulaires, ou en cours d'obtention pour la rentrée 2027, d'un diplôme de niveau Bac+3 ou Bac+4 ; PGE sur 2 ans dans l'une des 3 écoles membres (EM Strasbourg, KEDGE, NEOMA).",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Épreuves écrites obligatoires pour NEOMA Business School : dossier académique (notes du bac et du cycle en cours), test de logique (TAGE MAGE, GMAT ou GRE) et test d'anglais au choix ; coefficients 2027 : dossier 4, logique 5, anglais 3 (total 12) ; admissibilité puis oraux.",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2026-12-07",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Clôture session 1",
+     "date": "2027-02-01",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Admissibilité session 1",
+     "date": "2027-02-23",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Épreuves orales session 1 (début)",
+     "date": "2027-02-26",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Épreuves orales session 1 (fin)",
+     "date": "2027-03-06",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Clôture session 2",
+     "date": "2027-04-19",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Admissibilité session 2",
+     "date": "2027-05-13",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Admission session 2",
+     "date": "2027-06-09",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    }
+   ],
+   "cost": {
+    "text": "Frais d'inscription 190 EUR (30 EUR pour les boursiers de l'enseignement supérieur français 2026-2027) ; tests en sus : TAGE MAGE 70 EUR, TOEIC 149 EUR avec ECRICOME ; pas de frais supplémentaires pour les oraux.",
+    "source_id": "src-i-ecricome-tremplin-bac3"
+   },
+   "statistics": [
+    {
+     "label": "Places offertes (concours commun, ordre d'affichage de la page)",
+     "value": "540",
+     "year": 2027,
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    }
+   ],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "tremplin-bac2-neoma-pge-l3",
+   "type": "admission_sur_titre",
+   "title": "NEOMA Business School : Programme Grande École en 1re année via ECRICOME Tremplin Bac+2",
+   "summary": "Admission parallèle en PGE (3 ans) après un Bac+2 par le concours commun ECRICOME Tremplin Bac+2 ; NEOMA Business School exige le dossier, un test de logique (TAGE 2, GMAT ou GRE) et un test d'anglais.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "BTS, BUT 2, DUT ou Licence 2 (120 ECTS à la rentrée 2027)"
+   },
+   "to": {
+    "institution_id": "inst-neoma",
+    "programme": "Programme Grande École (3 ans)",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Concours accessible aux titulaires (ou en cours d'obtention pour la rentrée 2027) d'un Bac+2 : BTS, BUT 2, DUT, Licence 2 sur présentation des 120 ECTS à la rentrée ; PGE sur 3 ans.",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Épreuves obligatoires pour NEOMA Business School : dossier scolaire, test de logique (TAGE 2, GMAT ou GRE), test d'anglais ; coefficients 2027 : dossier 4, logique 5, anglais 3 (total 12) ; admissibilité puis oraux.",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2026-12-07",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Clôture session 1",
+     "date": "2027-02-01",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Admissibilité session 1",
+     "date": "2027-02-23",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Épreuves orales session 1 (début)",
+     "date": "2027-02-26",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Épreuves orales session 1 (fin)",
+     "date": "2027-03-06",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Clôture session 2",
+     "date": "2027-04-19",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Admissibilité session 2",
+     "date": "2027-05-13",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Admission session 2",
+     "date": "2027-06-09",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    }
+   ],
+   "cost": {
+    "text": "Frais d'inscription 190 EUR (30 EUR pour les boursiers de l'enseignement supérieur français 2026-2027) ; tests en sus : TAGE 2 / TOEIC selon la page ; pas de frais supplémentaires pour les oraux.",
+    "source_id": "src-i-ecricome-tremplin-bac2"
+   },
+   "statistics": [
+    {
+     "label": "Places offertes (concours commun, ordre d'affichage de la page)",
+     "value": "120",
+     "year": 2027,
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    }
+   ],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "mbs-pge2-concours-bac3",
+   "type": "admission_sur_titre",
+   "title": "MBS School of Business : concours d'admission en 2e année du Programme Grande École",
+   "summary": "Concours propre en 2e année du PGE de MBS (Montpellier), en continu ou en alternance, ouvert dès le Bac+3 ou avec expérience professionnelle ; épreuves à distance (test d'anglais et entretien vidéo différé).",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Bac+3 ou équivalent (180 ECTS) ; voies alternatives : Bac+2 + 3 ans d'expérience, 60 ECTS + 6 ans, ou bac + 9 ans"
+   },
+   "to": {
+    "institution_id": "inst-montpellier-bs",
+    "programme": "Programme Grande École",
+    "entry_level": "2e année (M1)"
+   },
+   "eligibility": [
+    {
+     "text": "Ouvert aux titulaires ou futurs titulaires avant le 31 octobre 2027 : Bac+3/180 ECTS ; ou Bac+2/120 ECTS + 3 ans d'expérience (stage et alternance inclus) ; ou 60 ECTS + 6 ans ; ou bac + 9 ans d'expérience. Justificatif académique avant le 31 octobre 2027.",
+     "source_id": "src-i-mbs-pge2"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature en ligne sur la plateforme MBS ; deux épreuves à distance : test d'anglais (coefficient 15 ; minima : MBS English Test 90, TOEIC 750, TOEFL iBT 80, IELTS 6) et entretien de personnalité vidéo différé (coefficient 30, 12 questions).",
+     "source_id": "src-i-mbs-pge2"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des candidatures",
+     "date": "2026-11-01",
+     "source_id": "src-i-mbs-pge2"
+    },
+    {
+     "label": "Fermeture des candidatures et fin des épreuves",
+     "date": "2027-08-16",
+     "source_id": "src-i-mbs-pge2"
+    },
+    {
+     "label": "Dernier jury",
+     "date": "2027-08-20",
+     "source_id": "src-i-mbs-pge2"
+    },
+    {
+     "label": "Confirmation d'admission et acompte (au plus tard)",
+     "date": "2027-08-27",
+     "source_id": "src-i-mbs-pge2"
+    }
+   ],
+   "cost": {
+    "text": "Frais de concours 60 EUR.",
+    "source_id": "src-i-mbs-pge2"
+   },
+   "statistics": [
+    {
+     "label": "Places en 2e année (Montpellier)",
+     "value": "285",
+     "year": 2027,
+     "source_id": "src-i-mbs-pge2"
+    }
+   ],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "mbs-pge1-concours-international-bac2",
+   "type": "admission_sur_titre",
+   "title": "MBS School of Business : concours international en 1re année du Programme Grande École",
+   "summary": "Concours réservé aux candidats internationaux ayant validé un Bac+2 (120 ECTS), pour la 1re année du PGE de Montpellier, en continu ; dates limites selon la zone de résidence.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Candidat international, Bac+2 ou équivalent, 120 ECTS avant le 31 octobre 2027"
+   },
+   "to": {
+    "institution_id": "inst-montpellier-bs",
+    "programme": "Programme Grande École",
+    "entry_level": "1re année (L3)"
+   },
+   "eligibility": [
+    {
+     "text": "Concours international destiné aux candidats internationaux ayant validé un Bac+2 ou équivalent, détenant ou susceptibles de détenir avant le 31 octobre 2027 120 ECTS après 2 années d'études en progression ; parcours anglophone ou bilangue, en continu uniquement.",
+     "source_id": "src-i-mbs-pge1-international"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier en ligne ; deux épreuves à distance : test d'anglais (coefficient 15 ; minima : MBS English Test 85, TOEIC 700, TOEFL iBT 75, IELTS 5,5) et entretien de personnalité vidéo différé (coefficient 30).",
+     "source_id": "src-i-mbs-pge1-international"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Dépôt complet du dossier - Inde et Afrique",
+     "date": "2027-05-21",
+     "source_id": "src-i-mbs-pge1-international"
+    },
+    {
+     "label": "Dépôt complet du dossier - Maghreb et pays nécessitant un visa étudiant",
+     "date": "2027-06-18",
+     "source_id": "src-i-mbs-pge1-international"
+    },
+    {
+     "label": "Dépôt complet du dossier - Union européenne et France",
+     "date": "2027-08-20",
+     "source_id": "src-i-mbs-pge1-international"
+    }
+   ],
+   "cost": {
+    "text": "Frais de concours 90 EUR, à régler en ligne.",
+    "source_id": "src-i-mbs-pge1-international"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "rsb-master-in-management-pge2",
+   "type": "admission_sur_titre",
+   "title": "Rennes School of Business : Master in Management (PGE) en M1 après une licence",
+   "summary": "La page du programme indique une admission en Master 1 (PGE2) sur la base d'un Bachelor ou équivalent, par dossier en ligne et entretien en ligne ; aucun calendrier ni frais publiés sur cette page.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Bachelor ou équivalent (la page indique aussi une entrée Bac+2)"
+   },
+   "to": {
+    "institution_id": "inst-rennes-sb",
+    "programme": "Master in Management (Programme Grande École)",
+    "entry_level": "M1 (PGE2)"
+   },
+   "eligibility": [
+    {
+     "text": "Entry requirements : Bac+2 and Bac+3 ; entrée en Master 1 - PGE2 : un Bachelor ou équivalent.",
+     "source_id": "src-i-rsb-master-in-management"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature en ligne : CV, lettre de recommandation, relevés de notes de tous les cycles précédents ; entretien en ligne avec questions préenregistrées pour les candidats éligibles.",
+     "source_id": "src-i-rsb-master-in-management"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": null,
+   "status": "UNVERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b) ; UNVERIFIED : page sans année ni calendrier"
     }
    ]
   }
