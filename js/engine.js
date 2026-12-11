@@ -10,9 +10,9 @@
     select: "fili,fil_lib_voe_acc,g_ea_lib_vx,ville_etab,dep,dep_lib,region_etab_aff,capa_fin,taux_acces_ens,pct_sansmention,pct_ab,pct_b,pct_tb,pct_tbf,lien_form_psup,g_olocalisation_des_formations,cod_aff_form,detail_forma",
     where: 'form_lib_voe_acc="Classe préparatoire économique et commerciale" or form_lib_voe_acc="Classe préparatoire scientifique" or fil_lib_voe_acc="Formation d\'ingénieur Bac + 5" or fili="Licence" or fili="Licence_Las" or fili="PASS"'
   };
-  const TBV = "To be verified";
-  const GEI_NOTICE = { label: "GEI-UNIV 2026 official notice", url: "https://www.geiuniv.com/wp-content/uploads/2026/02/Notice-GEI-UNIV-2026-V4.pdf" };
-  const OPEN_DATA = { label: "Parcoursup open data, 2025 session", url: "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-parcoursup/" };
+  const TBV = "À vérifier";
+  const GEI_NOTICE = { label: "Notice officielle GEI-UNIV 2026", url: "https://www.geiuniv.com/wp-content/uploads/2026/02/Notice-GEI-UNIV-2026-V4.pdf" };
+  const OPEN_DATA = { label: "Open data Parcoursup, session 2025", url: "https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-parcoursup/" };
 
   const norm = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const city = d => String(d.ville_etab ?? "").replace(/\s+\d+(er|e|ème)\s+Arrondissement/i, "").trim();
@@ -21,7 +21,7 @@
 
   const E = {
     ready: false, SOURCE: null, DATA: [], LIC: [], PLACES: new Map(), CITIES: new Map(),
-    DOMAINS: { com: "Business school", ing: "Engineering school" }
+    DOMAINS: { com: "École de commerce", ing: "École d'ingénieurs" }
   };
 
   /* ---------- Data loading ---------- */
@@ -98,17 +98,17 @@
 
   /* ---------- Studying abroad (dates checked 10/12/2026; date:null = no confirmed date) ---------- */
   const ALL = ["com", "ing", "sante", "droit"];
-  const COUNTRIES = { uk: "United Kingdom", nl: "Netherlands", be: "Belgium", ch: "Switzerland", qc: "Quebec" };
+  const COUNTRIES = { uk: "Royaume-Uni", nl: "Pays-Bas", be: "Belgique", ch: "Suisse", qc: "Québec" };
   const ABROAD = [
-    { key: "uk-ucas", c: "uk", fr: false, d: ALL, date: "2027-01-13", title: "UCAS: most courses", info: "Submit before 18:00 UK time. French applicants usually pay international fees: check the price on the course page. Also plan for a student visa.", url: "https://www.ucas.com/advisers/help-and-training/toolkits/2027-cycle-toolkit" },
-    { key: "uk-oxbridge", c: "uk", fr: false, d: ["com", "ing", "sante", "droit"], date: "2026-10-15", title: "Oxford, Cambridge, medicine, dentistry, veterinary science", info: "The deadline for 2027 entry has already passed.", url: "https://imperial.ac.uk/study/apply/undergraduate/process/deadlines/" },
-    { key: "nl-fixus", c: "nl", fr: false, d: ALL, date: "2027-01-15", title: "Studielink: courses with limited places (numerus fixus)", info: "At most 2 courses of this type. 2027-28 fees for an EU student: €2,771 per year.", url: "https://vu.nl/en/education/more-about/how-do-i-apply-for-a-degree-programme-that-uses-a-selection-procedure-numerus-fixus" },
-    { key: "nl-other", c: "nl", fr: false, d: ALL, date: "2027-05-01", title: "Studielink: other bachelor's degrees (often)", info: "The date depends on the university and the course. EU fees 2027-28: €2,771 per year.", url: "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/application-deadlines/bachelor-application-deadlines" },
-    { key: "ch-unil", c: "ch", fr: true, d: ["com", "droit"], date: "2027-04-30", title: "University of Lausanne (UNIL, including HEC Lausanne)", info: "Bachelor's degrees. CHF 580 per semester. Grade requirements for your bac: to be verified.", url: "https://www.unil.ch/unil/fr/home/menuinst/etudier/bachelors/management.html" },
-    { key: "ch-epfl", c: "ch", fr: true, d: ["ing"], date: null, title: "EPFL", info: "Deadline, requirements and number of places for 2027: to be verified.", url: "https://www.epfl.ch/education/admission/" },
-    { key: "qc-udem", c: "qc", fr: true, d: ALL, date: "2027-02-01", title: "Université de Montréal: bachelor's degrees (baccalauréats)", info: "Preferential fees for French students, two to three times cheaper than for other international students. Other universities set their own dates.", url: "https://admission.umontreal.ca/admission/vous-etes/etudiant-international/france/" },
-    { key: "be-open", c: "be", fr: true, d: ALL, date: null, title: "Wallonia-Brussels Federation: courses without quotas", info: "Each institution sets its own date, sometimes well before 30 September. Apply early for recognition (equivalence) of your diploma too. Cost: to be verified.", url: "https://www.bruxelles-j.be/etudier-se-former/enseignement-superieur/inscription-dans-lenseignement-superieur/" },
-    { key: "be-health", c: "be", fr: true, d: ["sante"], date: null, title: "Health: courses with a non-resident quota", info: "Medicine and dentistry: entrance exam, 15% non-residents. Physiotherapy, speech therapy, veterinary science: access also limited. 2027 dates: to be verified.", url: "https://www.enseignement.be/parcours-dapprentissage/enseignement-superieur/inscription/conditions-dacces-specifiques" }
+    { key: "uk-ucas", c: "uk", fr: false, d: ALL, date: "2027-01-13", title: "UCAS : la plupart des cursus", info: "À envoyer avant 18 h, heure britannique. Pour un Français, tarif international en général : vérifie le prix sur la page du cursus. Prévois aussi le visa étudiant.", url: "https://www.ucas.com/advisers/help-and-training/toolkits/2027-cycle-toolkit" },
+    { key: "uk-oxbridge", c: "uk", fr: false, d: ["com", "ing", "sante", "droit"], date: "2026-10-15", title: "Oxford, Cambridge, médecine, dentaire, vétérinaire", info: "Échéance de la rentrée 2027 déjà passée.", url: "https://imperial.ac.uk/study/apply/undergraduate/process/deadlines/" },
+    { key: "nl-fixus", c: "nl", fr: false, d: ALL, date: "2027-01-15", title: "Studielink : cursus à places limitées (numerus fixus)", info: "2 cursus de ce type au maximum. Droits 2027-28 pour un étudiant de l'UE : 2 771 € par an.", url: "https://vu.nl/en/education/more-about/how-do-i-apply-for-a-degree-programme-that-uses-a-selection-procedure-numerus-fixus" },
+    { key: "nl-other", c: "nl", fr: false, d: ALL, date: "2027-05-01", title: "Studielink : autres bachelors (souvent)", info: "La date dépend de l'université et du cursus. Droits UE 2027-28 : 2 771 € par an.", url: "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/application-deadlines/bachelor-application-deadlines" },
+    { key: "ch-unil", c: "ch", fr: true, d: ["com", "droit"], date: "2027-04-30", title: "Université de Lausanne (dont HEC Lausanne)", info: "Bachelors. CHF 580 par semestre. Conditions de notes à vérifier selon ton bac.", url: "https://www.unil.ch/unil/fr/home/menuinst/etudier/bachelors/management.html" },
+    { key: "ch-epfl", c: "ch", fr: true, d: ["ing"], date: null, title: "EPFL", info: "Date limite, conditions et nombre de places pour 2027 à vérifier.", url: "https://www.epfl.ch/education/admission/" },
+    { key: "qc-udem", c: "qc", fr: true, d: ALL, date: "2027-02-01", title: "Université de Montréal : baccalauréats", info: "Tarif préférentiel pour les Français, deux à trois fois moins cher que pour les autres étudiants étrangers. Les autres universités ont leurs propres dates.", url: "https://admission.umontreal.ca/admission/vous-etes/etudiant-international/france/" },
+    { key: "be-open", c: "be", fr: true, d: ALL, date: null, title: "Fédération Wallonie-Bruxelles : cursus sans quota", info: "Chaque établissement fixe sa date, parfois bien avant le 30 septembre. Demande aussi l'équivalence de ton diplôme tôt. Coût à vérifier.", url: "https://www.bruxelles-j.be/etudier-se-former/enseignement-superieur/inscription-dans-lenseignement-superieur/" },
+    { key: "be-health", c: "be", fr: true, d: ["sante"], date: null, title: "Santé : filières avec quota de non-résidents", info: "Médecine et dentaire : concours, 15 % de non-résidents. Kiné, logopédie, vétérinaire : accès limité aussi. Dates 2027 à vérifier.", url: "https://www.enseignement.be/parcours-dapprentissage/enseignement-superieur/inscription/conditions-dacces-specifiques" }
   ];
   function abroadList({ countries = Object.keys(COUNTRIES), domain = "", frenchOnly = false, today = new Date() } = {}) {
     const t = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
@@ -119,35 +119,35 @@
       .sort((a, b) => key(a) - key(b))
       .map(x => {
         const n = days(x);
-        const tag = n === null ? { kind: "tbv", text: TBV } : n < 0 ? { kind: "past", text: "Passed" }
-          : { kind: n <= 45 ? "soon" : "ok", text: n ? `${n} days left` : "Today" };
+        const tag = n === null ? { kind: "tbv", text: TBV } : n < 0 ? { kind: "past", text: "Passé" }
+          : { kind: n <= 45 ? "soon" : "ok", text: n ? `J-${n}` : "Aujourd'hui" };
         return { when: x.date ? x.date.split("-").reverse().join("/") : TBV, country: COUNTRIES[x.c], title: x.title, info: x.info, url: x.url, tag };
       });
   }
 
   /* ---------- Schools and GEI-UNIV criteria (official 2026 notice) ---------- */
   const GEI = {
-    "École polytechnique": "Bac obtained less than 3 years ago, licence completed in 3 years, age limit, physical fitness. School-specific written exams.",
-    "École des Ponts": "Under 22, 'Bien' honours every year.",
-    "MINES Paris": "'Bien' or 'Très bien' honours every year.",
-    "ISAE-SUPAERO": "At least 'Assez bien' honours every year.",
-    "Télécom Paris": "'Assez bien' honours in the final year. Mechanics licence not accepted.",
-    "ENSAE Paris": "'Assez bien' honours every year, and an average of at least 14 in at least one year.",
-    "ENSTA Paris": "Bac obtained less than 3 years ago, licence completed in 3 years, age limit, physical fitness. School-specific written exams.",
-    "MINES Saint-Étienne": "'Bien' honours, or top third of the year group.",
-    "MINES Nancy": "At least 'Bien' honours every year.",
-    "IMT Atlantique": "At least 'Assez bien' honours.",
-    "ESPCI Paris": "'Bien' honours, physics or chemistry profile.",
-    "Chimie ParisTech": "'Bien' honours, strongly chemistry-based profile.",
-    "SupOptique": "At least 'Assez bien' honours every year.",
-    "Arts et Métiers": "Licence completed in 3 years. At most 2 applications.",
-    "ESTP": "Licence completed in 3 years. At most 2 applications."
+    "École polytechnique": "Bac de moins de 3 ans, licence en 3 ans, limite d'âge, aptitude physique. Épreuves écrites propres.",
+    "École des Ponts": "Moins de 22 ans, mention Bien chaque année.",
+    "MINES Paris": "Mention Bien ou Très bien chaque année.",
+    "ISAE-SUPAERO": "Mention Assez bien au minimum chaque année.",
+    "Télécom Paris": "Mention Assez bien en dernière année. Licence de mécanique refusée.",
+    "ENSAE Paris": "Mention Assez bien chaque année, et 14 de moyenne au moins une année.",
+    "ENSTA Paris": "Bac de moins de 3 ans, licence en 3 ans, limite d'âge, aptitude physique. Épreuves écrites propres.",
+    "MINES Saint-Étienne": "Mention Bien, ou premier tiers de la promo.",
+    "MINES Nancy": "Mention Bien au minimum chaque année.",
+    "IMT Atlantique": "Mention Assez bien au minimum.",
+    "ESPCI Paris": "Mention Bien, profil physique ou chimie.",
+    "Chimie ParisTech": "Mention Bien, profil à forte composante chimie.",
+    "SupOptique": "Mention Assez bien au minimum chaque année.",
+    "Arts et Métiers": "Licence en 3 ans. 2 candidatures maximum.",
+    "ESTP": "Licence en 3 ans. 2 candidatures maximum."
   };
   const SCHOOLS = { com: ["HEC Paris", "ESSEC", "ESCP", "EDHEC", "emlyon"], ing: Object.keys(GEI) };
 
   /* ---------- Routes ---------- */
-  const NOW = () => ({ id: "now", stage: "Today", title: "Terminale (final year of lycée)", duration: null, prerequisites: "Bac in progress", mechanism: "Apply through Parcoursup (the national higher-education admissions platform).", source: null, verified: true });
-  const DREAM = (school, prerequisites, mechanism, source, verified) => ({ id: "dream", stage: "Goal", title: school, duration: null, prerequisites, mechanism, source, verified });
+  const NOW = () => ({ id: "now", stage: "Aujourd'hui", title: "Terminale", duration: null, prerequisites: "Bac en cours", mechanism: "Tu postules sur Parcoursup.", source: null, verified: true });
+  const DREAM = (school, prerequisites, mechanism, source, verified) => ({ id: "dream", stage: "Objectif", title: school, duration: null, prerequisites, mechanism, source, verified });
   const node = (id, stage, title, duration, prerequisites, mechanism, source = null, verified = true) =>
     ({ id, stage, title, duration, prerequisites, mechanism, source, verified });
   const route = (key, label, kind, summary, nodes, endsAtDream) => ({ key, label, kind, summary, nodes, endsAtDream });
@@ -158,84 +158,84 @@
     if (domain === "ing") {
       const crit = GEI[school];
       return [
-        route("prepa-sci", "Prépa scientifique then concours", "primary",
-          `Two years of prépa scientifique (preparatory classes for engineering-school entrance exams), then the concours that lead to ${school}.`, [
+        route("prepa-sci", "Prépa scientifique puis concours", "primary",
+          `Deux ans de prépa scientifique, puis les concours qui mènent à ${school}.`, [
             NOW(),
-            node("prepa-sci-1", "Bac+1 and bac+2", "Prépa scientifique (MPSI, PCSI, MP2I, PTSI or BCPST)", "2 years", "Track chosen according to your Terminale specialities.", "Admission through Parcoursup.", OPEN_DATA),
-            node("prepa-sci-2", "End of bac+2", "Concours (competitive entrance exams)", null, "Completed second year of prépa.", `You sit the concours leading to ${school} and other schools.`),
-            DREAM(school, "Ranking in the concours.", "Admission through the concours.", null, true)
+            node("prepa-sci-1", "Bac+1 et bac+2", "Prépa scientifique (MPSI, PCSI, MP2I, PTSI ou BCPST)", "2 ans", "Filière choisie selon tes spécialités de Terminale.", "Admission sur Parcoursup.", OPEN_DATA),
+            node("prepa-sci-2", "Fin de bac+2", "Concours", null, "Deuxième année de prépa terminée.", `Tu passes les concours qui mènent à ${school} et à d'autres écoles.`),
+            DREAM(school, "Classement aux concours.", "Admission par les concours.", null, true)
           ], true),
-        route("postbac-eng", "Post-bac engineering school then a bridge", "alternative",
-          `Enter an engineering school straight after the bac, then look for a passerelle (bridge) towards ${school}.`, [
+        route("postbac-eng", "École post-bac puis passerelle", "alternative",
+          `Intégrer une école d'ingénieurs dès le bac, puis chercher une passerelle vers ${school}.`, [
             NOW(),
-            node("postbac-eng-1", "Terminale", "Post-bac engineering school via Parcoursup", null, "Often through a common entrance exam (Geipi Polytech, Puissance Alpha, Avenir, Advance).", "Admission through Parcoursup. Some common entrance exams charge registration fees.", OPEN_DATA),
-            node("postbac-eng-2", "Bac+1 to bac+5", "Engineering degree (diplôme d'ingénieur)", null, "Pass each year.", "You obtain the degree of the school you entered."),
-            node("postbac-eng-3", "Passerelle", `Bridge towards ${school}`, null, TBV, `Look into ${school}'s admissions sur titre (entry based on qualifications) or double degrees. ${TBV}.`, null, false),
-            DREAM(school, TBV, "Passerelle or double degree, if offered.", null, false)
+            node("postbac-eng-1", "Terminale", "École d'ingénieurs post-bac via Parcoursup", null, "Souvent via un concours commun (Geipi Polytech, Puissance Alpha, Avenir, Advance).", "Admission sur Parcoursup. Certains concours communs ont des frais d'inscription.", OPEN_DATA),
+            node("postbac-eng-2", "Bac+1 à bac+5", "Diplôme d'ingénieur", null, "Valider chaque année.", "Tu obtiens le diplôme de l'école intégrée."),
+            node("postbac-eng-3", "Passerelle", `Passerelle vers ${school}`, null, TBV, `Renseigne-toi sur les admissions sur titre ou les doubles diplômes de ${school}. ${TBV}.`, null, false),
+            DREAM(school, TBV, "Passerelle ou double diplôme, si proposé.", null, false)
           ], true),
-        route("licence-gei", "University licence then GEI-UNIV", "alternative",
-          `A university licence (three-year bachelor's degree) in a science subject, then the GEI-UNIV competition for university students.`, [
+        route("licence-gei", "Licence à la fac puis GEI-UNIV", "alternative",
+          `Une licence scientifique à l'université, puis le concours GEI-UNIV réservé aux étudiants de licence.`, [
             NOW(),
-            node("licence-gei-1", "L1 and L2", "Licence in maths, physics, computer science or engineering science (SPI)", "2 years", "Aim for honours from L1: several schools look at every year.", "Admission through Parcoursup.", OPEN_DATA),
-            node("licence-gei-2", "L3", "GEI-UNIV application", "1 year", crit ? `${school}: ${crit}` : TBV, "GEI-UNIV: shared admission process for licence students applying to engineering schools.", GEI_NOTICE, !!crit),
-            node("licence-gei-3", "End of L3", "Written and oral exams", null, "Licence in progress.", "Maths-physics and specialist multiple-choice tests, then oral exams (except schools with their own exams).", GEI_NOTICE),
-            DREAM(school, crit || TBV, "Admission through GEI-UNIV.", GEI_NOTICE, !!crit)
+            node("licence-gei-1", "L1 et L2", "Licence de maths, physique, informatique ou sciences pour l'ingénieur (SPI)", "2 ans", "Vise une mention dès la L1 : plusieurs écoles regardent chaque année.", "Admission sur Parcoursup.", OPEN_DATA),
+            node("licence-gei-2", "L3", "Candidature GEI-UNIV", "1 an", crit ? `${school} : ${crit}` : TBV, "GEI-UNIV : procédure commune d'admission des étudiants de licence en écoles d'ingénieurs.", GEI_NOTICE, !!crit),
+            node("licence-gei-3", "Fin de L3", "Écrits et oraux", null, "Licence en cours.", "QCM de maths-physique et de spécialité, puis oraux (sauf écoles à épreuves propres).", GEI_NOTICE),
+            DREAM(school, crit || TBV, "Admission par GEI-UNIV.", GEI_NOTICE, !!crit)
           ], true),
-        route("fallback-other-school", "Best school obtained via the same concours", "fallback",
-          "Join the best school you obtain through the concours, or repeat the second year of prépa (5/2).", [
+        route("fallback-other-school", "Meilleure école obtenue aux mêmes concours", "fallback",
+          "Intégrer la meilleure école obtenue aux concours, ou refaire la deuxième année de prépa (5/2).", [
             NOW(),
-            node("fallback-other-school-1", "Bac+1 and bac+2", "Prépa scientifique", "2 years", "Track chosen according to your specialities.", "Admission through Parcoursup.", OPEN_DATA),
-            node("fallback-other-school-2", "End of bac+2", "Best school obtained, or repeat second year (5/2)", null, "Concours results.", "The '5/2' is a second attempt at the second year of prépa and the concours.")
+            node("fallback-other-school-1", "Bac+1 et bac+2", "Prépa scientifique", "2 ans", "Filière choisie selon tes spécialités.", "Admission sur Parcoursup.", OPEN_DATA),
+            node("fallback-other-school-2", "Fin de bac+2", "Meilleure école obtenue, ou 5/2", null, "Résultats des concours.", "Le « 5/2 » : refaire la deuxième année de prépa et repasser les concours.")
           ], false),
-        route("fallback-master", "University master's degree", "fallback",
-          "Another GEI-UNIV school, or a master's degree at university after the licence.", [
+        route("fallback-master", "Master à l'université", "fallback",
+          "Une autre école GEI-UNIV, ou un master à l'université après la licence.", [
             NOW(),
-            node("fallback-master-1", "L1 to L3", "Licence in a science subject", "3 years", "Pass each year.", "Admission through Parcoursup.", OPEN_DATA),
-            node("fallback-master-2", "After L3", "Another GEI-UNIV school or a university master's degree", null, TBV, "Apply to master's programmes or to other GEI-UNIV schools.", GEI_NOTICE, false)
+            node("fallback-master-1", "L1 à L3", "Licence scientifique", "3 ans", "Valider chaque année.", "Admission sur Parcoursup.", OPEN_DATA),
+            node("fallback-master-2", "Après la L3", "Autre école GEI-UNIV ou master à l'université", null, TBV, "Candidatures en master ou dans d'autres écoles GEI-UNIV.", GEI_NOTICE, false)
           ], false),
-        route("intl-epfl", "EPFL (Switzerland)", "international",
-          "Bachelor's study at EPFL. Deadline, requirements and number of places for 2027 are to be verified.", [
+        route("intl-epfl", "EPFL (Suisse)", "international",
+          "Bachelor à l'EPFL. Date limite, conditions et nombre de places pour 2027 à vérifier.", [
             NOW(),
-            node("intl-epfl-1", "After the bac", "EPFL", null, TBV, epfl().info, { label: "EPFL admissions", url: epfl().url }, false)
+            node("intl-epfl-1", "Après le bac", "EPFL", null, TBV, epfl().info, { label: "Admissions EPFL", url: epfl().url }, false)
           ], false)
       ];
     }
     const hec = school === "HEC Paris";
     return [
-      route("prepa-ecg", "Prépa ECG then concours", "primary",
-        `Two years of prépa ECG (two-year preparatory class for business-school entrance exams), then the concours for ${school}.`, [
+      route("prepa-ecg", "Prépa ECG puis concours", "primary",
+        `Deux ans de prépa ECG (économique et commerciale), puis les concours de ${school}.`, [
           NOW(),
-          node("prepa-ecg-1", "Bac+1 and bac+2", "Prépa ECG", "2 years", "Take the maths option that matches your real level.", "Admission through Parcoursup.", OPEN_DATA),
-          node("prepa-ecg-2", "End of bac+2", "Concours (competitive entrance exams)", null, "Completed second year of prépa.", `You sit ${school} and other schools at the same time.`),
-          DREAM(school, "Ranking in the concours.", "Admission through the concours.", null, true)
+          node("prepa-ecg-1", "Bac+1 et bac+2", "Prépa ECG", "2 ans", "Choisis l'option de maths qui correspond à ton vrai niveau.", "Admission sur Parcoursup.", OPEN_DATA),
+          node("prepa-ecg-2", "Fin de bac+2", "Concours", null, "Deuxième année de prépa terminée.", `Tu passes ${school} et d'autres écoles en même temps.`),
+          DREAM(school, "Classement aux concours.", "Admission par les concours.", null, true)
         ], true),
-      route("licence-ast", "University licence then admission sur titre", "alternative",
-        `A licence (three-year university bachelor's degree) in economics or management, then admission sur titre (entry based on qualifications) at bac+3.`, [
+      route("licence-ast", "Licence à la fac puis admission sur titre", "alternative",
+        `Une licence d'économie ou de gestion à l'université, puis l'admission sur titre (AST) à bac+3.`, [
           NOW(),
-          node("licence-ast-1", "L1", "Licence in economics or management", "1 year", "Aim for the top of the year group from the first semester.", "Admission through Parcoursup.", OPEN_DATA),
-          node("licence-ast-2", "End of L1", "Checkpoint", null, "Not near the top of the year group? Widen your target schools straight away.", "Self-assessment on your L1 results."),
-          node("licence-ast-3", "L2", "Build your application", "1 year", "English, the aptitude test required by the school, a first internship.", "Preparation for admission sur titre."),
-          node("licence-ast-4", "L3", "Admission sur titre application", "1 year",
-            hec ? "Requires a bac+3 (180 ECTS credits); entry into M1 (first year of master's)." : `Admission sur titre after a bac+3. Exact conditions: ${TBV} on the school's website.`,
-            "Application to the school's admission sur titre.", null, hec),
+          node("licence-ast-1", "L1", "Licence d'économie ou de gestion", "1 an", "Vise la tête de promo dès le premier semestre.", "Admission sur Parcoursup.", OPEN_DATA),
+          node("licence-ast-2", "Fin de L1", "Point d'étape", null, "Pas dans la tête de promo ? Élargis tout de suite tes écoles cibles.", "Bilan sur tes résultats de L1."),
+          node("licence-ast-3", "L2", "Construire ton dossier", "1 an", "Anglais, test d'aptitude demandé par l'école, premier stage.", "Préparation de l'admission sur titre."),
+          node("licence-ast-4", "L3", "Candidature en admission sur titre", "1 an",
+            hec ? "Bac+3 exigé (180 crédits ECTS) ; entrée en M1." : `Admission sur titre après un bac+3. Conditions exactes : ${TBV} sur le site de l'école.`,
+            "Candidature à l'admission sur titre de l'école.", null, hec),
           DREAM(school, hec ? "Bac+3 (180 ECTS)." : TBV, "Admission sur titre.", null, hec)
         ], true),
-      route("fallback-other-school", "Best school obtained via the same concours", "fallback",
-        `Not ${school}? Join the best school you obtain, or repeat the second year of prépa (cube).`, [
+      route("fallback-other-school", "Meilleure école obtenue aux mêmes concours", "fallback",
+        `Pas ${school} ? Intègre la meilleure école obtenue, ou refais la deuxième année de prépa (cube).`, [
           NOW(),
-          node("fallback-other-school-1", "Bac+1 and bac+2", "Prépa ECG", "2 years", "Take the maths option that matches your real level.", "Admission through Parcoursup.", OPEN_DATA),
-          node("fallback-other-school-2", "End of bac+2", "Best school obtained, or repeat second year (cube)", null, "Concours results.", "The 'cube' is a second attempt at the second year of prépa and the concours.")
+          node("fallback-other-school-1", "Bac+1 et bac+2", "Prépa ECG", "2 ans", "Choisis l'option de maths qui correspond à ton vrai niveau.", "Admission sur Parcoursup.", OPEN_DATA),
+          node("fallback-other-school-2", "Fin de bac+2", "Meilleure école obtenue, ou cube", null, "Résultats des concours.", "Le « cube » : refaire la deuxième année de prépa et repasser les concours.")
         ], false),
-      route("fallback-master", "University master's degree", "fallback",
-        "Other schools through admission sur titre, or a master's degree at university.", [
+      route("fallback-master", "Master à l'université", "fallback",
+        "D'autres écoles en admission sur titre, ou un master à l'université.", [
           NOW(),
-          node("fallback-master-1", "L1 to L3", "Licence in economics or management", "3 years", "Pass each year.", "Admission through Parcoursup.", OPEN_DATA),
-          node("fallback-master-2", "After L3", "Other schools via admission sur titre, or a university master's degree", null, TBV, "Apply to master's programmes or other schools' admissions sur titre.", null, false)
+          node("fallback-master-1", "L1 à L3", "Licence d'économie ou de gestion", "3 ans", "Valider chaque année.", "Admission sur Parcoursup.", OPEN_DATA),
+          node("fallback-master-2", "Après la L3", "Autres écoles en admission sur titre, ou master à l'université", null, TBV, "Candidatures en master ou aux admissions sur titre d'autres écoles.", null, false)
         ], false),
-      route("intl-unil", "HEC Lausanne bachelor's at UNIL (Switzerland)", "international",
-        "Bachelor's degree at the University of Lausanne (UNIL), including HEC Lausanne. Dates checked 10/12/2026.", [
+      route("intl-unil", "Bachelor HEC Lausanne à l'UNIL (Suisse)", "international",
+        "Bachelor à l'Université de Lausanne (UNIL), dont HEC Lausanne. Dates vérifiées le 10/12/2026.", [
           NOW(),
-          node("intl-unil-1", "After the bac", unil().title, null, "Grade requirements for your bac: to be verified.", `${unil().info} Deadline 30/04/2027 (checked 10/12/2026).`, { label: "UNIL bachelor's admissions", url: unil().url }, true)
+          node("intl-unil-1", "Après le bac", unil().title, null, "Conditions de notes selon ton bac : à vérifier.", `${unil().info} Date limite 30/04/2027 (vérifiée le 10/12/2026).`, { label: "Admissions bachelor UNIL", url: unil().url }, true)
         ], false)
     ];
   }
@@ -244,15 +244,15 @@
     const off = new Set(unavailableKeys || []);
     const avail = (list || []).filter(r => !off.has(r.key));
     const pick = avail.find(r => r.endsAtDream) || avail.find(r => r.kind === "fallback") || null;
-    if (!pick) return { route: null, steps: ["No route remains. Reset the simulation or broaden your goal."] };
+    if (!pick) return { route: null, steps: ["Plus aucun chemin. Réinitialise la simulation ou élargis ton objectif."] };
     const steps = [];
     const gone = (list || []).filter(r => off.has(r.key)).map(r => r.label);
-    if (gone.length) steps.push(`Marked unavailable (simulated): ${gone.join(", ")}.`);
-    steps.push(pick.endsAtDream ? `Alternative still reaching your goal: ${pick.label}.` : `No route to your goal remains. Fallback: ${pick.label}.`);
+    if (gone.length) steps.push(`Indisponible (simulation) : ${gone.join(", ")}.`);
+    steps.push(pick.endsAtDream ? `Un autre chemin mène toujours à ton objectif : ${pick.label}.` : `Plus de chemin vers ton objectif. Solution de repli : ${pick.label}.`);
     pick.nodes.filter(n => n.id !== "now").forEach(n => {
-      steps.push(`${n.stage}: ${n.title}${n.duration ? ` (${n.duration})` : ""}. ${n.prerequisites}`);
+      steps.push(`${n.stage} : ${n.title}${n.duration ? ` (${n.duration})` : ""}. ${n.prerequisites}`);
     });
-    if (pick.nodes.some(n => !n.verified)) steps.push(`Some conditions on this route are not documented in our sources: ${TBV}.`);
+    if (pick.nodes.some(n => !n.verified)) steps.push(`Certaines conditions de ce chemin ne sont pas documentées dans nos sources : ${TBV}.`);
     return { route: pick, steps };
   }
 
@@ -291,10 +291,10 @@
     return out;
   }
   const TIERS = {
-    ambitious: { label: "Ambitious", desc: "Most admitted students had stronger bac honours than your average suggests, or the access rate is low." },
-    aligned: { label: "Profile-aligned", desc: "Your average sits within the range of recently admitted students." },
-    "lower-risk": { label: "Lower-risk", desc: "Your average sits above most admitted students and the access rate is high." },
-    "last-resort": { label: "Last resort", desc: "Non-selective licence with an access rate of 90% or more. Applicants from the local académie (education region) have priority." }
+    ambitious: { label: "Ambitieux", desc: "La plupart des admis avaient une meilleure mention que ce que ta moyenne laisse prévoir, ou le taux d'accès est bas." },
+    aligned: { label: "Dans ton profil", desc: "Ta moyenne est dans la fourchette des admis récents." },
+    "lower-risk": { label: "Plus sûr", desc: "Ta moyenne est au-dessus de la plupart des admis et le taux d'accès est élevé." },
+    "last-resort": { label: "Dernier recours", desc: "Licence non sélective, taux d'accès de 90 % ou plus. Les candidats de l'académie sont prioritaires." }
   };
   const TIER_OF = { A: "ambitious", C: "aligned", S: "lower-risk" };
 
@@ -317,14 +317,14 @@
   }
   function reasons(d, tier, avg, places) {
     const out = [];
-    if (tier === "last-resort") out.push("Non-selective licence (access rate of 90% or more)");
-    out.push(d.taux_acces_ens == null ? "Access rate not published" : `Access rate ${d.taux_acces_ens}% in 2025`);
+    if (tier === "last-resort") out.push("Licence non sélective (taux d'accès de 90 % ou plus)");
+    out.push(d.taux_acces_ens == null ? "Taux d'accès non publié" : `Taux d'accès de ${d.taux_acces_ens} % en 2025`);
     const p = position(d, avg);
-    if (p === null) out.push(avg == null ? "Add your average to compare with admitted students" : "Bac honours of admitted students not published");
-    else if (p >= .6) out.push("Your average sits above most admitted students' bac honours band");
-    else if (p >= .3) out.push("Your average sits within the admitted students' bac honours range");
-    else out.push(`${Math.round(strength(d))}% of admitted students had a 'Bien' honours or better`);
-    if ((places || []).some(k => E.PLACES.has(k)) && inPlaces(d, places)) out.push("Matches your chosen location");
+    if (p === null) out.push(avg == null ? "Ajoute ta moyenne pour te comparer aux admis" : "Mentions au bac des admis non publiées");
+    else if (p >= .6) out.push("Ta moyenne est au-dessus de la plupart des admis");
+    else if (p >= .3) out.push("Ta moyenne est dans la fourchette des admis");
+    else out.push(`${Math.round(strength(d))} % des admis avaient au moins la mention Bien`);
+    if ((places || []).some(k => E.PLACES.has(k)) && inPlaces(d, places)) out.push("Dans le lieu que tu as choisi");
     return out.slice(0, 3);
   }
   function toChoice(d, tier, avg, places) {
@@ -353,16 +353,16 @@
     const choices = picks.slice(0, 10).map(([d, lv]) => toChoice(d, lv === "L" ? "last-resort" : TIER_OF[lv], avg, places));
     const notes = [];
     notes.push(path === "fac"
-      ? `Here: ${domain === "com" ? "economics and management" : "science"} licences.`
-      : `Here: ${path === "prepa" ? "prépas" : "post-bac engineering schools"}, plus lower-risk licences.`);
-    if (path === "ecole") notes.push("Common entrance exams group several schools, and some charge registration fees.");
-    if (domain === "com" && path === "prepa" && !((maths ?? 0) >= 14)) notes.push("With a maths grade below 14 (or none entered), only prépa ECG with the applied maths option are listed.");
-    if (avg == null) notes.push("Add your average to place each choice in a tier; without it, choices default to ambitious.");
-    if (routeKey && routeKey.startsWith("intl-")) notes.push("International routes are applied for outside Parcoursup; these French choices keep a safety net.");
-    if (!choices.length) notes.push("No programme found in these locations. Add locations or clear them to search all of France.");
-    else if (!choices.some(c => c.tier === "lower-risk" || c.tier === "last-resort")) notes.push("No lower-risk choice here. Add locations before confirming.");
-    notes.push("Up to 10 wishes, unranked. Some programmes are grouped into multiple wishes: check the count on Parcoursup.");
-    notes.push("These tiers compare your average with admitted students' bac honours. They are not a probability of admission.");
+      ? `Ici : licences ${domain === "com" ? "d'économie et de gestion" : "scientifiques"}.`
+      : `Ici : ${path === "prepa" ? "prépas" : "écoles d'ingénieurs post-bac"}, plus des licences plus sûres.`);
+    if (path === "ecole") notes.push("Les concours communs regroupent plusieurs écoles, et certains ont des frais d'inscription.");
+    if (domain === "com" && path === "prepa" && !((maths ?? 0) >= 14)) notes.push("Avec moins de 14 en maths (ou sans note), seules les prépas ECG option maths appliquées sont proposées.");
+    if (avg == null) notes.push("Ajoute ta moyenne pour classer chaque vœu ; sans elle, ils sont tous « ambitieux ».");
+    if (routeKey && routeKey.startsWith("intl-")) notes.push("Les chemins à l'étranger se font hors Parcoursup ; ces vœux en France gardent un filet de sécurité.");
+    if (!choices.length) notes.push("Aucune formation trouvée dans ces lieux. Ajoute des lieux ou retire-les pour chercher dans toute la France.");
+    else if (!choices.some(c => c.tier === "lower-risk" || c.tier === "last-resort")) notes.push("Aucun vœu plus sûr ici. Ajoute des lieux avant de valider.");
+    notes.push("10 vœux maximum, non classés. Certaines formations comptent pour plusieurs vœux : vérifie sur Parcoursup.");
+    notes.push("Ces catégories comparent ta moyenne aux mentions des admis. Ce n'est pas une probabilité d'admission.");
     return { choices, notes };
   }
   // Hidden gems: strong intake and open access (optional explorer helper from the original).
@@ -379,38 +379,38 @@
     const it = (title, detail, url = null, verified = true) => ({ title, detail, url, verified });
     const others = SCHOOLS[ing ? "ing" : "com"].filter(s => s !== school);
     const intl = ABROAD.filter(x => x.d.includes(ing ? "ing" : "com") && x.fr)
-      .map(x => it(`${x.title} (${COUNTRIES[x.c]})`, `${x.info} Deadline: ${x.date ? x.date.split("-").reverse().join("/") : TBV}. Checked 10/12/2026.`, x.url, x.date !== null));
+      .map(x => it(`${x.title} (${COUNTRIES[x.c]})`, `${x.info} Date limite : ${x.date ? x.date.split("-").reverse().join("/") : TBV}. Vérifié le 10/12/2026.`, x.url, x.date !== null));
     return {
-      title: `Safety net for ${school || "your goal"}`,
-      intro: "If your dream school does not work out, these documented options keep your project alive. Nothing here is a probability of admission.",
+      title: `Filet de sécurité pour ${school || "ton objectif"}`,
+      intro: "Si ton école de rêve ne marche pas, ces options documentées gardent ton projet en vie. Rien ici n'est une probabilité d'admission.",
       sections: [
-        { title: "Other schools", items: [it(ing ? "Best school obtained via the same concours" : "Best school obtained via the same concours", `Other schools reachable the same way: ${others.join(", ")}.`)] },
-        { title: "University degrees", items: [
-          it(ing ? "Licence in maths, physics, computer science or engineering science" : "Licence in economics or management", "Three-year university bachelor's degree, then a master's degree.", OPEN_DATA.url),
-          it("Non-selective licence as a last resort", "Licences with an access rate of 90% or more. Applicants from the local académie have priority.", OPEN_DATA.url)
+        { title: "Autres écoles", items: [it("Meilleure école obtenue aux mêmes concours", `Autres écoles accessibles de la même façon : ${others.join(", ")}.`)] },
+        { title: "Diplômes universitaires", items: [
+          it(ing ? "Licence de maths, physique, informatique ou SPI" : "Licence d'économie ou de gestion", "Licence en trois ans à l'université, puis un master.", OPEN_DATA.url),
+          it("Licence non sélective en dernier recours", "Licences avec un taux d'accès de 90 % ou plus. Les candidats de l'académie sont prioritaires.", OPEN_DATA.url)
         ] },
-        { title: "Parallel admissions", items: ing
-          ? [it("GEI-UNIV", GEI[school] ? `${school}: ${GEI[school]}` : `Criteria: ${TBV}.`, GEI_NOTICE.url, !!GEI[school])]
-          : [it("Admission sur titre (entry based on qualifications)", school === "HEC Paris" ? "Requires a bac+3 (180 ECTS); entry into M1." : `After a bac+3. Exact conditions: ${TBV}.`, null, school === "HEC Paris")] },
-        { title: "Alternative prépa routes", items: [it(ing ? "Repeat the second year (5/2)" : "Repeat the second year (cube)", "A second attempt at the second year of prépa and the concours.")] },
-        { title: "International", items: intl },
-        { title: "Reorientation", items: [it("Change course after L1", `Possible conditions and dates: ${TBV}.`, null, false)] }
+        { title: "Admissions parallèles", items: ing
+          ? [it("GEI-UNIV", GEI[school] ? `${school} : ${GEI[school]}` : `Critères : ${TBV}.`, GEI_NOTICE.url, !!GEI[school])]
+          : [it("Admission sur titre (AST)", school === "HEC Paris" ? "Bac+3 exigé (180 ECTS) ; entrée en M1." : `Après un bac+3. Conditions exactes : ${TBV}.`, null, school === "HEC Paris")] },
+        { title: "Refaire une année de prépa", items: [it(ing ? "Refaire la deuxième année (5/2)" : "Refaire la deuxième année (cube)", "Une deuxième chance en deuxième année de prépa et aux concours.")] },
+        { title: "À l'étranger", items: intl },
+        { title: "Réorientation", items: [it("Changer de voie après la L1", `Conditions et dates possibles : ${TBV}.`, null, false)] }
       ]
     };
   }
 
   /* ---------- School report parsing (deterministic, no AI) ---------- */
   const SYNTHETIC_REPORT = [
-    "SYNTHETIC EXAMPLE: not a real student's report",
-    "Terminale générale, 2026-27, first term",
-    "Mathematics: 15.5",
-    "Economics & Social Sciences (SES): 14",
-    "History-Geography: 13.5",
-    "Philosophy: 13",
-    "English: 16",
-    "Spanish: 14.5",
-    "Physics-Chemistry: 13.5",
-    "Sport: 15"
+    "EXEMPLE FICTIF : ce n'est pas le bulletin d'un vrai élève",
+    "Terminale générale, 2026-27, premier trimestre",
+    "Mathématiques : 15,5",
+    "Sciences économiques et sociales (SES) : 14",
+    "Histoire-géographie : 13,5",
+    "Philosophie : 13",
+    "Anglais : 16",
+    "Espagnol : 14,5",
+    "Physique-chimie : 13,5",
+    "EPS : 15"
   ].join("\n");
   function analyseReport(text) {
     const subjects = [];
@@ -424,10 +424,10 @@
     });
     const average = subjects.length ? Math.round(subjects.reduce((a, s) => a + s.grade, 0) / subjects.length * 100) / 100 : null;
     const m = subjects.find(s => /^math/i.test(norm(s.subject)));
-    return { subjects, average, maths: m ? m.grade : null, method: "Deterministic text parsing (no AI)" };
+    return { subjects, average, maths: m ? m.grade : null, method: "Lecture par règles fixes (sans IA)" };
   }
 
-  const SOURCE_NOTE = "Source: Parcoursup open data, 2025 session (French Ministry of Higher Education, Licence Ouverte / Open Licence). The ambitious / profile-aligned / lower-risk tiers compare your average with the bac honours of admitted students. GEI-UNIV criteria come from the 2026 notice (https://www.geiuniv.com/wp-content/uploads/2026/02/Notice-GEI-UNIV-2026-V4.pdf) and may change. This is not a probability of admission: programmes also look at teachers' comments, your specialities and your cover letter. In non-selective licences, applicants from the local académie have priority. Parcours+ is independent and not affiliated with Parcoursup or the French government.";
+  const SOURCE_NOTE = "Source : open data Parcoursup, session 2025 (ministère de l'Enseignement supérieur, Licence Ouverte). Les catégories ambitieux / dans ton profil / plus sûr comparent ta moyenne aux mentions au bac des admis. Les critères GEI-UNIV viennent de la notice 2026 (https://www.geiuniv.com/wp-content/uploads/2026/02/Notice-GEI-UNIV-2026-V4.pdf) et peuvent changer. Ce n'est pas une probabilité d'admission : les formations regardent aussi les appréciations, tes spécialités et ta lettre de motivation. En licence non sélective, les candidats de l'académie sont prioritaires. Parcours+ est indépendant et n'est affilié ni à Parcoursup ni à l'État.";
 
   Object.assign(E, {
     API, QUERY, SNAPSHOT, load, useData, inPlaces, distance, matches, csv, ABROAD, COUNTRIES, abroadList,

@@ -1,263 +1,155 @@
-<!doctype html>
-<html lang="en-GB">
+<!DOCTYPE html>
+<html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Parcours+ · Plan every route to your dream school</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parcours+ · Tous les chemins vers l'école de tes rêves</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23172033%22/%3E%3Cpath d=%22M16 9v14M9 16h14%22 stroke=%22%23A5A0F0%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
-<meta name="description" content="Parcours+ is an independent higher-education route planner. Choose your dream school and discover every documented path that could take you there.">
+<meta name="description" content="Parcoursup ne montre qu'un chemin. Parcours+ te montre tous les autres pour atteindre l'école de tes rêves, même après un refus.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="css/app.css">
-<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="css/funnel.css">
 </head>
-<body>
-<a class="skip" href="#start">Skip to the roadmap form</a>
+<body data-step="0">
+<canvas class="sky" id="sky" aria-hidden="true"></canvas>
 
-<header class="topbar">
-  <div class="topbar__inner">
-    <a class="wordmark" href="#top" aria-label="Parcours+ home">Parcours<span aria-hidden="true">+</span></a>
-    <div class="topbar__right">
-      <button type="button" class="link-btn" id="pricing-btn" aria-haspopup="dialog">Pricing</button>
-      <p class="conn" id="conn" role="status" aria-live="polite"><span class="conn__dot" aria-hidden="true"></span><span id="conn-text">Connecting…</span></p>
-      <div class="account">
-        <button type="button" class="btn btn--ghost btn--sm" id="account-btn" aria-expanded="false" aria-controls="account-panel">Sign in</button>
-        <div class="popover" id="account-panel" hidden>
-          <form id="signin-form" action="#" novalidate>
-            <h2 class="popover__title">Sign in to save and sync</h2>
-            <label class="field">Email
-              <input type="email" id="signin-email" autocomplete="username" required></label>
-            <label class="field">Password
-              <input type="password" id="signin-password" autocomplete="current-password" required></label>
-            <p class="note">Synthetic demo account — no real student data.</p>
-            <p class="form-error" id="signin-error" role="alert"></p>
-            <button type="submit" class="btn btn--primary btn--block" id="signin-submit">Sign in</button>
-          </form>
-          <div id="signed-in" hidden>
-            <p class="popover__title">Signed in</p>
-            <p class="note" id="signed-in-email"></p>
-            <button type="button" class="btn btn--ghost btn--block" id="signout-btn">Sign out</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<header class="bar">
+  <a class="brand" href="./" aria-label="Parcours+, retour à l'accueil">Parcours<span>+</span></a>
+  <div class="progress" id="progress" aria-hidden="true"><i></i></div>
+  <button type="button" class="ghost" id="back" hidden>Retour</button>
 </header>
 
-<main id="top">
-  <section class="home" aria-labelledby="hero-title">
-    <div class="orbit" id="orbit" aria-hidden="true">
-      <svg class="strands" id="strands" preserveAspectRatio="none"></svg>
-      <div class="marks" id="marks"></div>
+<main id="app">
+
+  <!-- 0. Accueil -->
+  <section class="screen is-active" data-screen="0" aria-labelledby="t0">
+    <div class="orbit" id="orbit" aria-hidden="true"></div>
+    <div class="hero" id="hero">
+      <p class="kicker">Même talent. Pas le même accès à l'information.</p>
+      <h1 id="t0" class="display">Ton école de rêve a plus d'une <em>porte d'entrée.</em></h1>
+      <p class="lead">Parcoursup ne te montre qu'un chemin. Certains élèves connaissent tous les autres grâce à leur réseau. Parcours+ te les montre, gratuitement.</p>
+      <button type="button" class="cta" data-go="1">Trouver mes chemins <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button>
+      <p class="fine">2 minutes · sans inscription · rien n'est stocké</p>
     </div>
-    <div class="home__inner" id="hero-center">
-      <h1 id="hero-title" class="home__title">Rethinking French <em>Higher Education.</em></h1>
-      <p class="home__punch">Same talent. Different access to information.</p>
-      <p class="home__copy">Parcoursup is France's national higher education admissions platform, comparable in purpose to UCAS in the United Kingdom. Even outstanding students can face rejection from their preferred institutions. Students with privileged academic networks often know alternative admission pathways that others never discover. We're closing this information gap.</p>
-      <button type="button" class="pill home__quick" id="quick-demo">Try an instant demo</button>
-      <form class="start" id="start" novalidate aria-label="Build your roadmap">
-        <label class="sr-only" for="start-school">Dream institution</label>
-        <div class="search">
-          <svg class="search__ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-          <input id="start-school" class="search__input" list="inst-list" autocomplete="off" spellcheck="false" placeholder="Search your dream institution" value="HEC Paris" aria-describedby="start-school-hint">
-          <datalist id="inst-list"></datalist>
-        </div>
-        <p class="start__hint" id="start-school-hint">Roadmap available</p>
-        <div class="cats" id="cats" role="group" aria-label="Filter institutions by category"></div>
-        <div class="upload">
-          <label class="upload__link" for="start-file" id="drop"><input type="file" id="start-file" class="sr-only" accept=".txt,.pdf,text/plain,application/pdf" aria-describedby="drop-sub"><span id="drop-main">Upload your report (PDF or text)</span></label>
-          <span class="upload__sub" id="drop-sub">Read on this device only. Never uploaded or stored.</span>
-        </div>
-        <div class="extract" id="extract" hidden aria-live="polite"></div>
-        <p class="start__error" id="start-error" role="alert"></p>
-        <div class="start__actions">
-          <button type="submit" class="pill" id="start-go">Generate my roadmap <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button>
-          <button type="button" class="textlink" id="start-demo">Try an instant demo</button>
-        </div>
-        <p class="start__note">No sign-up. The demo uses a synthetic report, read by transparent rules (not AI). Never a guarantee of admission.</p>
-      </form>
-    </div>
-    <p class="affil" id="affil">Logos belong to their owners. Parcours+ is independent and not affiliated with these institutions or with Parcoursup. <a href="assets/logos/credits.json">Logo credits</a></p>
-    <p class="home__world"><strong>Built for France. Designed for the world.</strong> France is our first market; the UK and other countries could follow.</p>
+    <p class="affil">Logos : propriété de leurs titulaires. Parcours+ est indépendant, non affilié à ces établissements ni à Parcoursup. <a href="assets/logos/credits.json">Crédits</a></p>
   </section>
 
-  <section class="undoc" id="undoc" hidden aria-live="polite"></section>
-
-  <section id="roadmap" class="workspace" aria-labelledby="roadmap-title" tabindex="-1">
-    <div class="section-head">
-      <h2 id="roadmap-title">Your roadmap</h2>
-      <p class="sync-hint" id="sync-hint">Sign in to save and sync. Without signing in, everything stays on this page only.</p>
-    </div>
-
-    <div class="summary" id="summary" aria-live="polite"></div>
-
-    <!-- Step 4 -->
-    <article class="step step--hero" id="gps-step" aria-labelledby="s4-title">
-      <header class="step__head"><span class="step__num" aria-hidden="true">1</span>
-        <h3 id="s4-title">Your routes to <span class="js-school">your dream school</span></h3></header>
-      <p class="muted">Every documented pathway to your dream school. Select a node to see its details. Rejections here are a <strong>hypothetical simulation</strong>, nothing more.</p>
-      <div class="gps">
-        <div class="gps__side">
-          <fieldset class="routes">
-            <legend>Routes</legend>
-            <div id="route-list"></div>
-          </fieldset>
-          <div class="gps__actions">
-            <button type="button" class="btn btn--primary" id="reject-btn">Simulate a rejection</button>
-            <button type="button" class="btn btn--ghost" id="reset-btn">Reset simulation</button>
-          </div>
-          <div class="sim" id="sim" role="status" aria-live="polite"></div>
-        </div>
-        <div class="gps__main">
-          <ul class="legend legend--routes" aria-label="Line styles">
-            <li><span class="ls ls--primary" aria-hidden="true"></span>Primary (solid)</li>
-            <li><span class="ls ls--alternative" aria-hidden="true"></span>Alternative (dashed)</li>
-            <li><span class="ls ls--fallback" aria-hidden="true"></span>Fallback (dotted)</li>
-            <li><span class="ls ls--off" aria-hidden="true"></span>Unavailable (simulated)</li>
-          </ul>
-          <div class="graph-scroll" id="graph" tabindex="0" role="region" aria-label="Route graph, scroll horizontally on small screens"></div>
-          <div class="node-detail" id="node-detail" aria-live="polite"></div>
-        </div>
+  <!-- 1. École de rêve -->
+  <section class="screen" data-screen="1" aria-labelledby="t1">
+    <div class="panel">
+      <p class="step">Étape 1 sur 3</p>
+      <h2 id="t1" class="display display--md">Quelle est l'école de <em>tes rêves ?</em></h2>
+      <div class="tabs" role="tablist" aria-label="Type d'école">
+        <button type="button" role="tab" class="tab" data-dom="com" aria-selected="true">Écoles de commerce</button>
+        <button type="button" role="tab" class="tab" data-dom="ing" aria-selected="false">Écoles d'ingénieurs</button>
       </div>
-    </article>
-
-    <!-- Step 5 -->
-    <article class="step" aria-labelledby="s5-title">
-      <header class="step__head"><span class="step__num" aria-hidden="true">2</span>
-        <h3 id="s5-title">Safety net: what if I'm not accepted?</h3></header>
-      <div id="safety"></div>
-    </article>
-    <!-- Step 3 -->
-    <article class="step" aria-labelledby="s3-title">
-      <header class="step__head"><span class="step__num" aria-hidden="true">3</span>
-        <h3 id="s3-title">Your application strategy</h3></header>
-      <p class="disclaimer">An illustrative shortlist based on 2025 open data — not admission probabilities and not the official Parcoursup procedure. You stay in control of every choice.</p>
-      <div id="strategy" aria-live="polite"></div>
-      <div class="row">
-        <button type="button" class="btn btn--ghost" id="copy-btn">Copy my roadmap</button>
-        <span class="muted small" id="copy-status" aria-live="polite"></span>
-      </div>
-      <div class="map-wrap">
-        <div id="map" role="region" aria-label="Map of shortlisted programmes"></div>
-        <ul class="legend" id="map-legend"></ul>
-      </div>
-    </article>
-
-    <!-- Step 1 -->
-    <article class="step" id="details" aria-labelledby="s1-title">
-      <header class="step__head"><span class="step__num" aria-hidden="true">4</span>
-        <h3 id="s1-title">What is your dream school?</h3></header>
-      <div class="segmented" role="group" aria-label="Type of school" id="domain-toggle"></div>
-      <div class="schools" role="group" aria-labelledby="s1-title" id="school-cards"></div>
-    </article>
-
-    <!-- Step 2 -->
-    <article class="step" aria-labelledby="s2-title">
-      <header class="step__head"><span class="step__num" aria-hidden="true">5</span>
-        <h3 id="s2-title">Your academic profile</h3></header>
-      <div class="cols">
-        <div>
-          <label class="field" for="report">School report (paste the text of your bulletin)</label>
-          <textarea id="report" rows="9" spellcheck="false"></textarea>
-          <div class="row">
-            <button type="button" class="btn btn--primary" id="analyse-btn">Analyse report</button>
-            <span class="method" id="method" aria-live="polite"></span>
-          </div>
-        </div>
-        <div>
-          <table class="grades" aria-describedby="grades-help">
-            <caption>Grades (out of 20)</caption>
-            <thead><tr><th scope="col">Subject</th><th scope="col">Grade</th></tr></thead>
-            <tbody id="grades-body"><tr><td colspan="2" class="muted">Analyse your report to fill this table.</td></tr></tbody>
-          </table>
-          <p class="muted small" id="grades-help">Correct any grade that was read wrongly; averages update automatically.</p>
-          <div class="grid2">
-            <label class="field">Overall average (/20)
-              <input id="avg" type="number" min="0" max="20" step="0.1" inputmode="decimal"></label>
-            <label class="field">Mathematics average (/20)
-              <input id="maths" type="number" min="0" max="20" step="0.1" inputmode="decimal"></label>
-          </div>
-        </div>
-      </div>
-      <div class="grid2 places">
-        <label class="field">Where would you like to study? Add as many places as you like
-          <input id="place" list="places" placeholder="City, département or region" autocomplete="off"></label>
-        <label class="field">Where do you live? (optional)
-          <input id="home" list="cities" placeholder="Your city" autocomplete="off"></label>
-      </div>
-      <div class="chips" id="chips" aria-label="Selected places"></div>
-      <p class="muted small" id="places-help">No place selected means the whole of France.</p>
-      <datalist id="places"></datalist><datalist id="cities"></datalist>
-    </article>
-
-  </section>
-
-  <section class="band" id="abroad" aria-labelledby="abroad-title">
-    <div class="section-head">
-      <p class="eyebrow">Beyond France</p>
-      <h2 id="abroad-title">Studying abroad · 2027 entry</h2>
-    </div>
-    <div class="card">
-      <fieldset class="checks"><legend>Countries</legend><div id="countries" class="checks__list"></div></fieldset>
-      <div class="grid2">
-        <label class="field">Field
-          <select id="adomain"><option value="">All fields</option><option value="com">Business, economics</option><option value="ing">Engineering, sciences</option><option value="sante">Health</option><option value="droit">Law</option></select></label>
-        <label class="check-inline"><input type="checkbox" id="french"> Taught in French only</label>
-      </div>
-      <div id="deadlines" class="list" aria-live="polite"></div>
-      <p class="muted small">Collected on 10/12/2026. Always check the linked page before acting. Amounts cover neither housing nor living costs.</p>
+      <div class="schools" id="schools" role="list"></div>
+      <p class="fine">Ces écoles ont des chemins documentés. D'autres arrivent bientôt.</p>
     </div>
   </section>
 
-  <section class="band" id="explorer" aria-labelledby="explorer-title">
-    <div class="section-head">
-      <p class="eyebrow">Explorer</p>
-      <h2 id="explorer-title">Every licence in France</h2>
-      <p class="muted" id="stats" aria-live="polite">Loading the open data…</p>
+  <!-- 2. Profil -->
+  <section class="screen" data-screen="2" aria-labelledby="t2">
+    <div class="panel panel--narrow">
+      <p class="step">Étape 2 sur 3</p>
+      <h2 id="t2" class="display display--md">Où en es-tu <em>aujourd'hui ?</em></h2>
+      <div class="sliders">
+        <label class="slider"><span>Moyenne générale</span><output id="avg-out">14,0</output>
+          <input type="range" id="avg" min="8" max="20" step="0.1" value="14"></label>
+        <label class="slider"><span>Note de maths</span><output id="maths-out">14,0</output>
+          <input type="range" id="maths" min="6" max="20" step="0.1" value="14"></label>
+      </div>
+      <div class="or"><span>ou</span></div>
+      <div class="imports">
+        <label class="chip-btn" for="file"><input type="file" id="file" class="sr-only" accept=".txt,.pdf,text/plain,application/pdf">Importer mon bulletin</label>
+        <button type="button" class="chip-btn" id="fake">Essayer avec un bulletin fictif</button>
+      </div>
+      <p class="fine" id="import-note">Ton bulletin est lu sur ton appareil, par des règles fixes (pas d'IA). Il n'est jamais envoyé ni stocké.</p>
+      <p class="err" id="err" role="alert"></p>
+      <button type="button" class="cta" id="analyse">Voir mes chemins <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button>
     </div>
-    <div class="card">
-      <div class="grid2">
-        <label class="field">Search
-          <input id="q" type="search" placeholder="law, psychology, Nanterre…"></label>
-        <label class="field">Sort by
-          <select id="sort"><option value="name">University</option><option value="open">Access rate (most accessible)</option><option value="hard">Access rate (most selective)</option><option value="near">Distance from home</option></select></label>
+  </section>
+
+  <!-- 3. Analyse -->
+  <section class="screen" data-screen="3" aria-labelledby="t3">
+    <div class="panel panel--narrow center">
+      <div class="pulse" aria-hidden="true"><img id="pulse-logo" alt=""></div>
+      <h2 id="t3" class="display display--sm">On cherche <em>tous</em> tes chemins…</h2>
+      <ol class="checks" id="checks" aria-live="polite"></ol>
+    </div>
+  </section>
+
+  <!-- 4. Révélation -->
+  <section class="screen" data-screen="4" aria-labelledby="t4">
+    <div class="panel panel--wide">
+      <p class="step">Étape 3 sur 3</p>
+      <h2 id="t4" class="display display--md"></h2>
+      <div class="map" id="map"></div>
+      <p class="detail" id="detail" aria-live="polite"></p>
+      <div class="actions">
+        <button type="button" class="cta" id="reject">Et si je suis refusé·e ?</button>
       </div>
-      <p class="muted small" id="count" aria-live="polite"></p>
-      <div id="list" class="list"></div>
-      <div class="row">
-        <button type="button" class="btn btn--ghost" id="more" hidden>Show more</button>
-        <button type="button" class="btn btn--ghost" id="csv" disabled>Download the dataset (CSV)</button>
+    </div>
+  </section>
+
+  <!-- 5. Refus -->
+  <section class="screen" data-screen="5" aria-labelledby="t5">
+    <div class="panel panel--wide">
+      <p class="step">Simulation</p>
+      <h2 id="t5" class="display display--md">Le chemin change. <em>Le rêve, non.</em></h2>
+      <div class="map" id="map2"></div>
+      <p class="detail" id="detail2" aria-live="polite"></p>
+      <div class="actions">
+        <button type="button" class="cta" data-go="6">Voir mon plan complet</button>
+        <button type="button" class="link" id="reject-again">Simuler un autre refus</button>
       </div>
+    </div>
+  </section>
+
+  <!-- 6. Plan -->
+  <section class="screen" data-screen="6" aria-labelledby="t6">
+    <div class="panel panel--wide">
+      <h2 id="t6" class="display display--md"></h2>
+      <div class="plan">
+        <div class="plan__col">
+          <h3>Tes 10 vœux</h3>
+          <p class="fine" id="wishes-note"></p>
+          <ol class="wishes" id="wishes"></ol>
+        </div>
+        <div class="plan__col">
+          <h3>Ton filet de sécurité</h3>
+          <ul class="net" id="net"></ul>
+          <div class="save" id="save">
+            <p><strong>Garde ton plan.</strong> Sauvegarde-le et partage-le en direct avec ton conseiller ou ta conseillère.</p>
+            <button type="button" class="cta cta--sm" id="save-btn">Sauvegarder mon plan</button>
+            <p class="fine" id="save-status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+      <p class="fine source" id="source"></p>
     </div>
   </section>
 </main>
 
-<dialog class="pricing" id="pricing" aria-labelledby="pricing-title">
-  <form method="dialog" class="pricing__close"><button class="btn btn--ghost btn--sm" aria-label="Close pricing">Close</button></form>
-  <h2 id="pricing-title">Proposed pricing</h2>
-  <p class="muted">Planned business model. Not yet available, and no payments are taken. Essential guidance and alternative pathways stay free.</p>
-  <div class="tiers">
-    <div class="tier-c"><h3>Student Free</h3><p class="tier-c__price">€0 <span>forever</span></p><ul><li>Roadmap and Academic GPS</li><li>Alternative pathways and safety net</li><li>Official sources for every step</li></ul></div>
-    <div class="tier-c"><h3>Student Plus</h3><p class="tier-c__price">€4.99 <span>per month · planned</span></p><ul><li>Everything in Free</li><li>Deadline reminders (planned)</li><li>Shared roadmap with an adviser</li></ul></div>
-    <div class="tier-c"><h3>Institutions</h3><p class="tier-c__price">from €99 <span>per month · planned</span></p><ul><li>Adviser workspaces for schools</li><li>Cohort overview (planned)</li><li>Supabase-secured student data</li></ul></div>
-  </div>
+<dialog class="modal" id="signin" aria-labelledby="signin-title">
+  <form method="dialog" class="modal__close"><button class="ghost" aria-label="Fermer">Fermer</button></form>
+  <h2 id="signin-title" class="display display--sm">Sauvegarder <em>mon plan</em></h2>
+  <p class="fine">Compte de démonstration pré-rempli (données fictives). Ton plan se synchronise en direct avec la session de ton conseiller.</p>
+  <form id="signin-form" class="form" action="#">
+    <label>E-mail<input type="email" id="email" autocomplete="username" required></label>
+    <label>Mot de passe<input type="password" id="password" autocomplete="current-password" required></label>
+    <p class="err" id="signin-err" role="alert"></p>
+    <button type="submit" class="cta cta--sm" id="signin-submit">Se connecter et sauvegarder</button>
+  </form>
 </dialog>
-<footer class="footer">
-  <p id="source-note" class="small"></p>
-  <p class="small">Parcours+ is an independent project. It is not affiliated with, endorsed by or connected to Parcoursup, the French Ministry of Higher Education or any government body.</p>
-</footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="js/config.js"></script>
 <script src="js/engine.js"></script>
 <script src="js/sync.js"></script>
-<script src="js/graph.js"></script>
-<script src="js/app.js"></script>
-<script src="js/home.js"></script>
+<script src="js/funnel.js"></script>
 </body>
 </html>

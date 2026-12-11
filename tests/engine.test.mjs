@@ -30,10 +30,10 @@ test("analyseReport parses grades deterministically", () => {
   assert.deepEqual([...r.subjects.map(s => s.subject)], ["Mathematics", "English", "Philosophy"]);
   assert.equal(r.maths, 15.5);
   assert.equal(r.average, 14);
-  assert.equal(r.method, "Deterministic text parsing (no AI)");
+  assert.equal(r.method, "Lecture par règles fixes (sans IA)");
   const s = E.analyseReport(E.SYNTHETIC_REPORT);
   assert.equal(s.subjects.length, 8);
-  assert.match(E.SYNTHETIC_REPORT, /SYNTHETIC/);
+  assert.match(E.SYNTHETIC_REPORT, /FICTIF/);
   assert.equal(E.analyseReport("").average, null);
 });
 
@@ -79,7 +79,7 @@ test("strategy returns at most 10 choices with valid tiers and reasons", () => {
   }
   assert.ok(out.choices.some(c => c.tier === "last-resort" && c.id === "3"));
   assert.ok(out.choices.every(c => c.city === "Lyon"), "location filter applied");
-  assert.ok(out.notes.some(n => /not a probability/.test(n)));
+  assert.ok(out.notes.some(n => /pas une probabilité/.test(n)));
 });
 
 test("explorer: matches, distance, csv, abroadList, safetyNet", () => {
