@@ -305,6 +305,15 @@
       "city": "Lyon",
       "website": "https://www.ens-lyon.fr",
       "uai": null
+    },
+    {
+      "id": "inst-rug-groningen",
+      "name": "Rijksuniversiteit Groningen",
+      "kind": "etranger",
+      "country": "NL",
+      "city": "Groningue",
+      "website": "https://www.rug.nl",
+      "uai": null
     }
   ]
 }

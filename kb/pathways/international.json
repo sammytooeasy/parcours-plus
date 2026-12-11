@@ -605,6 +605,61 @@
           "change": "création (A2b)"
         }
       ]
+    },
+    {
+      "id": "international-pays-bas-bachelor-regulier-groningue-2027",
+      "type": "transfert",
+      "title": "Pays-Bas : candidature à un bachelor ordinaire (exemple Groningue) pour 2027-2028",
+      "summary": "Pour les cursus sans numerus fixus, candidature de 1re année au plus tard le 1er mai 2027 ; les candidats avec diplôme non néerlandais peuvent déposer un dossier Early Bird jusqu'au 28 février 2027 dans certaines facultés et recevoir une réponse sous 15 jours.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Diplôme secondaire donnant accès à l'université ; exigences propres à chaque cursus"
+      },
+      "to": {
+        "institution_id": "inst-rug-groningen",
+        "programme": "Bachelors (hors numerus fixus)",
+        "entry_level": "1re année"
+      },
+      "eligibility": [
+        {
+          "text": "Early Bird réservé aux titulaires d'un diplôme non néerlandais candidatant à certains bachelors (FEB, FSE, FRW, Lettres, Droit) ; les cursus à numerus fixus (médecine, psychologie, dentaire, International Business) ont une échéance au 15 janvier 2027.",
+          "source_id": "src-d-rug-bachelor-deadlines-2027"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Date limite, cursus ordinaires",
+          "date": "2027-05-01",
+          "source_id": "src-d-rug-bachelor-deadlines-2027"
+        },
+        {
+          "label": "Date limite Early Bird",
+          "date": "2027-02-28",
+          "source_id": "src-d-rug-bachelor-deadlines-2027"
+        },
+        {
+          "label": "Date limite, numerus fixus",
+          "date": "2027-01-15",
+          "source_id": "src-d-rug-bachelor-deadlines-2027"
+        }
+      ],
+      "academic_year": "2027-2028",
+      "statistics": [],
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
   ]
 }

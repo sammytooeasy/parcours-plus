@@ -49,17 +49,26 @@
       "id": "maths-agregation-externe-2027",
       "type": "concours_externe",
       "title": "Agrégation externe de mathématiques, session 2027",
-      "summary": "Piste : inscriptions 2027 closes le 25 novembre 2026 selon la presse ; écrits du 17 février au 5 mars 2027 ; épreuves : composition de 6 h puis trois oraux.",
+      "summary": "Agrégation externe, session 2027 : master ou équivalent exigé à la date de publication des résultats d'admissibilité. Selon la presse (non officiel), inscriptions closes le 25 novembre 2026 et écrits du 17 février au 5 mars 2027 : à confirmer sur l'arrêté d'ouverture.",
       "from": {
         "level": "bac+5",
-        "requirement": "Conditions de diplôme à confirmer"
+        "requirement": "Master ou titre équivalent (niveau 7) à la date des résultats d'admissibilité"
       },
       "to": {
         "institution_id": "inst-education-nationale-agregation",
         "programme": "Agrégation externe de mathématiques",
         "entry_level": "Concours"
       },
-      "eligibility": [],
+      "eligibility": [
+        {
+          "text": "Concours externe : master ou titre/diplôme reconnu équivalent (niveau 7), détenu à la date de publication des résultats d'admissibilité ; dispense de diplôme possible dans certains cas (parents d'au moins trois enfants, sportifs de haut niveau) ; nationalité française ou d'un État UE/EEE, Andorre, Suisse, Monaco.",
+          "source_id": "src-d-devenirenseignant-agreg-externe-2027"
+        },
+        {
+          "text": "Toutes les sections et options ne sont pas ouvertes chaque année ; la liste de la session 2027 est publiée avant les inscriptions (maths : à confirmer sur l'arrêté d'ouverture).",
+          "source_id": "src-d-devenirenseignant-agreg-externe-2027"
+        }
+      ],
       "procedure": [],
       "dates": [],
       "cost": {
@@ -68,14 +77,18 @@
       },
       "statistics": [],
       "academic_year": "2027",
-      "status": "DISCOVERED",
-      "provenance": "search",
+      "status": "VERIFIED",
+      "provenance": "official_site",
       "lead_source_id": "src-d-press-digischool-agreg-2027",
-      "last_verified": null,
+      "last_verified": "2026-12-11",
       "history": [
         {
           "date": "2026-12-11",
           "change": "création ; preuve manquante : arrêté d'ouverture et conditions de diplôme sur devenirenseignant.gouv.fr"
+        },
+        {
+          "date": "2026-12-11",
+          "change": "A2b : conditions de diplôme et de nationalité vérifiées sur devenirenseignant.gouv.fr (session 2027) ; dates restent issues de la presse, non reprises comme faits"
         }
       ]
     },

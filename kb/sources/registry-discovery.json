@@ -678,6 +678,28 @@
       "kind": "official_institution",
       "official": true,
       "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-devenirenseignant-agreg-externe-2027",
+      "url": "https://www.devenirenseignant.gouv.fr/enseigner-dans-les-classes-preparatoires-au-lycee-ou-au-college-l-agregation-142",
+      "title": "Agrégation : conditions d'inscription au concours externe (session 2027)",
+      "publisher": "Ministère de l'Éducation nationale (devenirenseignant.gouv.fr)",
+      "kind": "official_state",
+      "academic_year": "session 2027",
+      "excerpt": "Concours externe : master ou titre équivalent (niveau 7), à détenir à la date de publication des résultats d'admissibilité ; nationalité française ou UE/EEE/Andorre/Suisse/Monaco ; toutes les sections ne sont pas ouvertes chaque année.",
+      "official": true,
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-rug-bachelor-deadlines-2027",
+      "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/application-deadlines/bachelor-application-deadlines",
+      "title": "Université de Groningue : dates limites de candidature en bachelor, 2027-2028",
+      "publisher": "University of Groningen",
+      "academic_year": "2027-2028",
+      "excerpt": "Programmes à numerus fixus : 15 janvier 2027 ; programmes ordinaires : 1er mai 2027 ; Early Bird (diplôme non néerlandais) jusqu'au 28 février 2027 pour certaines facultés.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
     }
   ]
 }
