@@ -1,0 +1,249 @@
+{
+ "discipline": "international",
+ "opportunities": [
+  {
+   "id": "international-belgique-etudes-contingentees-uclouvain",
+   "type": "transfert",
+   "title": "Belgique : accès des étudiants non-résidents (dont Français) aux études contingentées de l'UCLouvain",
+   "summary": "Kinésithérapie, médecine vétérinaire et logopédie : quota de non-résidents limité à 30 % (20 % en vétérinaire), tirage au sort sous contrôle d'huissier si les dossiers dépassent les places ; médecine et dentisterie passent par le concours de l'ARES.",
+   "from": {
+    "level": "terminale",
+    "requirement": "Étudiant non-résident en Belgique (par ex. Français)"
+   },
+   "to": {
+    "institution_id": "inst-uclouvain",
+    "programme": "Kinésithérapie / vétérinaire / logopédie",
+    "entry_level": "Bachelier 1re année"
+   },
+   "eligibility": [
+    {
+     "text": "Quota de non-résidents : 30 % des inscrits de l'année précédente, 20 % en médecine vétérinaire ; tirage au sort en cas de dépassement.",
+     "source_id": "src-d-uclouvain-contingentees"
+    },
+    {
+     "text": "Dossiers incomplets ou non finançables classés en ordre utile déclarés irrecevables.",
+     "source_id": "src-d-uclouvain-contingentees"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dépôt de la demande en ligne sur une fenêtre de trois jours en août (2026 : du 25 au 27 août).",
+     "source_id": "src-d-uclouvain-contingentees"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Fenêtre de dépôt 2026 (ouverture)",
+     "date": "2026-08-25",
+     "source_id": "src-d-uclouvain-contingentees"
+    },
+    {
+     "label": "Fenêtre de dépôt 2026 (clôture)",
+     "date": "2026-08-27",
+     "source_id": "src-d-uclouvain-contingentees"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [
+    {
+     "label": "Places non-résidents en kinésithérapie 2026-2027 (310 dossiers déposés)",
+     "value": "139",
+     "year": 2026,
+     "source_id": "src-d-uclouvain-contingentees"
+    },
+    {
+     "label": "Places non-résidents en sciences vétérinaires (64 dossiers)",
+     "value": "28",
+     "year": 2026,
+     "source_id": "src-d-uclouvain-contingentees"
+    },
+    {
+     "label": "Places non-résidents en logopédie (50 dossiers)",
+     "value": "26",
+     "year": 2026,
+     "source_id": "src-d-uclouvain-contingentees"
+    }
+   ],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "international-suisse-epfl-bachelor-bac-francais",
+   "type": "transfert",
+   "title": "Suisse : entrée en bachelor à l'EPFL avec un baccalauréat français ou via l'examen d'admission",
+   "summary": "Les titulaires d'un diplôme secondaire de l'UE, de l'AELE ou du Royaume-Uni sont acceptés début août dans la limite des places, classés sur leur moyenne générale ; l'examen d'admission est une autre voie (session du 18 au 22 janvier 2027, inscription close le 1er décembre 2026).",
+   "from": {
+    "level": "terminale",
+    "requirement": "Diplôme de fin d'études secondaires UE/AELE/UK ; niveau B2 de français"
+   },
+   "to": {
+    "institution_id": "inst-epfl",
+    "programme": "Bachelor EPFL",
+    "entry_level": "1re année"
+   },
+   "eligibility": [
+    {
+     "text": "Diplômes secondaires UE/AELE/UK acceptés dans la limite des places, classement sur la moyenne générale.",
+     "source_id": "src-d-epfl-bachelor"
+    },
+    {
+     "text": "Niveau B2 de français requis (C1 recommandé).",
+     "source_id": "src-d-epfl-bachelor"
+    },
+    {
+     "text": "L'inscription à l'examen d'admission est restreinte ; frais d'inscription de 150 CHF pour un diplôme étranger.",
+     "source_id": "src-d-epfl-exam"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Examen d'admission : matières scientifiques du 18 au 22 janvier 2027 ; culture générale août-septembre 2027.",
+     "source_id": "src-d-epfl-exam"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Inscription à l'examen (ouverture)",
+     "date": "2026-10-01",
+     "source_id": "src-d-epfl-exam"
+    },
+    {
+     "label": "Inscription à l'examen (clôture)",
+     "date": "2026-12-01",
+     "source_id": "src-d-epfl-exam"
+    },
+    {
+     "label": "Examen, matières scientifiques (début)",
+     "date": "2027-01-18",
+     "source_id": "src-d-epfl-exam"
+    }
+   ],
+   "cost": {
+    "text": "Frais d'inscription à l'examen : 150 CHF pour un diplôme étranger (50 CHF pour les autres) ; frais d'examen 550 CHF (réduit) ou 800 CHF (complet).",
+    "source_id": "src-d-epfl-exam"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "international-quebec-tarif-francais",
+   "type": "transfert",
+   "title": "Québec : tarifs de scolarité préférentiels pour les étudiants français en 1er, 2e et 3e cycle",
+   "summary": "Les Français à temps plein en 1er cycle obtiennent le tarif des Canadiens non-résidents du Québec sans majoration (CNRQ préférentiel) ; en 2e et 3e cycle ils paient le tarif québécois. Passeport français, permis d'études et CAQ requis.",
+   "from": {
+    "level": "terminale ou licence",
+    "requirement": "Citoyen français sans double nationalité canadienne"
+   },
+   "to": {
+    "institution_id": "inst-gouv-quebec",
+    "programme": "Études universitaires au Québec",
+    "entry_level": "Tous cycles"
+   },
+   "eligibility": [
+    {
+     "text": "Français inscrits à temps plein au 1er cycle : tarif CNRQ préférentiel ; 2e et 3e cycle : tarif applicable aux Québécois.",
+     "source_id": "src-d-quebec-ententes"
+    },
+    {
+     "text": "Conditions : passeport français valide, permis d'études conforme, certificat d'acceptation du Québec ; double nationalité canado-française exclue.",
+     "source_id": "src-d-quebec-ententes"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Durée d'exemption : 3 ou 4 années au 1er cycle selon les crédits, 2 ans en maîtrise, 3 ans en doctorat.",
+     "source_id": "src-d-quebec-ententes"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "international-erasmus-royaume-uni-2027",
+   "type": "international_ects",
+   "title": "Erasmus+ : retour du Royaume-Uni dans le programme à partir du 1er janvier 2027",
+   "summary": "Les élèves et étudiants inscrits dans un établissement participant pourront de nouveau partir au Royaume-Uni avec Erasmus+ à partir de 2027 ; les conditions financières et le calendrier seront précisés ultérieurement.",
+   "from": {
+    "level": "bac+1 et plus",
+    "requirement": "Inscrit dans un établissement participant à Erasmus+"
+   },
+   "to": {
+    "institution_id": "inst-programme-erasmus",
+    "programme": "Mobilité d'études Erasmus+ au Royaume-Uni",
+    "entry_level": "Mobilité"
+   },
+   "eligibility": [
+    {
+     "text": "Il faut être inscrit dans une structure participant au programme (école, université, CFA, etc.).",
+     "source_id": "src-d-sp-erasmus-uk"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Réintégration du Royaume-Uni à Erasmus+ au 1er janvier 2027 ; modalités à préciser par accords d'association.",
+     "source_id": "src-d-sp-erasmus-uk"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Réintégration du Royaume-Uni",
+     "date": "2027-01-01",
+     "source_id": "src-d-sp-erasmus-uk"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  }
+ ]
+}

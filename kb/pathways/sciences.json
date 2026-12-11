@@ -1,0 +1,119 @@
+{
+ "discipline": "sciences",
+ "opportunities": [
+  {
+   "id": "sciences-magistere-physique-orsay",
+   "type": "magistere",
+   "title": "Magistère de physique fondamentale d'Orsay (entrée en L3)",
+   "summary": "Cursus sélectif de trois ans à Paris-Saclay recruté sur dossier et entretien après CPGE ou L2 ; candidature sur eCandidat via le parcours LDD3 Magistère de Physique ; deux lettres de recommandation demandées.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "CPGE ou L2 (avec bulletin du 2nd semestre)"
+   },
+   "to": {
+    "institution_id": "inst-universite-paris-saclay",
+    "programme": "Magistère de physique fondamentale",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Candidats issus de CPGE ou de L2 ; lettre de motivation, CV, relevés ; lettres de recommandation (2) selon l'origine.",
+     "source_id": "src-d-orsay-magistere-2026"
+    },
+    {
+     "text": "Les points 3 à 5 (entretien, résultats, confirmation) concernent les seuls candidats retenus.",
+     "source_id": "src-d-orsay-magistere-2026"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dépôt sur E-candidat du 11 mai au 28 juin 2026 (session 2026) ; dossiers complets avant le 31 mai examinés en priorité, réponse avant le 10 juillet.",
+     "source_id": "src-d-orsay-magistere-2026"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture eCandidat (session 2026)",
+     "date": "2026-05-11",
+     "source_id": "src-d-orsay-magistere-2026"
+    },
+    {
+     "label": "Fermeture eCandidat (session 2026)",
+     "date": "2026-06-28",
+     "source_id": "src-d-orsay-magistere-2026"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; session 2027 non encore publiée"
+    }
+   ]
+  },
+  {
+   "id": "sciences-admission-l3-toulouse-fsi",
+   "type": "admission_directe_l2_l3",
+   "title": "Candidature en L3 à la Faculté Sciences et Ingénierie de Toulouse (eCandidat)",
+   "summary": "La candidature en L3 passe par eCandidat, même sans tous les résultats de l'année en cours ; phase complémentaire pour certaines L3 (physique, EEA, ER, CAPES maths-physique-chimie).",
+   "from": {
+    "level": "bac+2",
+    "requirement": "L2 validée ou équivalent"
+   },
+   "to": {
+    "institution_id": "inst-universite-toulouse",
+    "programme": "L3 de la Faculté Sciences et Ingénierie",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Il faut candidater même sans avoir obtenu tous les résultats de l'année en cours ; tout dossier incomplet est rejeté.",
+     "source_id": "src-d-utoulouse-l3"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dépôt eCandidat du 16 mars au 13 mai 2026 (FSI) ; phase complémentaire du 26 mai au 19 juin ou 17 juillet 2026 selon la L3.",
+     "source_id": "src-d-utoulouse-l3"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Dépôt FSI (ouverture)",
+     "date": "2026-03-16",
+     "source_id": "src-d-utoulouse-l3"
+    },
+    {
+     "label": "Dépôt FSI (clôture)",
+     "date": "2026-05-13",
+     "source_id": "src-d-utoulouse-l3"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  }
+ ]
+}

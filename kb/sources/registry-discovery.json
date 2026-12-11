@@ -54,6 +54,237 @@
    "accessed": "2026-12-11",
    "academic_year": "2024-2025",
    "excerpt": "Accès IFMK après une L1 validée : PASS, L.AS, STAPS accès kiné, sciences biomédicales ; candidature via Parcoursup ; tableau de places 2024-2025."
+  },
+  {
+   "id": "src-d-lille-dl-droit-eco",
+   "url": "https://studies.univ-lille.fr/plugins/odf-web/www/_content/subprogram-droit-economie-double-licence/Droit%20-%20%C3%89conomie%20(Double%20Licence).pdf",
+   "title": "Droit - Économie (Double Licence), fiche formation",
+   "publisher": "Université de Lille",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Formation sélective sur trois années (360 ECTS) ; demande d'admission sur Parcoursup de la mi-janvier à la mi-mars ; dernière mise à jour 23 novembre 2026."
+  },
+  {
+   "id": "src-d-enm-tableau-2026",
+   "url": "https://www.enm.justice.fr/api/getFile/sites/default/files/2026-08/2026%20tableau%20synth%C3%A9tique%20concours%20recrutements%20auditeurs%20de%20justice_0.pdf",
+   "title": "Tableau synthétique des concours de recrutement des auditeurs de justice 2026",
+   "publisher": "École nationale de la magistrature",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "concours 2026",
+   "excerpt": "1er concours : bac+4, aucune expérience ; 2e concours : 4 ans de services publics ; concours spécial Talents : bac+4 et classe préparatoire Talents."
+  },
+  {
+   "id": "src-d-enm-arrete-2026",
+   "url": "https://www.enm.justice.fr/api/getFile/sites/default/files/2025-12/Arret%C3%A9%20ouverture%2017%20dec.2025.pdf",
+   "title": "Arrêté du 17 décembre 2025 portant ouverture au titre de 2026 de trois concours et d'un premier concours spécial (ENM)",
+   "publisher": "Ministère de la Justice / ENM",
+   "kind": "regulation",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "concours 2026",
+   "excerpt": "Inscriptions du 7 janvier 2026 au 20 février 2026 à 17 h, par voie télématique sur le site de l'ENM."
+  },
+  {
+   "id": "src-d-caen-crfpa-2027",
+   "url": "https://ufr-droit.unicaen.fr/wp-content/uploads/sites/39/2026/07/Formulaire-candidature-CRFPA-inscription-2026-2027.pdf",
+   "title": "Formulaire de candidature CRFPA 2026-2027 (IMDA, UFR de droit de Caen)",
+   "publisher": "Université de Caen Normandie",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "session 2027",
+   "excerpt": "Pour la session 2027 de l'examen, dossier papier à renvoyer avant le 31 décembre 2026 ; inscription à la préparation et à l'examen dissociées."
+  },
+  {
+   "id": "src-d-cnb-crfpa-2026",
+   "url": "https://cnb.avocat.fr/examen-d-acces-au-crfpa-2026-toutes-les-informations-utiles",
+   "title": "Examen d'accès au CRFPA 2026 : toutes les informations utiles",
+   "publisher": "Conseil national des barreaux",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "session 2026",
+   "excerpt": "Épreuves d'admissibilité écrites les 1er, 2, 3 et 4 septembre 2026 ; résultats d'admissibilité le 22 octobre 2026 ; résultats d'admission le 1er décembre 2026 (arrêté du 2 mars 2026)."
+  },
+  {
+   "id": "src-d-umontp-magistere-jce",
+   "url": "https://formations-en.umontpellier.fr/plugins/odf-web/um1/_content/program-magistere-de-juriste-conseil-entreprise/MAGISTERE%20DIPLOME%20JURISTE%20CONSEIL%20ENTREPRISE.pdf",
+   "title": "Magistère Diplôme de Juriste Conseil d'Entreprise (fiche formation)",
+   "publisher": "Université de Montpellier",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "non indiquée (mise à jour 16 mai 2024)",
+   "excerpt": "Sélection au niveau national en fin de L2 ; sélection sur dossier et audition ; dernière mise à jour 16 mai 2024."
+  },
+  {
+   "id": "src-d-ucoteazur-info",
+   "url": "https://univ-cotedazur.fr/offre-de-formation/licence-informatique",
+   "title": "Licence Informatique (Université Côte d'Azur)",
+   "publisher": "Université Côte d'Azur",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "L3 : prérequis L2 Informatique validée ; deux années de CPGE scientifique : admission en L3 après examen du dossier ; L1 via Parcoursup du 18/01/2027 au 11/03/2027."
+  },
+  {
+   "id": "src-d-dauphine-l3-imdd",
+   "url": "https://dauphine.psl.eu/formations/licences/informatique-des-organisations/l3-informatique-et-mathematiques-pour-la-decision-et-les-donnees/admissions",
+   "title": "L3 Informatique et mathématiques pour la décision et les données : admissions",
+   "publisher": "Université Paris Dauphine-PSL",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Admission de droit après L2 Maths-Info ; bac+2 (DUT, BTS) en sciences/informatique ; élèves de CPGE ; candidature MyCandidature du 26 mars au 24 mai 2027."
+  },
+  {
+   "id": "src-d-uclouvain-contingentees",
+   "url": "https://uclouvain.be/fr/inscriptions/etudes-contingentees",
+   "title": "Études contingentées : étudiants non-résidents (UCLouvain)",
+   "publisher": "UCLouvain",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Quota de non-résidents limité à 30 % (20 % en médecine vétérinaire) ; tirage au sort si trop de dossiers ; 2026-2027 : kinésithérapie 139 places (310 dossiers)."
+  },
+  {
+   "id": "src-d-epfl-bachelor",
+   "url": "https://www.epfl.ch/education/admission/bachelor-admission-criteria-and-application/",
+   "title": "Bachelor admission criteria & application (EPFL)",
+   "publisher": "EPFL",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "rentrée 2027",
+   "excerpt": "Titulaires d'un diplôme de fin d'études secondaires de l'UE/AELE/UK acceptés début août dans la limite des places, classés sur la moyenne ; niveau B2 de français requis."
+  },
+  {
+   "id": "src-d-epfl-exam",
+   "url": "https://www.epfl.ch/education/admission/bachelor-admission-criteria-and-application/admission-examination/",
+   "title": "Admission examination (EPFL)",
+   "publisher": "EPFL",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "rentrée 2027",
+   "excerpt": "Prochaine session : matières scientifiques du 18 au 22 janvier 2027 ; inscription du 1er octobre au 1er décembre 2026."
+  },
+  {
+   "id": "src-d-quebec-ententes",
+   "url": "https://www.quebec.ca/education/etudier-quebec/aide-financiere-etudiants-internationaux/exemption-droits-scolarite-ententes",
+   "title": "Exemption des droits de scolarité en vertu d'ententes internationales (Québec)",
+   "publisher": "Gouvernement du Québec",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Étudiants français 1er cycle : tarif CNRQ préférentiel ; 2e et 3e cycles : tarif québécois ; passeport français, permis d'études et CAQ requis ; mise à jour 9 juillet 2026."
+  },
+  {
+   "id": "src-d-sp-erasmus-uk",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18800",
+   "title": "Études à l'étranger : le Royaume-Uni va réintégrer le programme Erasmus+",
+   "publisher": "Service-Public.gouv.fr (DILA)",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027",
+   "excerpt": "À partir du 1er janvier 2027, le Royaume-Uni réintégrera Erasmus+ ; modalités précisées dans des accords d'association à venir."
+  },
+  {
+   "id": "src-d-sp-bourse-cbcs",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214",
+   "title": "Étudiant : bourse sur critères sociaux (Service-Public)",
+   "publisher": "Service-Public.gouv.fr (DILA)",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "DSE du 1er mars au 31 mai 2026 ; moins de 28 ans à la première demande ; formation initiale à temps plein dans un établissement habilité."
+  },
+  {
+   "id": "src-d-etu-bourse-montants",
+   "url": "https://www.etudiant.gouv.fr/fr/bourse-sur-criteres-sociaux-quels-montants-2986",
+   "title": "Bourse sur critères sociaux : quels montants ?",
+   "publisher": "Étudiant.gouv.fr (MESR)",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Échelon 0 bis : 1 454 € ; échelon 7 : 6 335 € (10 mois) ; versement sur 10 mois ; +300 € outre-mer."
+  },
+  {
+   "id": "src-d-etu-aide-merite",
+   "url": "https://www.etudiant.gouv.fr/fr/aide-au-merite-1291",
+   "title": "Aide au mérite (Étudiant.gouv.fr)",
+   "publisher": "Étudiant.gouv.fr (MESR)",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2025-2026",
+   "excerpt": "Mention très bien au bac, boursier ; 900 € pour 2025/2026 en 10 mensualités ; trois aides maximum."
+  },
+  {
+   "id": "src-d-sp-aide-mobilite-master",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34343",
+   "title": "Aide à la mobilité pour l'étudiant en master (Service-Public)",
+   "publisher": "Service-Public.gouv.fr (DILA)",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Boursier, licence obtenue l'année précédente, 1re inscription en M1 dans une autre région académique : 1 000 € en une fois ; vérifié le 5 juin 2026."
+  },
+  {
+   "id": "src-d-uparis-reorientation",
+   "url": "https://u-paris.fr/?p=1303",
+   "title": "Se réorienter (Université Paris Cité)",
+   "publisher": "Université Paris Cité",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2025-2026",
+   "excerpt": "Réorientation semestrielle : droit ouvert aux étudiants de 1re année (licence, BUT, BTS, CPGE) de candidater à une autre formation à l'issue du 1er semestre, après commission pédagogique."
+  },
+  {
+   "id": "src-d-sorbonne-cpge",
+   "url": "https://sciences.sorbonne-universite.fr/sites/default/files/media/2024-09/modalites_accueil_cpge_2024-25.pdf",
+   "title": "Élèves de CPGE inscrits en parallèle à la Faculté des Sciences et Ingénierie, 2024-2025",
+   "publisher": "Sorbonne Université",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2024-2025",
+   "excerpt": "Inscription en parallèle (175 €) ; pas d'attestation d'équivalence ECTS délivrée par la faculté pour les crédits de CPGE ; réorientation en 1re ou 2e année de licence après commission."
+  },
+  {
+   "id": "src-d-orsay-magistere-2026",
+   "url": "https://www.magisterepfo.universite-paris-saclay.fr/wp-content/uploads/2026/05/Notice-Recrutements-Magistere-Physique-2026.pdf",
+   "title": "Notice de recrutement du Magistère de physique fondamentale d'Orsay, session 2026",
+   "publisher": "Université Paris-Saclay",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Candidature eCandidat du 11 mai au 28 juin 2026 ; dossiers complets avant le 31 mai examinés avec réponse avant le 10 juillet ; entretien avec le jury."
+  },
+  {
+   "id": "src-d-utoulouse-l3",
+   "url": "https://www.univ-tlse3.fr/candidatures/vous-souhaitez-candidater-en-l3",
+   "title": "Vous souhaitez candidater en L3 (Université de Toulouse), calendrier 2026-2027",
+   "publisher": "Université de Toulouse",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Dépôt sur eCandidat du 16 mars au 13 mai 2026 (Faculté Sciences et Ingénierie) ; du 13 avril au 20 mai 2026 (sciences du sport)."
   }
  ]
 }

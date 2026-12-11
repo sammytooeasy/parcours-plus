@@ -1,0 +1,275 @@
+{
+ "discipline": "droit",
+ "opportunities": [
+  {
+   "id": "droit-double-licence-droit-economie-lille",
+   "type": "double_diplome",
+   "title": "Double licence Droit-Économie (Université de Lille)",
+   "summary": "Formation sélective en trois ans (360 ECTS) associant droit et économie, accessible via Parcoursup ; les candidats d'autres universités doivent demander une validation de crédits pour entrer plus tard.",
+   "from": {
+    "level": "terminale",
+    "requirement": "Bachelier ; candidature Parcoursup"
+   },
+   "to": {
+    "institution_id": "inst-universite-lille",
+    "programme": "Double licence Droit-Économie",
+    "entry_level": "L1"
+   },
+   "eligibility": [
+    {
+     "text": "Formation sélective : attendus et critères généraux d'appréciation publiés sur Parcoursup ; classement par une commission d'enseignants.",
+     "source_id": "src-d-lille-dl-droit-eco"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Demande d'admission sur Parcoursup de la mi-janvier à la mi-mars ; étudiants non UE hors cadre : procédure internationale de l'université.",
+     "source_id": "src-d-lille-dl-droit-eco"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "droit-enm-premier-concours",
+   "type": "concours_externe",
+   "title": "ENM : premier concours d'accès à la magistrature (bac+4, sans expérience requise)",
+   "summary": "Concours ouvert à tous publics titulaires d'un diplôme de niveau bac+4, sans expérience professionnelle exigée ; épreuves écrites et entretien.",
+   "from": {
+    "level": "bac+4",
+    "requirement": "Diplôme de niveau bac+4, aucune expérience"
+   },
+   "to": {
+    "institution_id": "inst-enm",
+    "programme": "Auditeur de justice",
+    "entry_level": "Concours d'entrée"
+   },
+   "eligibility": [
+    {
+     "text": "1er concours : diplôme requis bac+4, aucune expérience professionnelle exigée, tous publics.",
+     "source_id": "src-d-enm-tableau-2026"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription par voie télématique sur le site de l'ENM.",
+     "source_id": "src-d-enm-arrete-2026"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions (concours 2026)",
+     "date": "2026-01-07",
+     "source_id": "src-d-enm-arrete-2026"
+    },
+    {
+     "label": "Clôture des inscriptions (concours 2026)",
+     "date": "2026-02-20",
+     "source_id": "src-d-enm-arrete-2026"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "concours 2026",
+   "status": "OUTDATED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; arrêté d'ouverture 2027 non encore trouvé"
+    }
+   ]
+  },
+  {
+   "id": "droit-enm-deuxieme-concours",
+   "type": "concours_externe",
+   "title": "ENM : deuxième concours (4 ans de services publics)",
+   "summary": "Concours réservé aux fonctionnaires, militaires et agents publics justifiant de quatre ans de services publics au 1er janvier de l'année du concours, sans condition de diplôme listée.",
+   "from": {
+    "level": "emploi public",
+    "requirement": "4 ans de services publics au 1er janvier"
+   },
+   "to": {
+    "institution_id": "inst-enm",
+    "programme": "Auditeur de justice",
+    "entry_level": "Concours d'entrée"
+   },
+   "eligibility": [
+    {
+     "text": "2e concours : aucun diplôme exigé ; quatre ans de services publics au 1er janvier de l'année du concours.",
+     "source_id": "src-d-enm-tableau-2026"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "concours 2026",
+   "status": "OUTDATED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; arrêté d'ouverture 2027 non encore trouvé"
+    }
+   ]
+  },
+  {
+   "id": "droit-enm-concours-talents",
+   "type": "concours_externe",
+   "title": "ENM : premier concours spécial « Talents » (après classe préparatoire Talents)",
+   "summary": "Concours spécial pour les personnes suivant ou ayant suivi, dans les quatre dernières années, un cycle Prépa Talents figurant à l'annexe I de l'arrêté du 5 août 2021 ; inscription en parallèle au 1er concours possible.",
+   "from": {
+    "level": "bac+4",
+    "requirement": "Bac+4 et cycle Prépa Talents"
+   },
+   "to": {
+    "institution_id": "inst-enm",
+    "programme": "Auditeur de justice",
+    "entry_level": "Concours d'entrée"
+   },
+   "eligibility": [
+    {
+     "text": "Diplôme bac+4, aucune expérience ; avoir suivi un cycle Prépa Talents dans les quatre dernières années.",
+     "source_id": "src-d-enm-tableau-2026"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "concours 2026",
+   "status": "OUTDATED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; arrêté d'ouverture 2027 non encore trouvé"
+    }
+   ]
+  },
+  {
+   "id": "droit-crfpa-examen-session-2027-caen",
+   "type": "concours_externe",
+   "title": "Examen d'accès au CRFPA : inscription session 2027 (IEJ/IMDA de Caen)",
+   "summary": "L'inscription à l'examen d'entrée au CRFPA, session 2027, passe par un dossier papier déposé auprès d'un IEJ avant le 31 décembre 2026 ; le formulaire demande le M1 et le M2 obtenus ou en cours en 2026-2027 et le nombre de présentations antérieures.",
+   "from": {
+    "level": "bac+4/bac+5",
+    "requirement": "Master 1 (et M2) obtenu ou en cours en 2026-2027"
+   },
+   "to": {
+    "institution_id": "inst-universite-caen",
+    "programme": "Examen d'entrée au CRFPA",
+    "entry_level": "Session 2027"
+   },
+   "eligibility": [
+    {
+     "text": "Dossier papier avec pièces justificatives avant le 31 décembre 2026 pour la session 2027 ; inscription à la préparation distincte de l'inscription à l'examen.",
+     "source_id": "src-d-caen-crfpa-2027"
+    },
+    {
+     "text": "Le formulaire recense M1/M2 obtenus ou en cours en 2026-2027 et le nombre de présentations déjà faites (0, 1 ou 2).",
+     "source_id": "src-d-caen-crfpa-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossiers papier uniquement ; calendrier propre à l'université de rattachement.",
+     "source_id": "src-d-caen-crfpa-2027"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Date limite de dépôt du dossier (IEJ de Caen)",
+     "date": "2026-12-31",
+     "source_id": "src-d-caen-crfpa-2027"
+    },
+    {
+     "label": "Rappel : écrits de la session 2026, du 1er au 4 septembre 2026 (calendrier 2027 à publier)",
+     "date": "2026-09-01",
+     "source_id": "src-d-cnb-crfpa-2026"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "session 2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; conditions nationales de diplôme non relues sur Légifrance (bloqué)"
+    }
+   ]
+  },
+  {
+   "id": "droit-magistere-juriste-conseil-entreprise-montpellier",
+   "type": "magistere",
+   "title": "Magistère Juriste Conseil d'Entreprise (DJCE) de Montpellier",
+   "summary": "Cursus de trois ans à sélection nationale en fin de L2 sur dossier et audition ; entrée en M1/M2 seulement si des places sont disponibles.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Fin de L2 de droit"
+   },
+   "to": {
+    "institution_id": "inst-universite-montpellier",
+    "programme": "Magistère DJCE",
+    "entry_level": "L3"
+   },
+   "eligibility": [],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": null,
+   "status": "DISCOVERED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; fiche officielle mise à jour le 16 mai 2024 ; calendrier et critères de l'année courante non confirmés"
+    }
+   ]
+  }
+ ]
+}

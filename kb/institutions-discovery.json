@@ -80,6 +80,69 @@
    "city": null,
    "website": "https://www.etudiant.gouv.fr",
    "uai": null
+  },
+  {
+   "id": "inst-universite-lille",
+   "name": "Université de Lille",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Lille",
+   "website": "https://www.univ-lille.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-enm",
+   "name": "École nationale de la magistrature",
+   "kind": "grand_etablissement",
+   "country": "FR",
+   "city": "Bordeaux",
+   "website": "https://www.enm.justice.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-universite-caen",
+   "name": "Université de Caen Normandie",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Caen",
+   "website": "https://www.unicaen.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-uclouvain",
+   "name": "UCLouvain",
+   "kind": "etranger",
+   "country": "BE",
+   "city": "Louvain-la-Neuve",
+   "website": "https://uclouvain.be",
+   "uai": null
+  },
+  {
+   "id": "inst-epfl",
+   "name": "EPFL",
+   "kind": "etranger",
+   "country": "CH",
+   "city": "Lausanne",
+   "website": "https://www.epfl.ch",
+   "uai": null
+  },
+  {
+   "id": "inst-gouv-quebec",
+   "name": "Universités du Québec (cadre du Gouvernement du Québec)",
+   "kind": "etranger",
+   "country": "CA",
+   "city": null,
+   "website": "https://www.quebec.ca",
+   "uai": null
+  },
+  {
+   "id": "inst-programme-erasmus",
+   "name": "Programme Erasmus+",
+   "kind": "autre",
+   "country": "FR",
+   "city": null,
+   "website": "https://www.service-public.gouv.fr",
+   "uai": null
   }
  ]
 }

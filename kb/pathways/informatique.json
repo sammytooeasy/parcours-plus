@@ -1,0 +1,108 @@
+{
+ "discipline": "informatique",
+ "opportunities": [
+  {
+   "id": "informatique-l3-cote-azur-cpge-l2",
+   "type": "admission_directe_l2_l3",
+   "title": "Admission en L3 Informatique à l'Université Côte d'Azur (L2 informatique ou 2 ans de CPGE scientifique)",
+   "summary": "Admission en L3 pour les titulaires d'une L2 Informatique validée ; les élèves ayant fait deux années de CPGE scientifique peuvent être admis en L3 (ou orientés en L2) après examen du dossier ; candidature par eCandidat.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "L2 Informatique validée ou 2 ans de CPGE scientifique"
+   },
+   "to": {
+    "institution_id": "inst-universite-cote-azur",
+    "programme": "Licence Informatique",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Prérequis L3 : avoir validé une L2 Informatique.",
+     "source_id": "src-d-ucoteazur-info"
+    },
+    {
+     "text": "Deux années de CPGE scientifique : admission en L3 ou réorientation en L2 après examen du dossier.",
+     "source_id": "src-d-ucoteazur-info"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature sur eCandidat UNICA pour les candidats français ou européens (dates L2 et L3 « à venir » à la date de vérification).",
+     "source_id": "src-d-ucoteazur-info"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "informatique-l3-dauphine-imdd",
+   "type": "admission_directe_l2_l3",
+   "title": "L3 Informatique et mathématiques pour la décision et les données (Dauphine-PSL) : admission en L3",
+   "summary": "Admission de droit après la L2 Mathématiques-Informatique de Dauphine ; candidats extérieurs (bac+2 sciences/informatique, DUT, BTS, élèves de CPGE) sur dossier via MyCandidature.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Bac+2 120 ECTS en sciences/informatique, DUT/BTS ou CPGE scientifique ou commerciale"
+   },
+   "to": {
+    "institution_id": "inst-dauphine-psl",
+    "programme": "L3 Informatique et mathématiques pour la décision et les données",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Admission de droit pour les étudiants ayant validé la L2 Mathématiques-Informatique ; bac+2 de 120 ECTS (dont DUT, BTS) en sciences ou informatique ; élèves de CPGE scientifiques ou commerciales.",
+     "source_id": "src-d-dauphine-l3-imdd"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Pour les candidats extérieurs : candidature en ligne MyCandidature puis décision d'admissibilité sur dossier.",
+     "source_id": "src-d-dauphine-l3-imdd"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture de la candidature 2027",
+     "date": "2027-03-26",
+     "source_id": "src-d-dauphine-l3-imdd"
+    },
+    {
+     "label": "Clôture de la candidature 2027",
+     "date": "2027-05-24",
+     "source_id": "src-d-dauphine-l3-imdd"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  }
+ ]
+}
