@@ -1,0 +1,2751 @@
+{
+ "version": 1,
+ "generated": "2026-12-11",
+ "note": "Requêtes de découverte ; pistes uniquement, preuves = sources officielles.",
+ "queries": [
+  {
+   "id": "q001",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle médecine admission en deuxième ou troisième année études de santé"
+  },
+  {
+   "id": "q002",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "medicine France entry second year pathway for graduates"
+  },
+  {
+   "id": "q003",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "PASS LAS différences accès médecine université"
+  },
+  {
+   "id": "q004",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "France PASS LAS medicine access explained"
+  },
+  {
+   "id": "q005",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "LAS licence accès santé option mineure santé liste universités"
+  },
+  {
+   "id": "q006",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "LAS licence with health option France"
+  },
+  {
+   "id": "q007",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle kinésithérapie admission en deuxième année IFMK"
+  },
+  {
+   "id": "q008",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "physiotherapy school France direct entry second year"
+  },
+  {
+   "id": "q009",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle maïeutique sage-femme admission titulaires licence"
+  },
+  {
+   "id": "q010",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "midwifery school France admission graduates"
+  },
+  {
+   "id": "q011",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle odontologie dentaire admission sur titre"
+  },
+  {
+   "id": "q012",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "dentistry France admission with prior degree"
+  },
+  {
+   "id": "q013",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle pharmacie admission en deuxième année titulaires master"
+  },
+  {
+   "id": "q014",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "pharmacy France admission second year degree holders"
+  },
+  {
+   "id": "q015",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "arrêté 24 mars 2017 admission en deuxième ou troisième année études médicales"
+  },
+  {
+   "id": "q016",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "arrêté admission études de santé passerelles texte en vigueur"
+  },
+  {
+   "id": "q017",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "arrêté 4 novembre 2019 passerelles santé modalités"
+  },
+  {
+   "id": "q018",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle santé arrêté modifié"
+  },
+  {
+   "id": "q019",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle infirmier vers médecine candidature dossier oral"
+  },
+  {
+   "id": "q020",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "nurse to medical student France pathway"
+  },
+  {
+   "id": "q021",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle ingénieur docteur vers médecine"
+  },
+  {
+   "id": "q022",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "doctoral graduate to medicine France"
+  },
+  {
+   "id": "q023",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "redoublement PASS deuxième chance LAS refus"
+  },
+  {
+   "id": "q024",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "PASS second chance France medicine"
+  },
+  {
+   "id": "q025",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "hors_parcoursup",
+   "query": "études de santé hors Parcoursup IFSI IFMK concours écoles paramédicales"
+  },
+  {
+   "id": "q026",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "hors_parcoursup",
+   "query": "paramedical schools France outside Parcoursup"
+  },
+  {
+   "id": "q027",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "international",
+   "query": "études de médecine à l'étranger retour en France équivalence"
+  },
+  {
+   "id": "q028",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "international",
+   "query": "study medicine abroad return to France recognition"
+  },
+  {
+   "id": "q029",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "international",
+   "query": "Roumanie Belgique études de médecine français procédure"
+  },
+  {
+   "id": "q030",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "international",
+   "query": "medicine in Belgium for French students quotas"
+  },
+  {
+   "id": "q031",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "orthophonie orthoptie audioprothésiste admission après licence"
+  },
+  {
+   "id": "q032",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "speech therapy France admission after bachelor"
+  },
+  {
+   "id": "q033",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "pharmacie reconversion après PASS passerelle"
+  },
+  {
+   "id": "q034",
+   "lang": "en",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "pharmacy admission after PASS"
+  },
+  {
+   "id": "q035",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "admission_directe_l2_l3",
+   "query": "admission directe L3 droit eCandidat dossier titulaire BTS"
+  },
+  {
+   "id": "q036",
+   "lang": "en",
+   "discipline": "droit",
+   "topic": "admission_directe_l2_l3",
+   "query": "direct entry L3 law France eCandidat"
+  },
+  {
+   "id": "q037",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "magistere",
+   "query": "magistère juriste d'affaires DJCE admission"
+  },
+  {
+   "id": "q038",
+   "lang": "en",
+   "discipline": "droit",
+   "topic": "magistere",
+   "query": "DJCE magistère juriste d'affaires entry"
+  },
+  {
+   "id": "q039",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "magistere",
+   "query": "magistère droit sélection après L2 dossier"
+  },
+  {
+   "id": "q040",
+   "lang": "en",
+   "discipline": "droit",
+   "topic": "magistere",
+   "query": "law magistère France admission"
+  },
+  {
+   "id": "q041",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "doubles_licences",
+   "query": "double licence droit économie admission Parcoursup"
+  },
+  {
+   "id": "q042",
+   "lang": "en",
+   "discipline": "droit",
+   "topic": "doubles_licences",
+   "query": "double degree law economics France"
+  },
+  {
+   "id": "q043",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "doubles_licences",
+   "query": "double licence droit langues droit anglais droit allemand"
+  },
+  {
+   "id": "q044",
+   "lang": "en",
+   "discipline": "droit",
+   "topic": "doubles_licences",
+   "query": "double licence droit langues France"
+  },
+  {
+   "id": "q045",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "CRFPA examen d'accès centre régional formation professionnelle avocats conditions"
+  },
+  {
+   "id": "q046",
+   "lang": "en",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "bar exam access CRFPA France requirements"
+  },
+  {
+   "id": "q047",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "Institut d'études judiciaires IEJ préparation concours magistrature"
+  },
+  {
+   "id": "q048",
+   "lang": "en",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "institut d'études judiciaires France"
+  },
+  {
+   "id": "q049",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "ENM concours étudiants admission conditions diplôme"
+  },
+  {
+   "id": "q050",
+   "lang": "en",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "ENM école nationale magistrature admission"
+  },
+  {
+   "id": "q051",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "admission_directe_l2_l3",
+   "query": "capacité en droit accès licence sans bac"
+  },
+  {
+   "id": "q052",
+   "lang": "en",
+   "discipline": "droit",
+   "topic": "admission_directe_l2_l3",
+   "query": "capacité en droit accès"
+  },
+  {
+   "id": "q053",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "reorientation",
+   "query": "réorientation vers le droit après CPGE"
+  },
+  {
+   "id": "q054",
+   "lang": "en",
+   "discipline": "droit",
+   "topic": "reorientation",
+   "query": "switch to law degree after prépa France"
+  },
+  {
+   "id": "q055",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "candidat_libre",
+   "query": "examens candidat libre droit licence inscription"
+  },
+  {
+   "id": "q056",
+   "lang": "en",
+   "discipline": "droit",
+   "topic": "candidat_libre",
+   "query": "law degree distance learning France"
+  },
+  {
+   "id": "q057",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "admission_directe_l2_l3",
+   "query": "admission directe L3 informatique BUT licence candidature"
+  },
+  {
+   "id": "q058",
+   "lang": "en",
+   "discipline": "informatique",
+   "topic": "admission_directe_l2_l3",
+   "query": "computer science L3 direct entry France"
+  },
+  {
+   "id": "q059",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "magistere",
+   "query": "magistère informatique ENS Rennes ENS Lyon admission sur dossier"
+  },
+  {
+   "id": "q060",
+   "lang": "en",
+   "discipline": "informatique",
+   "topic": "magistere",
+   "query": "computer science magistère France"
+  },
+  {
+   "id": "q061",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "doubles_licences",
+   "query": "double licence maths-info admission"
+  },
+  {
+   "id": "q062",
+   "lang": "en",
+   "discipline": "informatique",
+   "topic": "doubles_licences",
+   "query": "double licence mathématiques informatique"
+  },
+  {
+   "id": "q063",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "cmi",
+   "query": "cursus master en ingénierie informatique CMI admission"
+  },
+  {
+   "id": "q064",
+   "lang": "en",
+   "discipline": "informatique",
+   "topic": "cmi",
+   "query": "cursus master ingénierie informatique"
+  },
+  {
+   "id": "q065",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "hors_parcoursup",
+   "query": "école 42 admission piscine hors Parcoursup"
+  },
+  {
+   "id": "q066",
+   "lang": "en",
+   "discipline": "informatique",
+   "topic": "hors_parcoursup",
+   "query": "42 school France admission"
+  },
+  {
+   "id": "q067",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "hors_parcoursup",
+   "query": "Epitech Epita admission sur titre bac+2 intégration"
+  },
+  {
+   "id": "q068",
+   "lang": "en",
+   "discipline": "informatique",
+   "topic": "hors_parcoursup",
+   "query": "Epita Epitech admission advanced entry"
+  },
+  {
+   "id": "q069",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "but_vers_ecole",
+   "query": "BUT informatique poursuite d'études école d'ingénieurs admission sur titre"
+  },
+  {
+   "id": "q070",
+   "lang": "en",
+   "discipline": "informatique",
+   "topic": "but_vers_ecole",
+   "query": "BUT informatique to engineering school"
+  },
+  {
+   "id": "q071",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "reorientation",
+   "query": "reconversion développeur master informatique admission non-informaticiens"
+  },
+  {
+   "id": "q072",
+   "lang": "en",
+   "discipline": "informatique",
+   "topic": "reorientation",
+   "query": "master computer science conversion France"
+  },
+  {
+   "id": "q073",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "reorientation",
+   "query": "licence informatique accès rentrée de février"
+  },
+  {
+   "id": "q074",
+   "lang": "en",
+   "discipline": "informatique",
+   "topic": "reorientation",
+   "query": "computer science degree mid-year start France"
+  },
+  {
+   "id": "q075",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "concours_universitaires",
+   "query": "concours ENS informatique voie universitaire"
+  },
+  {
+   "id": "q076",
+   "lang": "en",
+   "discipline": "informatique",
+   "topic": "concours_universitaires",
+   "query": "ENS computer science admission universitaire"
+  },
+  {
+   "id": "q077",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "magistere",
+   "query": "magistère mathématiques Orsay Lyon Rennes admission"
+  },
+  {
+   "id": "q078",
+   "lang": "en",
+   "discipline": "mathematiques",
+   "topic": "magistere",
+   "query": "mathematics magistère France"
+  },
+  {
+   "id": "q079",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "cpge_vers_universite",
+   "query": "équivalence CPGE licence mathématiques crédits ECTS L3"
+  },
+  {
+   "id": "q080",
+   "lang": "en",
+   "discipline": "mathematiques",
+   "topic": "cpge_vers_universite",
+   "query": "prépa to university math L3 France"
+  },
+  {
+   "id": "q081",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "concours_universitaires",
+   "query": "agrégation concours candidat libre mathématiques"
+  },
+  {
+   "id": "q082",
+   "lang": "en",
+   "discipline": "mathematiques",
+   "topic": "concours_universitaires",
+   "query": "agrégation externe candidat conditions"
+  },
+  {
+   "id": "q083",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "cmi",
+   "query": "CMI mathématiques réseau FIGURE"
+  },
+  {
+   "id": "q084",
+   "lang": "en",
+   "discipline": "mathematiques",
+   "topic": "cmi",
+   "query": "cursus master ingénierie mathématiques FIGURE"
+  },
+  {
+   "id": "q085",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "concours_universitaires",
+   "query": "ENS Ulm concours voie universitaire sélection sur dossier mathématiques"
+  },
+  {
+   "id": "q086",
+   "lang": "en",
+   "discipline": "mathematiques",
+   "topic": "concours_universitaires",
+   "query": "ENS admission université students maths"
+  },
+  {
+   "id": "q087",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "reorientation",
+   "query": "master MAPI3 maths appliquées passerelle"
+  },
+  {
+   "id": "q088",
+   "lang": "en",
+   "discipline": "mathematiques",
+   "topic": "reorientation",
+   "query": "applied mathematics master admission from physics"
+  },
+  {
+   "id": "q089",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "transfert_international",
+   "query": "prépa France vers université étrangère mathématiques"
+  },
+  {
+   "id": "q090",
+   "lang": "en",
+   "discipline": "mathematiques",
+   "topic": "transfert_international",
+   "query": "math transfer France to abroad"
+  },
+  {
+   "id": "q091",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "cmi",
+   "query": "CMI cursus master ingénierie physique chimie biologie liste"
+  },
+  {
+   "id": "q092",
+   "lang": "en",
+   "discipline": "sciences",
+   "topic": "cmi",
+   "query": "CMI science France network"
+  },
+  {
+   "id": "q093",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "magistere",
+   "query": "magistère de physique Orsay admission"
+  },
+  {
+   "id": "q094",
+   "lang": "en",
+   "discipline": "sciences",
+   "topic": "magistere",
+   "query": "physics magistère Orsay admission"
+  },
+  {
+   "id": "q095",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "admission_directe_l2_l3",
+   "query": "admission L3 sciences titulaire BTS BUT dossier"
+  },
+  {
+   "id": "q096",
+   "lang": "en",
+   "discipline": "sciences",
+   "topic": "admission_directe_l2_l3",
+   "query": "L3 science direct admission"
+  },
+  {
+   "id": "q097",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "but_vers_ecole",
+   "query": "BUT chimie biologie poursuite études école d'ingénieur agro admission"
+  },
+  {
+   "id": "q098",
+   "lang": "en",
+   "discipline": "sciences",
+   "topic": "but_vers_ecole",
+   "query": "BUT to agronomy school France"
+  },
+  {
+   "id": "q099",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "cpge_vers_universite",
+   "query": "passerelle CPGE BCPST vers licence biologie L3"
+  },
+  {
+   "id": "q100",
+   "lang": "en",
+   "discipline": "sciences",
+   "topic": "cpge_vers_universite",
+   "query": "BCPST to university L3"
+  },
+  {
+   "id": "q101",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "concours_universitaires",
+   "query": "concours agro véto post-licence admission sur titre"
+  },
+  {
+   "id": "q102",
+   "lang": "en",
+   "discipline": "sciences",
+   "topic": "concours_universitaires",
+   "query": "agro vet school France admission with degree"
+  },
+  {
+   "id": "q103",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "concours_universitaires",
+   "query": "concours G2E ENSA ENVT admission sur titre université"
+  },
+  {
+   "id": "q104",
+   "lang": "en",
+   "discipline": "sciences",
+   "topic": "concours_universitaires",
+   "query": "school of veterinary medicine France entry licence"
+  },
+  {
+   "id": "q105",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "reorientation",
+   "query": "double licence sciences humanités ou sciences-géographie"
+  },
+  {
+   "id": "q106",
+   "lang": "en",
+   "discipline": "sciences",
+   "topic": "reorientation",
+   "query": "double major science humanities France"
+  },
+  {
+   "id": "q107",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "doubles_licences",
+   "query": "double licence lettres histoire LLCER sélection"
+  },
+  {
+   "id": "q108",
+   "lang": "en",
+   "discipline": "lettres-langues-shs",
+   "topic": "doubles_licences",
+   "query": "double licence humanities France"
+  },
+  {
+   "id": "q109",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "concours_universitaires",
+   "query": "concours ENS lettres B/L candidat universitaire"
+  },
+  {
+   "id": "q110",
+   "lang": "en",
+   "discipline": "lettres-langues-shs",
+   "topic": "concours_universitaires",
+   "query": "ENS Ulm lettres admission universitaire"
+  },
+  {
+   "id": "q111",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "magistere",
+   "query": "magistère de sociologie psychologie admission"
+  },
+  {
+   "id": "q112",
+   "lang": "en",
+   "discipline": "lettres-langues-shs",
+   "topic": "magistere",
+   "query": "magistère psychologie France"
+  },
+  {
+   "id": "q113",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "admission_directe_l2_l3",
+   "query": "licence psychologie admission L3 candidature"
+  },
+  {
+   "id": "q114",
+   "lang": "en",
+   "discipline": "lettres-langues-shs",
+   "topic": "admission_directe_l2_l3",
+   "query": "psychology L3 admission France eCandidat"
+  },
+  {
+   "id": "q115",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "reorientation",
+   "query": "réorientation en L2 histoire géographie après prépa"
+  },
+  {
+   "id": "q116",
+   "lang": "en",
+   "discipline": "lettres-langues-shs",
+   "topic": "reorientation",
+   "query": "transfer from prépa to history France"
+  },
+  {
+   "id": "q117",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "hors_parcoursup",
+   "query": "école du Louvre admission concours"
+  },
+  {
+   "id": "q118",
+   "lang": "en",
+   "discipline": "lettres-langues-shs",
+   "topic": "hors_parcoursup",
+   "query": "école du Louvre admission"
+  },
+  {
+   "id": "q119",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "hors_parcoursup",
+   "query": "école de traduction ESIT ISIT admission concours"
+  },
+  {
+   "id": "q120",
+   "lang": "en",
+   "discipline": "lettres-langues-shs",
+   "topic": "hors_parcoursup",
+   "query": "translation school Paris admission"
+  },
+  {
+   "id": "q121",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "international",
+   "query": "licence LEA études à l'étranger semestre"
+  },
+  {
+   "id": "q122",
+   "lang": "en",
+   "discipline": "lettres-langues-shs",
+   "topic": "international",
+   "query": "LEA double degree abroad"
+  },
+  {
+   "id": "q123",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "concours_universitaires",
+   "query": "CAPES agrégation lettres candidat libre inscription"
+  },
+  {
+   "id": "q124",
+   "lang": "en",
+   "discipline": "lettres-langues-shs",
+   "topic": "concours_universitaires",
+   "query": "CAPES conditions de diplôme inscription"
+  },
+  {
+   "id": "q125",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "dn_made",
+   "query": "DN MADE admission en deuxième année passerelle"
+  },
+  {
+   "id": "q126",
+   "lang": "en",
+   "discipline": "architecture-art-design",
+   "topic": "dn_made",
+   "query": "DN MADE transfer second year"
+  },
+  {
+   "id": "q127",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "école nationale supérieure d'architecture admission cours de cursus"
+  },
+  {
+   "id": "q128",
+   "lang": "en",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "ENSA admission advanced entry France"
+  },
+  {
+   "id": "q129",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "ENSA Parcoursup admission procédure dossier"
+  },
+  {
+   "id": "q130",
+   "lang": "en",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "ENSA application Parcoursup"
+  },
+  {
+   "id": "q131",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "habilitation HMONP admission architecte diplômé"
+  },
+  {
+   "id": "q132",
+   "lang": "en",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "HMONP France conditions"
+  },
+  {
+   "id": "q133",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "dn_made",
+   "query": "DSAA diplôme supérieur d'arts appliqués admission après DN MADE"
+  },
+  {
+   "id": "q134",
+   "lang": "en",
+   "discipline": "architecture-art-design",
+   "topic": "dn_made",
+   "query": "DSAA admission"
+  },
+  {
+   "id": "q135",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "concours_universitaires",
+   "query": "école des Beaux-Arts concours entrée en année 2 ou 3"
+  },
+  {
+   "id": "q136",
+   "lang": "en",
+   "discipline": "architecture-art-design",
+   "topic": "concours_universitaires",
+   "query": "ENSBA admission advanced entry"
+  },
+  {
+   "id": "q137",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "reorientation",
+   "query": "passerelle licence vers école d'architecture"
+  },
+  {
+   "id": "q138",
+   "lang": "en",
+   "discipline": "architecture-art-design",
+   "topic": "reorientation",
+   "query": "degree to architecture school France"
+  },
+  {
+   "id": "q139",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Québec université admission avancée étudiants français crédits équivalence"
+  },
+  {
+   "id": "q140",
+   "lang": "en",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Quebec university transfer credits French students"
+  },
+  {
+   "id": "q141",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Belgique université inscription étudiant français quota résidents non-résidents"
+  },
+  {
+   "id": "q142",
+   "lang": "en",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Belgium university French students quotas"
+  },
+  {
+   "id": "q143",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Suisse EPFL admission étudiant français bac conditions"
+  },
+  {
+   "id": "q144",
+   "lang": "en",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "EPFL admission French baccalaureate"
+  },
+  {
+   "id": "q145",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "UK university advanced entry year 2 French students"
+  },
+  {
+   "id": "q146",
+   "lang": "en",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "UK advanced entry year 2 from France"
+  },
+  {
+   "id": "q147",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "erasmus",
+   "query": "Erasmus ECTS reconnaissance crédits retour France"
+  },
+  {
+   "id": "q148",
+   "lang": "en",
+   "discipline": "international",
+   "topic": "erasmus",
+   "query": "Erasmus ECTS transfer recognition credits"
+  },
+  {
+   "id": "q149",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Campus France études à l'étranger étudiant français financement"
+  },
+  {
+   "id": "q150",
+   "lang": "en",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Campus France outbound mobility"
+  },
+  {
+   "id": "q151",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Pays-Bas Allemagne université programme anglais étudiants français admission"
+  },
+  {
+   "id": "q152",
+   "lang": "en",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Netherlands university French applicants requirements"
+  },
+  {
+   "id": "q153",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "bourses",
+   "query": "bourse mobilité internationale Erasmus+ montant critères"
+  },
+  {
+   "id": "q154",
+   "lang": "en",
+   "discipline": "international",
+   "topic": "bourses",
+   "query": "Erasmus+ grant France students"
+  },
+  {
+   "id": "q155",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "bourses",
+   "query": "bourse Eiffel master doctorat niveau"
+  },
+  {
+   "id": "q156",
+   "lang": "en",
+   "discipline": "international",
+   "topic": "bourses",
+   "query": "Eiffel scholarship level"
+  },
+  {
+   "id": "q157",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "études au Canada hors Québec étudiant français équivalence diplôme"
+  },
+  {
+   "id": "q158",
+   "lang": "en",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "study Canada French student recognition"
+  },
+  {
+   "id": "q159",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "bourse sur critères sociaux CROUS échelons conditions"
+  },
+  {
+   "id": "q160",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "CROUS scholarship criteria"
+  },
+  {
+   "id": "q161",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "aide au mérite CROUS conditions mention très bien"
+  },
+  {
+   "id": "q162",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "aide au mérite CROUS"
+  },
+  {
+   "id": "q163",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "aide mobilité master CROUS"
+  },
+  {
+   "id": "q164",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "aide à la mobilité master"
+  },
+  {
+   "id": "q165",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "rentrée décalée février université licence"
+  },
+  {
+   "id": "q166",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "February start French university"
+  },
+  {
+   "id": "q167",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "semestre 2 entrée licence réorientation janvier"
+  },
+  {
+   "id": "q168",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "S2 entry reorientation Parcoursup"
+  },
+  {
+   "id": "q169",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "dispositif Rebond réorientation licence"
+  },
+  {
+   "id": "q170",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "dispositif rebond université"
+  },
+  {
+   "id": "q171",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "reorientation",
+   "query": "passerelle réorientation en cours d'année étudiant L1"
+  },
+  {
+   "id": "q172",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "reorientation",
+   "query": "mid-year transfer France university"
+  },
+  {
+   "id": "q173",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "DAEU diplôme accès aux études universitaires conditions"
+  },
+  {
+   "id": "q174",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "DAEU France requirements"
+  },
+  {
+   "id": "q175",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "VAE VAPP validation des acquis études supérieures"
+  },
+  {
+   "id": "q176",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "VAPP France validation of prior learning"
+  },
+  {
+   "id": "q177",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "cpge_vers_universite",
+   "query": "CPGE ECTS équivalence licence convention université"
+  },
+  {
+   "id": "q178",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "cpge_vers_universite",
+   "query": "CPGE ECTS convention"
+  },
+  {
+   "id": "q179",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "but_vers_ecole",
+   "query": "admission parallèle après BUT écoles ingénieur commerce"
+  },
+  {
+   "id": "q180",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "but_vers_ecole",
+   "query": "BUT to engineering and business schools"
+  },
+  {
+   "id": "q181",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "admission_parallele",
+   "query": "admissions parallèles bac+2 bac+3 écoles liste"
+  },
+  {
+   "id": "q182",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "admission_parallele",
+   "query": "admissions parallèles France"
+  },
+  {
+   "id": "q183",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "ast",
+   "query": "admission sur titre AST écoles d'ingénieurs concours"
+  },
+  {
+   "id": "q184",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "ast",
+   "query": "AST engineering schools France"
+  },
+  {
+   "id": "q185",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "geiuniv",
+   "query": "GEI-UNIV concours universitaires admission écoles d'ingénieurs"
+  },
+  {
+   "id": "q186",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "geiuniv",
+   "query": "GEI-UNIV concours"
+  },
+  {
+   "id": "q187",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "candidat_libre",
+   "query": "concours ENS candidat libre conditions"
+  },
+  {
+   "id": "q188",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "candidat_libre",
+   "query": "ENS candidat libre"
+  },
+  {
+   "id": "q189",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "apprentissage",
+   "query": "contrat d'apprentissage licence professionnelle admission"
+  },
+  {
+   "id": "q190",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "apprentissage",
+   "query": "apprenticeship France bachelor"
+  },
+  {
+   "id": "q191",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "reorientation",
+   "query": "service d'orientation université accompagnement réorientation"
+  },
+  {
+   "id": "q192",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "reorientation",
+   "query": "student reorientation service France"
+  },
+  {
+   "id": "q193",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "formations hors Parcoursup bachelor liste"
+  },
+  {
+   "id": "q194",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "bachelor not on Parcoursup"
+  },
+  {
+   "id": "q195",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "passerelles",
+   "query": "passerelle IEP Sciences Po admission parallèle"
+  },
+  {
+   "id": "q196",
+   "lang": "en",
+   "discipline": "transverse",
+   "topic": "passerelles",
+   "query": "Sciences Po admission parallel"
+  },
+  {
+   "id": "q197",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle médecine admission en deuxième ou troisième année études de santé 2027 calendrier date limite"
+  },
+  {
+   "id": "q198",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle médecine admission en deuxième ou troisième année études de santé retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q199",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "PASS LAS différences accès médecine université 2027 calendrier date limite"
+  },
+  {
+   "id": "q200",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "PASS LAS différences accès médecine université retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q201",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "LAS licence accès santé option mineure santé liste universités 2027 calendrier date limite"
+  },
+  {
+   "id": "q202",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "LAS licence accès santé option mineure santé liste universités retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q203",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle kinésithérapie admission en deuxième année IFMK 2027 calendrier date limite"
+  },
+  {
+   "id": "q204",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle kinésithérapie admission en deuxième année IFMK retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q205",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle maïeutique sage-femme admission titulaires licence 2027 calendrier date limite"
+  },
+  {
+   "id": "q206",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle maïeutique sage-femme admission titulaires licence retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q207",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle odontologie dentaire admission sur titre 2027 calendrier date limite"
+  },
+  {
+   "id": "q208",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle odontologie dentaire admission sur titre retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q209",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle pharmacie admission en deuxième année titulaires master 2027 calendrier date limite"
+  },
+  {
+   "id": "q210",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle pharmacie admission en deuxième année titulaires master retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q211",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "arrêté 24 mars 2017 admission en deuxième ou troisième année études médicales 2027 calendrier date limite"
+  },
+  {
+   "id": "q212",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "arrêté 24 mars 2017 admission en deuxième ou troisième année études médicales retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q213",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "arrêté 4 novembre 2019 passerelles santé modalités 2027 calendrier date limite"
+  },
+  {
+   "id": "q214",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "arrêté 4 novembre 2019 passerelles santé modalités retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q215",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle infirmier vers médecine candidature dossier oral 2027 calendrier date limite"
+  },
+  {
+   "id": "q216",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle infirmier vers médecine candidature dossier oral retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q217",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle ingénieur docteur vers médecine 2027 calendrier date limite"
+  },
+  {
+   "id": "q218",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "passerelle_sante",
+   "query": "passerelle ingénieur docteur vers médecine retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q219",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "redoublement PASS deuxième chance LAS refus 2027 calendrier date limite"
+  },
+  {
+   "id": "q220",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "redoublement PASS deuxième chance LAS refus retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q221",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "hors_parcoursup",
+   "query": "études de santé hors Parcoursup IFSI IFMK concours écoles paramédicales 2027 calendrier date limite"
+  },
+  {
+   "id": "q222",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "hors_parcoursup",
+   "query": "études de santé hors Parcoursup IFSI IFMK concours écoles paramédicales retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q223",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "international",
+   "query": "études de médecine à l'étranger retour en France équivalence 2027 calendrier date limite"
+  },
+  {
+   "id": "q224",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "international",
+   "query": "études de médecine à l'étranger retour en France équivalence retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q225",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "international",
+   "query": "Roumanie Belgique études de médecine français procédure 2027 calendrier date limite"
+  },
+  {
+   "id": "q226",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "international",
+   "query": "Roumanie Belgique études de médecine français procédure retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q227",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "orthophonie orthoptie audioprothésiste admission après licence 2027 calendrier date limite"
+  },
+  {
+   "id": "q228",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "orthophonie orthoptie audioprothésiste admission après licence retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q229",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "pharmacie reconversion après PASS passerelle 2027 calendrier date limite"
+  },
+  {
+   "id": "q230",
+   "lang": "fr",
+   "discipline": "sante",
+   "topic": "reorientation",
+   "query": "pharmacie reconversion après PASS passerelle retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q231",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "admission_directe_l2_l3",
+   "query": "admission directe L3 droit eCandidat dossier titulaire BTS 2027 calendrier date limite"
+  },
+  {
+   "id": "q232",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "admission_directe_l2_l3",
+   "query": "admission directe L3 droit eCandidat dossier titulaire BTS retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q233",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "magistere",
+   "query": "magistère juriste d'affaires DJCE admission 2027 calendrier date limite"
+  },
+  {
+   "id": "q234",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "magistere",
+   "query": "magistère juriste d'affaires DJCE admission retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q235",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "magistere",
+   "query": "magistère droit sélection après L2 dossier 2027 calendrier date limite"
+  },
+  {
+   "id": "q236",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "magistere",
+   "query": "magistère droit sélection après L2 dossier retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q237",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "doubles_licences",
+   "query": "double licence droit économie admission Parcoursup 2027 calendrier date limite"
+  },
+  {
+   "id": "q238",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "doubles_licences",
+   "query": "double licence droit économie admission Parcoursup retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q239",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "doubles_licences",
+   "query": "double licence droit langues droit anglais droit allemand 2027 calendrier date limite"
+  },
+  {
+   "id": "q240",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "doubles_licences",
+   "query": "double licence droit langues droit anglais droit allemand retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q241",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "CRFPA examen d'accès centre régional formation professionnelle avocats conditions 2027 calendrier date limite"
+  },
+  {
+   "id": "q242",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "CRFPA examen d'accès centre régional formation professionnelle avocats conditions retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q243",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "Institut d'études judiciaires IEJ préparation concours magistrature 2027 calendrier date limite"
+  },
+  {
+   "id": "q244",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "Institut d'études judiciaires IEJ préparation concours magistrature retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q245",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "ENM concours étudiants admission conditions diplôme 2027 calendrier date limite"
+  },
+  {
+   "id": "q246",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "concours_universitaires",
+   "query": "ENM concours étudiants admission conditions diplôme retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q247",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "admission_directe_l2_l3",
+   "query": "capacité en droit accès licence sans bac 2027 calendrier date limite"
+  },
+  {
+   "id": "q248",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "admission_directe_l2_l3",
+   "query": "capacité en droit accès licence sans bac retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q249",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "reorientation",
+   "query": "réorientation vers le droit après CPGE 2027 calendrier date limite"
+  },
+  {
+   "id": "q250",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "reorientation",
+   "query": "réorientation vers le droit après CPGE retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q251",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "candidat_libre",
+   "query": "examens candidat libre droit licence inscription 2027 calendrier date limite"
+  },
+  {
+   "id": "q252",
+   "lang": "fr",
+   "discipline": "droit",
+   "topic": "candidat_libre",
+   "query": "examens candidat libre droit licence inscription retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q253",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "admission_directe_l2_l3",
+   "query": "admission directe L3 informatique BUT licence candidature 2027 calendrier date limite"
+  },
+  {
+   "id": "q254",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "admission_directe_l2_l3",
+   "query": "admission directe L3 informatique BUT licence candidature retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q255",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "magistere",
+   "query": "magistère informatique ENS Rennes ENS Lyon admission sur dossier 2027 calendrier date limite"
+  },
+  {
+   "id": "q256",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "magistere",
+   "query": "magistère informatique ENS Rennes ENS Lyon admission sur dossier retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q257",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "doubles_licences",
+   "query": "double licence maths-info admission 2027 calendrier date limite"
+  },
+  {
+   "id": "q258",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "doubles_licences",
+   "query": "double licence maths-info admission retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q259",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "cmi",
+   "query": "cursus master en ingénierie informatique CMI admission 2027 calendrier date limite"
+  },
+  {
+   "id": "q260",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "cmi",
+   "query": "cursus master en ingénierie informatique CMI admission retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q261",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "hors_parcoursup",
+   "query": "école 42 admission piscine hors Parcoursup 2027 calendrier date limite"
+  },
+  {
+   "id": "q262",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "hors_parcoursup",
+   "query": "école 42 admission piscine hors Parcoursup retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q263",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "hors_parcoursup",
+   "query": "Epitech Epita admission sur titre bac+2 intégration 2027 calendrier date limite"
+  },
+  {
+   "id": "q264",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "hors_parcoursup",
+   "query": "Epitech Epita admission sur titre bac+2 intégration retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q265",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "but_vers_ecole",
+   "query": "BUT informatique poursuite d'études école d'ingénieurs admission sur titre 2027 calendrier date limite"
+  },
+  {
+   "id": "q266",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "but_vers_ecole",
+   "query": "BUT informatique poursuite d'études école d'ingénieurs admission sur titre retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q267",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "reorientation",
+   "query": "reconversion développeur master informatique admission non-informaticiens 2027 calendrier date limite"
+  },
+  {
+   "id": "q268",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "reorientation",
+   "query": "reconversion développeur master informatique admission non-informaticiens retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q269",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "reorientation",
+   "query": "licence informatique accès rentrée de février 2027 calendrier date limite"
+  },
+  {
+   "id": "q270",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "reorientation",
+   "query": "licence informatique accès rentrée de février retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q271",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "concours_universitaires",
+   "query": "concours ENS informatique voie universitaire 2027 calendrier date limite"
+  },
+  {
+   "id": "q272",
+   "lang": "fr",
+   "discipline": "informatique",
+   "topic": "concours_universitaires",
+   "query": "concours ENS informatique voie universitaire retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q273",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "magistere",
+   "query": "magistère mathématiques Orsay Lyon Rennes admission 2027 calendrier date limite"
+  },
+  {
+   "id": "q274",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "magistere",
+   "query": "magistère mathématiques Orsay Lyon Rennes admission retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q275",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "cpge_vers_universite",
+   "query": "équivalence CPGE licence mathématiques crédits ECTS L3 2027 calendrier date limite"
+  },
+  {
+   "id": "q276",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "cpge_vers_universite",
+   "query": "équivalence CPGE licence mathématiques crédits ECTS L3 retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q277",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "concours_universitaires",
+   "query": "agrégation concours candidat libre mathématiques 2027 calendrier date limite"
+  },
+  {
+   "id": "q278",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "concours_universitaires",
+   "query": "agrégation concours candidat libre mathématiques retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q279",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "cmi",
+   "query": "CMI mathématiques réseau FIGURE 2027 calendrier date limite"
+  },
+  {
+   "id": "q280",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "cmi",
+   "query": "CMI mathématiques réseau FIGURE retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q281",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "concours_universitaires",
+   "query": "ENS Ulm concours voie universitaire sélection sur dossier mathématiques 2027 calendrier date limite"
+  },
+  {
+   "id": "q282",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "concours_universitaires",
+   "query": "ENS Ulm concours voie universitaire sélection sur dossier mathématiques retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q283",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "reorientation",
+   "query": "master MAPI3 maths appliquées passerelle 2027 calendrier date limite"
+  },
+  {
+   "id": "q284",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "reorientation",
+   "query": "master MAPI3 maths appliquées passerelle retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q285",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "transfert_international",
+   "query": "prépa France vers université étrangère mathématiques 2027 calendrier date limite"
+  },
+  {
+   "id": "q286",
+   "lang": "fr",
+   "discipline": "mathematiques",
+   "topic": "transfert_international",
+   "query": "prépa France vers université étrangère mathématiques retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q287",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "cmi",
+   "query": "CMI cursus master ingénierie physique chimie biologie liste 2027 calendrier date limite"
+  },
+  {
+   "id": "q288",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "cmi",
+   "query": "CMI cursus master ingénierie physique chimie biologie liste retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q289",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "magistere",
+   "query": "magistère de physique Orsay admission 2027 calendrier date limite"
+  },
+  {
+   "id": "q290",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "magistere",
+   "query": "magistère de physique Orsay admission retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q291",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "admission_directe_l2_l3",
+   "query": "admission L3 sciences titulaire BTS BUT dossier 2027 calendrier date limite"
+  },
+  {
+   "id": "q292",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "admission_directe_l2_l3",
+   "query": "admission L3 sciences titulaire BTS BUT dossier retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q293",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "but_vers_ecole",
+   "query": "BUT chimie biologie poursuite études école d'ingénieur agro admission 2027 calendrier date limite"
+  },
+  {
+   "id": "q294",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "but_vers_ecole",
+   "query": "BUT chimie biologie poursuite études école d'ingénieur agro admission retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q295",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "cpge_vers_universite",
+   "query": "passerelle CPGE BCPST vers licence biologie L3 2027 calendrier date limite"
+  },
+  {
+   "id": "q296",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "cpge_vers_universite",
+   "query": "passerelle CPGE BCPST vers licence biologie L3 retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q297",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "concours_universitaires",
+   "query": "concours agro véto post-licence admission sur titre 2027 calendrier date limite"
+  },
+  {
+   "id": "q298",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "concours_universitaires",
+   "query": "concours agro véto post-licence admission sur titre retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q299",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "concours_universitaires",
+   "query": "concours G2E ENSA ENVT admission sur titre université 2027 calendrier date limite"
+  },
+  {
+   "id": "q300",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "concours_universitaires",
+   "query": "concours G2E ENSA ENVT admission sur titre université retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q301",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "reorientation",
+   "query": "double licence sciences humanités ou sciences-géographie 2027 calendrier date limite"
+  },
+  {
+   "id": "q302",
+   "lang": "fr",
+   "discipline": "sciences",
+   "topic": "reorientation",
+   "query": "double licence sciences humanités ou sciences-géographie retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q303",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "doubles_licences",
+   "query": "double licence lettres histoire LLCER sélection 2027 calendrier date limite"
+  },
+  {
+   "id": "q304",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "doubles_licences",
+   "query": "double licence lettres histoire LLCER sélection retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q305",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "concours_universitaires",
+   "query": "concours ENS lettres B/L candidat universitaire 2027 calendrier date limite"
+  },
+  {
+   "id": "q306",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "concours_universitaires",
+   "query": "concours ENS lettres B/L candidat universitaire retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q307",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "magistere",
+   "query": "magistère de sociologie psychologie admission 2027 calendrier date limite"
+  },
+  {
+   "id": "q308",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "magistere",
+   "query": "magistère de sociologie psychologie admission retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q309",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "admission_directe_l2_l3",
+   "query": "licence psychologie admission L3 candidature 2027 calendrier date limite"
+  },
+  {
+   "id": "q310",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "admission_directe_l2_l3",
+   "query": "licence psychologie admission L3 candidature retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q311",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "reorientation",
+   "query": "réorientation en L2 histoire géographie après prépa 2027 calendrier date limite"
+  },
+  {
+   "id": "q312",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "reorientation",
+   "query": "réorientation en L2 histoire géographie après prépa retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q313",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "hors_parcoursup",
+   "query": "école du Louvre admission concours 2027 calendrier date limite"
+  },
+  {
+   "id": "q314",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "hors_parcoursup",
+   "query": "école du Louvre admission concours retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q315",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "hors_parcoursup",
+   "query": "école de traduction ESIT ISIT admission concours 2027 calendrier date limite"
+  },
+  {
+   "id": "q316",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "hors_parcoursup",
+   "query": "école de traduction ESIT ISIT admission concours retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q317",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "international",
+   "query": "licence LEA études à l'étranger semestre 2027 calendrier date limite"
+  },
+  {
+   "id": "q318",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "international",
+   "query": "licence LEA études à l'étranger semestre retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q319",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "concours_universitaires",
+   "query": "CAPES agrégation lettres candidat libre inscription 2027 calendrier date limite"
+  },
+  {
+   "id": "q320",
+   "lang": "fr",
+   "discipline": "lettres-langues-shs",
+   "topic": "concours_universitaires",
+   "query": "CAPES agrégation lettres candidat libre inscription retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q321",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "dn_made",
+   "query": "DN MADE admission en deuxième année passerelle 2027 calendrier date limite"
+  },
+  {
+   "id": "q322",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "dn_made",
+   "query": "DN MADE admission en deuxième année passerelle retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q323",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "école nationale supérieure d'architecture admission cours de cursus 2027 calendrier date limite"
+  },
+  {
+   "id": "q324",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "école nationale supérieure d'architecture admission cours de cursus retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q325",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "ENSA Parcoursup admission procédure dossier 2027 calendrier date limite"
+  },
+  {
+   "id": "q326",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "ENSA Parcoursup admission procédure dossier retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q327",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "habilitation HMONP admission architecte diplômé 2027 calendrier date limite"
+  },
+  {
+   "id": "q328",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "architecture",
+   "query": "habilitation HMONP admission architecte diplômé retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q329",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "dn_made",
+   "query": "DSAA diplôme supérieur d'arts appliqués admission après DN MADE 2027 calendrier date limite"
+  },
+  {
+   "id": "q330",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "dn_made",
+   "query": "DSAA diplôme supérieur d'arts appliqués admission après DN MADE retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q331",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "concours_universitaires",
+   "query": "école des Beaux-Arts concours entrée en année 2 ou 3 2027 calendrier date limite"
+  },
+  {
+   "id": "q332",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "concours_universitaires",
+   "query": "école des Beaux-Arts concours entrée en année 2 ou 3 retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q333",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "reorientation",
+   "query": "passerelle licence vers école d'architecture 2027 calendrier date limite"
+  },
+  {
+   "id": "q334",
+   "lang": "fr",
+   "discipline": "architecture-art-design",
+   "topic": "reorientation",
+   "query": "passerelle licence vers école d'architecture retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q335",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Québec université admission avancée étudiants français crédits équivalence 2027 calendrier date limite"
+  },
+  {
+   "id": "q336",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Québec université admission avancée étudiants français crédits équivalence retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q337",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Belgique université inscription étudiant français quota résidents non-résidents 2027 calendrier date limite"
+  },
+  {
+   "id": "q338",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Belgique université inscription étudiant français quota résidents non-résidents retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q339",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Suisse EPFL admission étudiant français bac conditions 2027 calendrier date limite"
+  },
+  {
+   "id": "q340",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Suisse EPFL admission étudiant français bac conditions retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q341",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "UK university advanced entry year 2 French students 2027 calendrier date limite"
+  },
+  {
+   "id": "q342",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "UK university advanced entry year 2 French students retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q343",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "erasmus",
+   "query": "Erasmus ECTS reconnaissance crédits retour France 2027 calendrier date limite"
+  },
+  {
+   "id": "q344",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "erasmus",
+   "query": "Erasmus ECTS reconnaissance crédits retour France retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q345",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Campus France études à l'étranger étudiant français financement 2027 calendrier date limite"
+  },
+  {
+   "id": "q346",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Campus France études à l'étranger étudiant français financement retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q347",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Pays-Bas Allemagne université programme anglais étudiants français admission 2027 calendrier date limite"
+  },
+  {
+   "id": "q348",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "Pays-Bas Allemagne université programme anglais étudiants français admission retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q349",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "bourses",
+   "query": "bourse mobilité internationale Erasmus+ montant critères 2027 calendrier date limite"
+  },
+  {
+   "id": "q350",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "bourses",
+   "query": "bourse mobilité internationale Erasmus+ montant critères retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q351",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "bourses",
+   "query": "bourse Eiffel master doctorat niveau 2027 calendrier date limite"
+  },
+  {
+   "id": "q352",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "bourses",
+   "query": "bourse Eiffel master doctorat niveau retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q353",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "études au Canada hors Québec étudiant français équivalence diplôme 2027 calendrier date limite"
+  },
+  {
+   "id": "q354",
+   "lang": "fr",
+   "discipline": "international",
+   "topic": "transfert_international",
+   "query": "études au Canada hors Québec étudiant français équivalence diplôme retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q355",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "bourse sur critères sociaux CROUS échelons conditions 2027 calendrier date limite"
+  },
+  {
+   "id": "q356",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "bourse sur critères sociaux CROUS échelons conditions retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q357",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "aide au mérite CROUS conditions mention très bien 2027 calendrier date limite"
+  },
+  {
+   "id": "q358",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "aide au mérite CROUS conditions mention très bien retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q359",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "aide mobilité master CROUS 2027 calendrier date limite"
+  },
+  {
+   "id": "q360",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "bourses",
+   "query": "aide mobilité master CROUS retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q361",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "rentrée décalée février université licence 2027 calendrier date limite"
+  },
+  {
+   "id": "q362",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "rentrée décalée février université licence retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q363",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "semestre 2 entrée licence réorientation janvier 2027 calendrier date limite"
+  },
+  {
+   "id": "q364",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "semestre 2 entrée licence réorientation janvier retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q365",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "dispositif Rebond réorientation licence 2027 calendrier date limite"
+  },
+  {
+   "id": "q366",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "rentree_decalee",
+   "query": "dispositif Rebond réorientation licence retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q367",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "reorientation",
+   "query": "passerelle réorientation en cours d'année étudiant L1 2027 calendrier date limite"
+  },
+  {
+   "id": "q368",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "reorientation",
+   "query": "passerelle réorientation en cours d'année étudiant L1 retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q369",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "DAEU diplôme accès aux études universitaires conditions 2027 calendrier date limite"
+  },
+  {
+   "id": "q370",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "DAEU diplôme accès aux études universitaires conditions retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q371",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "VAE VAPP validation des acquis études supérieures 2027 calendrier date limite"
+  },
+  {
+   "id": "q372",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "VAE VAPP validation des acquis études supérieures retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q373",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "cpge_vers_universite",
+   "query": "CPGE ECTS équivalence licence convention université 2027 calendrier date limite"
+  },
+  {
+   "id": "q374",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "cpge_vers_universite",
+   "query": "CPGE ECTS équivalence licence convention université retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q375",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "but_vers_ecole",
+   "query": "admission parallèle après BUT écoles ingénieur commerce 2027 calendrier date limite"
+  },
+  {
+   "id": "q376",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "but_vers_ecole",
+   "query": "admission parallèle après BUT écoles ingénieur commerce retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q377",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "admission_parallele",
+   "query": "admissions parallèles bac+2 bac+3 écoles liste 2027 calendrier date limite"
+  },
+  {
+   "id": "q378",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "admission_parallele",
+   "query": "admissions parallèles bac+2 bac+3 écoles liste retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q379",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "ast",
+   "query": "admission sur titre AST écoles d'ingénieurs concours 2027 calendrier date limite"
+  },
+  {
+   "id": "q380",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "ast",
+   "query": "admission sur titre AST écoles d'ingénieurs concours retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q381",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "geiuniv",
+   "query": "GEI-UNIV concours universitaires admission écoles d'ingénieurs 2027 calendrier date limite"
+  },
+  {
+   "id": "q382",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "geiuniv",
+   "query": "GEI-UNIV concours universitaires admission écoles d'ingénieurs retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q383",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "candidat_libre",
+   "query": "concours ENS candidat libre conditions 2027 calendrier date limite"
+  },
+  {
+   "id": "q384",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "candidat_libre",
+   "query": "concours ENS candidat libre conditions retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q385",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "apprentissage",
+   "query": "contrat d'apprentissage licence professionnelle admission 2027 calendrier date limite"
+  },
+  {
+   "id": "q386",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "apprentissage",
+   "query": "contrat d'apprentissage licence professionnelle admission retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q387",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "reorientation",
+   "query": "service d'orientation université accompagnement réorientation 2027 calendrier date limite"
+  },
+  {
+   "id": "q388",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "reorientation",
+   "query": "service d'orientation université accompagnement réorientation retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q389",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "formations hors Parcoursup bachelor liste 2027 calendrier date limite"
+  },
+  {
+   "id": "q390",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "hors_parcoursup",
+   "query": "formations hors Parcoursup bachelor liste retour d'expérience forum étudiants"
+  },
+  {
+   "id": "q391",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "passerelles",
+   "query": "passerelle IEP Sciences Po admission parallèle 2027 calendrier date limite"
+  },
+  {
+   "id": "q392",
+   "lang": "fr",
+   "discipline": "transverse",
+   "topic": "passerelles",
+   "query": "passerelle IEP Sciences Po admission parallèle retour d'expérience forum étudiants"
+  }
+ ]
+}
