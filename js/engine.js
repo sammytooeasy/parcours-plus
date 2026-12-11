@@ -64,6 +64,7 @@
       E.SOURCE = "live";
     } catch (liveErr) {
       if (!opts.snapshotUrl) throw liveErr;
+      if (G.console) G.console.warn("Live open data unavailable, using the saved copy:", liveErr && liveErr.message);
       useData(await fetchRows(opts.snapshotUrl));
       E.SOURCE = "snapshot";
     }

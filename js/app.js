@@ -458,7 +458,7 @@
       if (E.CITIES) fill("cities", E.CITIES.keys());
       const lic = E.LIC || [];
       $("stats").textContent = `${lic.length} programmes (licences, LAS and PASS) across ${new Set(lic.map((d) => d.g_ea_lib_vx)).size} universities and other institutions.` +
-        (E.SOURCE === "snapshot" ? ` The live official API did not respond in time, so this is our saved copy of the same official data (downloaded ${E.SNAPSHOT.saved}).` : "");
+        (E.SOURCE === "snapshot" ? ` The live official API was unavailable, so this is our saved copy of the same official data (downloaded ${E.SNAPSHOT.saved}).` : "");
       $("csv").disabled = false;
       explore();
     } catch (e) {

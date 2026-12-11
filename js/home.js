@@ -53,7 +53,8 @@
   const cats = $("cats");
   function pool() {
     const test = CATS.find(c => c[0] === cat)[2];
-    const v = [...VERIFIED.values()].map(x => ({ name: x.sc, types: new Set(), verified: true }));
+    const TYPE = { com: "Ecole de Commerce", ing: "Ecole d'Ingénieur" };
+    const v = [...VERIFIED.values()].map(x => ({ name: x.sc, types: new Set([TYPE[x.dom], ...((ALL.get(norm(x.sc)) || {}).types || [])]), verified: true }));
     const o = [...ALL.values()].filter(x => !VERIFIED.has(norm(x.name)));
     return [...v, ...o].filter(test);
   }
@@ -78,8 +79,8 @@
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(rows => { rows.forEach(r => { const k = norm(r.g_ea_lib_vx); if (!k) return; (ALL.get(k) || ALL.set(k, { name: r.g_ea_lib_vx, types: new Set() }).get(k)).types.add(r.fili); }); fillList(); describe(); })
     .catch(() => { hint.textContent = "Only institutions with a documented roadmap can be searched right now."; });
-  (function progs() {   // disciplines become filterable once the engine's official dataset is loaded
-    if (!E.ready) return setTimeout(progs, 400);
+  (function progs(n = 0) {   // disciplines become filterable once the engine's official dataset is loaded
+    if (!E.ready) return n < 150 ? setTimeout(() => progs(n + 1), 400) : undefined;
     E.DATA.forEach(d => { const k = norm(d.g_ea_lib_vx); (PROGS.get(k) || PROGS.set(k, new Set()).get(k)).add(norm(d.fil_lib_voe_acc)); });
     fillList();
   })();
@@ -318,7 +319,9 @@
       const n = chipEl(c.logo); c.el.innerHTML = n.innerHTML; c.fading = false;
     }, 400);
   }
+  let raf = 0;
   function tick(now) {
+    raf = 0;
     if (!running || document.hidden || mode() === "marquee") return;
     const dt = Math.min(.05, (now - last) / 1000); last = now;
     const t = now / 1000;
@@ -326,9 +329,9 @@
     hideOverlaps();
     if ((nextComet -= dt) <= 0) { if (svg.querySelectorAll(".c").length < 2) comet(); nextComet = 3.2; }
     if ((swapT -= dt) <= 0) { swap(); swapT = 20; }
-    requestAnimationFrame(tick);
+    raf = requestAnimationFrame(tick);
   }
-  const start = () => { if (reduce) return; last = performance.now(); requestAnimationFrame(tick); };
+  const start = () => { if (reduce || raf) return; last = performance.now(); raf = requestAnimationFrame(tick); };
   fetch("assets/logos/credits.json").then(r => r.json()).then(list => {
     logos = list;
     build(); start();
