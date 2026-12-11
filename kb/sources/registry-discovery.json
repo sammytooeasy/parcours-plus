@@ -634,6 +634,50 @@
       "excerpt": "CPES : cursus en 3 ans associant un lycée à CPGE et un établissement supérieur, licence à l'issue, environ 40 % de boursiers par promotion ; candidature via Parcoursup.",
       "official": true,
       "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-sorbonne-sciences-doubles-licences",
+      "url": "https://sciences.sorbonne-universite.fr/formation-sciences/candidatures-et-inscriptions/licences/doubles-licences-et-doubles-cursus",
+      "title": "Doubles licences et doubles cursus (Sorbonne Université, Faculté des Sciences et Ingénierie)",
+      "publisher": "Sorbonne Université",
+      "academic_year": "campagne 2027",
+      "excerpt": "Doubles licences avec la Faculté des Lettres (Lettres-Informatique, Sciences-Allemand, Sciences-Histoire, Sciences-Musicologie, Sciences-Philosophie) : candidature Parcoursup du 18 janvier au 11 mars 2027 inclus ; formations sélectives.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-uparis-dl-maths-physique",
+      "url": "https://odf.u-paris.fr/fr/offre-de-formation/double-licence-XAA/sciences-technologies-sante-STS/mathematiques-K44ISYE5/double-licence-mathematiques-physique-KYO8PHZS.html",
+      "title": "Double licence Mathématiques-Physique (Université Paris Cité), offre de formation",
+      "publisher": "Université Paris Cité",
+      "academic_year": "2026-2027",
+      "excerpt": "Formation sélective sur dossier (entretien éventuel) ; capacité Parcoursup 16 places en L1 ; entrée en 2e ou 3e année possible mais marginale (ex. CPGE MP) via e-candidat.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-paris1-mriae",
+      "url": "https://formations.pantheonsorbonne.fr/fr/catalogue-des-formations/magistere-MAG/magisteres-KBTHNSKH/magistere-relations-internationales-et-action-a-l-etranger-mriae-KBTHQ50F.html",
+      "title": "Magistère Relations internationales et action à l'étranger (MRIAE), Paris 1",
+      "publisher": "Université Paris 1 Panthéon-Sorbonne",
+      "academic_year": "2026-2027",
+      "excerpt": "Cursus de trois ans accessible au sortir d'une Licence 2 ou d'une Licence 3 au minimum (ou équivalents) ; secrétariat mriae@univ-paris1.fr.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-epfl-bachelor-page",
+      "url": "https://www.epfl.ch/education/admission/bachelor/",
+      "title": "EPFL : admission au bachelor (titres secondaires UE/AELE)",
+      "publisher": "EPFL",
+      "academic_year": "2027-2028",
+      "excerpt": "Certificat de formation générale scientifique ; notes finales en maths et physique et moyenne générale d'au moins 80 % du maximum ; classement par moyenne ; français B2 requis (C1 recommandé) ; 3000 places en 1re année.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
     }
   ]
 }

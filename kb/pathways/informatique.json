@@ -1,290 +1,319 @@
 {
- "discipline": "informatique",
- "opportunities": [
-  {
-   "id": "informatique-l3-cote-azur-cpge-l2",
-   "type": "admission_directe_l2_l3",
-   "title": "Admission en L3 Informatique à l'Université Côte d'Azur (L2 informatique ou 2 ans de CPGE scientifique)",
-   "summary": "Admission en L3 pour les titulaires d'une L2 Informatique validée ; les élèves ayant fait deux années de CPGE scientifique peuvent être admis en L3 (ou orientés en L2) après examen du dossier ; candidature par eCandidat.",
-   "from": {
-    "level": "bac+2",
-    "requirement": "L2 Informatique validée ou 2 ans de CPGE scientifique"
-   },
-   "to": {
-    "institution_id": "inst-universite-cote-azur",
-    "programme": "Licence Informatique",
-    "entry_level": "L3"
-   },
-   "eligibility": [
+  "discipline": "informatique",
+  "opportunities": [
     {
-     "text": "Prérequis L3 : avoir validé une L2 Informatique.",
-     "source_id": "src-d-ucoteazur-info"
+      "id": "informatique-l3-cote-azur-cpge-l2",
+      "type": "admission_directe_l2_l3",
+      "title": "Admission en L3 Informatique à l'Université Côte d'Azur (L2 informatique ou 2 ans de CPGE scientifique)",
+      "summary": "Admission en L3 pour les titulaires d'une L2 Informatique validée ; les élèves ayant fait deux années de CPGE scientifique peuvent être admis en L3 (ou orientés en L2) après examen du dossier ; candidature par eCandidat.",
+      "from": {
+        "level": "bac+2",
+        "requirement": "L2 Informatique validée ou 2 ans de CPGE scientifique"
+      },
+      "to": {
+        "institution_id": "inst-universite-cote-azur",
+        "programme": "Licence Informatique",
+        "entry_level": "L3"
+      },
+      "eligibility": [
+        {
+          "text": "Prérequis L3 : avoir validé une L2 Informatique.",
+          "source_id": "src-d-ucoteazur-info"
+        },
+        {
+          "text": "Deux années de CPGE scientifique : admission en L3 ou réorientation en L2 après examen du dossier.",
+          "source_id": "src-d-ucoteazur-info"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Candidature sur eCandidat UNICA pour les candidats français ou européens (dates L2 et L3 « à venir » à la date de vérification).",
+          "source_id": "src-d-ucoteazur-info"
+        }
+      ],
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2027-2028",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
     },
     {
-     "text": "Deux années de CPGE scientifique : admission en L3 ou réorientation en L2 après examen du dossier.",
-     "source_id": "src-d-ucoteazur-info"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Candidature sur eCandidat UNICA pour les candidats français ou européens (dates L2 et L3 « à venir » à la date de vérification).",
-     "source_id": "src-d-ucoteazur-info"
-    }
-   ],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2027-2028",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "informatique-l3-dauphine-imdd",
-   "type": "admission_directe_l2_l3",
-   "title": "L3 Informatique et mathématiques pour la décision et les données (Dauphine-PSL) : admission en L3",
-   "summary": "Admission de droit après la L2 Mathématiques-Informatique de Dauphine ; candidats extérieurs (bac+2 sciences/informatique, DUT, BTS, élèves de CPGE) sur dossier via MyCandidature.",
-   "from": {
-    "level": "bac+2",
-    "requirement": "Bac+2 120 ECTS en sciences/informatique, DUT/BTS ou CPGE scientifique ou commerciale"
-   },
-   "to": {
-    "institution_id": "inst-dauphine-psl",
-    "programme": "L3 Informatique et mathématiques pour la décision et les données",
-    "entry_level": "L3"
-   },
-   "eligibility": [
-    {
-     "text": "Admission de droit pour les étudiants ayant validé la L2 Mathématiques-Informatique ; bac+2 de 120 ECTS (dont DUT, BTS) en sciences ou informatique ; élèves de CPGE scientifiques ou commerciales.",
-     "source_id": "src-d-dauphine-l3-imdd"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Pour les candidats extérieurs : candidature en ligne MyCandidature puis décision d'admissibilité sur dossier.",
-     "source_id": "src-d-dauphine-l3-imdd"
-    }
-   ],
-   "dates": [
-    {
-     "label": "Ouverture de la candidature 2027",
-     "date": "2027-03-26",
-     "source_id": "src-d-dauphine-l3-imdd"
+      "id": "informatique-l3-dauphine-imdd",
+      "type": "admission_directe_l2_l3",
+      "title": "L3 Informatique et mathématiques pour la décision et les données (Dauphine-PSL) : admission en L3",
+      "summary": "Admission de droit après la L2 Mathématiques-Informatique de Dauphine ; candidats extérieurs (bac+2 sciences/informatique, DUT, BTS, élèves de CPGE) sur dossier via MyCandidature.",
+      "from": {
+        "level": "bac+2",
+        "requirement": "Bac+2 120 ECTS en sciences/informatique, DUT/BTS ou CPGE scientifique ou commerciale"
+      },
+      "to": {
+        "institution_id": "inst-dauphine-psl",
+        "programme": "L3 Informatique et mathématiques pour la décision et les données",
+        "entry_level": "L3"
+      },
+      "eligibility": [
+        {
+          "text": "Admission de droit pour les étudiants ayant validé la L2 Mathématiques-Informatique ; bac+2 de 120 ECTS (dont DUT, BTS) en sciences ou informatique ; élèves de CPGE scientifiques ou commerciales.",
+          "source_id": "src-d-dauphine-l3-imdd"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Pour les candidats extérieurs : candidature en ligne MyCandidature puis décision d'admissibilité sur dossier.",
+          "source_id": "src-d-dauphine-l3-imdd"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Ouverture de la candidature 2027",
+          "date": "2027-03-26",
+          "source_id": "src-d-dauphine-l3-imdd"
+        },
+        {
+          "label": "Clôture de la candidature 2027",
+          "date": "2027-05-24",
+          "source_id": "src-d-dauphine-l3-imdd"
+        }
+      ],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2027-2028",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
     },
     {
-     "label": "Clôture de la candidature 2027",
-     "date": "2027-05-24",
-     "source_id": "src-d-dauphine-l3-imdd"
-    }
-   ],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2027-2028",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "informatique-l3-miage-alternance-saclay",
-   "type": "apprentissage",
-   "title": "L3 Informatique-MIAGE par alternance (Paris-Saclay, 25 places)",
-   "summary": "Troisième année de licence en apprentissage, 25 places, candidature E-candidat du 16 février au 16 avril 2026 ; programme du 1er septembre 2026 au 30 juin 2027 (dates indicatives).",
-   "from": {
-    "level": "bac+2",
-    "requirement": "Prérequis non affichés dans la page consultée"
-   },
-   "to": {
-    "institution_id": "inst-universite-paris-saclay",
-    "programme": "L3 Informatique-MIAGE par alternance",
-    "entry_level": "L3"
-   },
-   "eligibility": [
-    {
-     "text": "Formation en apprentissage dispensée à Orsay ; candidature via la plateforme E-candidat ; les prérequis détaillés ne sont pas visibles sur la page consultée.",
-     "source_id": "src-d-saclay-miage-alt"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Capacité d'accueil : 25 places ; candidature du 16/02/2026 au 16/04/2026.",
-     "source_id": "src-d-saclay-miage-alt"
-    }
-   ],
-   "dates": [
-    {
-     "label": "Ouverture E-candidat",
-     "date": "2026-02-16",
-     "source_id": "src-d-saclay-miage-alt"
+      "id": "informatique-l3-miage-alternance-saclay",
+      "type": "apprentissage",
+      "title": "L3 Informatique-MIAGE par alternance (Paris-Saclay, 25 places)",
+      "summary": "Troisième année de licence en apprentissage, 25 places, candidature E-candidat du 16 février au 16 avril 2026 ; programme du 1er septembre 2026 au 30 juin 2027 (dates indicatives).",
+      "from": {
+        "level": "bac+2",
+        "requirement": "Prérequis non affichés dans la page consultée"
+      },
+      "to": {
+        "institution_id": "inst-universite-paris-saclay",
+        "programme": "L3 Informatique-MIAGE par alternance",
+        "entry_level": "L3"
+      },
+      "eligibility": [
+        {
+          "text": "Formation en apprentissage dispensée à Orsay ; candidature via la plateforme E-candidat ; les prérequis détaillés ne sont pas visibles sur la page consultée.",
+          "source_id": "src-d-saclay-miage-alt"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Capacité d'accueil : 25 places ; candidature du 16/02/2026 au 16/04/2026.",
+          "source_id": "src-d-saclay-miage-alt"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Ouverture E-candidat",
+          "date": "2026-02-16",
+          "source_id": "src-d-saclay-miage-alt"
+        },
+        {
+          "label": "Clôture E-candidat",
+          "date": "2026-04-16",
+          "source_id": "src-d-saclay-miage-alt"
+        }
+      ],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [
+        {
+          "label": "Places offertes",
+          "value": "25",
+          "year": 2026,
+          "source_id": "src-d-saclay-miage-alt"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; prérequis à confirmer sur la brochure"
+        }
+      ]
     },
     {
-     "label": "Clôture E-candidat",
-     "date": "2026-04-16",
-     "source_id": "src-d-saclay-miage-alt"
-    }
-   ],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [
-    {
-     "label": "Places offertes",
-     "value": "25",
-     "year": 2026,
-     "source_id": "src-d-saclay-miage-alt"
-    }
-   ],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; prérequis à confirmer sur la brochure"
-    }
-   ]
-  },
-  {
-   "id": "informatique-ecole-42-piscine",
-   "type": "hors_parcoursup",
-   "title": "École 42 : formation en informatique sans diplôme ni frais, par jeux en ligne et piscine d'un mois",
-   "summary": "Recrutement hors Parcoursup : jeux en ligne dès 18 ans, rencontre puis piscine d'un mois ; pas de diplôme requis, pas de limite d'âge, gratuit selon le site de l'école.",
-   "from": {
-    "level": "bac ou sans bac",
-    "requirement": "Aucun diplôme requis"
-   },
-   "to": {
-    "institution_id": "inst-42",
-    "programme": "Cursus 42",
-    "entry_level": "Entrée directe"
-   },
-   "eligibility": [],
-   "procedure": [],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": null,
-   "status": "DISCOVERED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": null,
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; page officielle non datée ; calendrier des piscines et places non relevés"
-    }
-   ]
-  },
-  {
-   "id": "informatique-l2-cote-azur-l1-cpge",
-   "type": "admission_directe_l2_l3",
-   "title": "Admission en L2 Informatique à Université Côte d'Azur (L1 validée ou 1 an de CPGE)",
-   "summary": "Admission en L2 avec 60 ECTS d'une L1 Informatique ; une L1 à dominante maths ou info validée est étudiée ; une année de CPGE scientifique peut mener en L2 après examen du dossier.",
-   "from": {
-    "level": "bac+1",
-    "requirement": "60 ECTS en L1 Informatique ou L1 maths/info ; ou 1 an de CPGE"
-   },
-   "to": {
-    "institution_id": "inst-universite-cote-azur",
-    "programme": "Licence Informatique",
-    "entry_level": "L2"
-   },
-   "eligibility": [
-    {
-     "text": "Prérequis : 60 ECTS dans une L1 Informatique ; toute candidature avec une L1 à dominante mathématique ou informatique validée est étudiée.",
-     "source_id": "src-d-ucoteazur-info"
+      "id": "informatique-ecole-42-piscine",
+      "type": "hors_parcoursup",
+      "title": "École 42 : formation en informatique sans diplôme ni frais, par jeux en ligne et piscine d'un mois",
+      "summary": "Recrutement hors Parcoursup : jeux en ligne, réunion d'information puis piscine d'un mois ; aucun diplôme requis, gratuit ; piscines d'hiver 2027 du 25 janvier au 19 février ou du 1er au 26 mars (début des cours en avril), piscines d'été en juillet-septembre 2027 (début en novembre).",
+      "from": {
+        "level": "bac ou sans bac",
+        "requirement": "Aucun diplôme ni connaissance préalable ; pas de limite d'âge (mineurs : diplôme de fin de lycée ou équivalent)"
+      },
+      "to": {
+        "institution_id": "inst-42",
+        "programme": "Cursus 42",
+        "entry_level": "Entrée directe"
+      },
+      "eligibility": [
+        {
+          "text": "Aucun diplôme requis ni connaissance préalable en programmation ; pas de limite d'âge, mais les mineurs doivent avoir un diplôme de lycée ou équivalent ; jeux en ligne accessibles dès 18 ans ou l'année de terminale.",
+          "source_id": "src-d-42-admissions"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "1) jeux en ligne (The Games), 2) réunion d'information (The Meeting, obligatoire pour s'inscrire à une piscine), 3) piscine d'un mois sur place, résultats deux semaines après, 4) début des cours quelques semaines après la réussite.",
+          "source_id": "src-d-42-admissions"
+        },
+        {
+          "text": "Maximum deux piscines dans une vie, tous campus 42 confondus, avec au moins 300 jours entre les deux.",
+          "source_id": "src-d-42-admissions"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Piscine hiver 2027 (début de la première session)",
+          "date": "2027-01-25",
+          "source_id": "src-d-42-admissions"
+        },
+        {
+          "label": "Piscine hiver 2027 (début de la seconde session)",
+          "date": "2027-03-01",
+          "source_id": "src-d-42-admissions"
+        }
+      ],
+      "cost": {
+        "text": "Formation entièrement gratuite selon le site de l'école.",
+        "source_id": "src-d-42-admissions"
+      },
+      "statistics": [],
+      "academic_year": "2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; page officielle non datée ; calendrier des piscines et places non relevés"
+        },
+        {
+          "date": "2026-12-11",
+          "change": "A2b : vérifié sur 42.fr/en/admissions (piscines 2027, admission, gratuité)"
+        }
+      ]
     },
     {
-     "text": "Une année de CPGE scientifique : admission en L2 ou réorientation en L1 après examen du dossier.",
-     "source_id": "src-d-ucoteazur-info"
-    }
-   ],
-   "procedure": [],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2027-2028",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "informatique-cmi-poitiers",
-   "type": "double_diplome",
-   "title": "CMI Informatique de l'Université de Poitiers (entrée bac, bac+1 ou bac+2)",
-   "summary": "Cursus Master en Ingénierie de cinq ans (300 ECTS), parcours Conception logicielle et Logiciel et big data ; entrée niveau bac via Parcoursup et entretien, ou niveau bac+1 à bac+2 via eCandidat.",
-   "from": {
-    "level": "terminale ou bac+1/+2",
-    "requirement": "Bac scientifique avec bon niveau en maths ; ou L1/L2 informatique"
-   },
-   "to": {
-    "institution_id": "inst-universite-poitiers",
-    "programme": "CMI Informatique",
-    "entry_level": "L1 à L3"
-   },
-   "eligibility": [
-    {
-     "text": "Niveau bac : Parcoursup, admissibilité sur dossier, admission sur entretien ; bac scientifique avec bon niveau en mathématiques (mention AB recommandée au minimum).",
-     "source_id": "src-d-poitiers-cmi-info"
+      "id": "informatique-l2-cote-azur-l1-cpge",
+      "type": "admission_directe_l2_l3",
+      "title": "Admission en L2 Informatique à Université Côte d'Azur (L1 validée ou 1 an de CPGE)",
+      "summary": "Admission en L2 avec 60 ECTS d'une L1 Informatique ; une L1 à dominante maths ou info validée est étudiée ; une année de CPGE scientifique peut mener en L2 après examen du dossier.",
+      "from": {
+        "level": "bac+1",
+        "requirement": "60 ECTS en L1 Informatique ou L1 maths/info ; ou 1 an de CPGE"
+      },
+      "to": {
+        "institution_id": "inst-universite-cote-azur",
+        "programme": "Licence Informatique",
+        "entry_level": "L2"
+      },
+      "eligibility": [
+        {
+          "text": "Prérequis : 60 ECTS dans une L1 Informatique ; toute candidature avec une L1 à dominante mathématique ou informatique validée est étudiée.",
+          "source_id": "src-d-ucoteazur-info"
+        },
+        {
+          "text": "Une année de CPGE scientifique : admission en L2 ou réorientation en L1 après examen du dossier.",
+          "source_id": "src-d-ucoteazur-info"
+        }
+      ],
+      "procedure": [],
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2027-2028",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
     },
     {
-     "text": "Niveau bac+1 à bac+2 : candidature via eCandidat sur la licence support informatique.",
-     "source_id": "src-d-poitiers-cmi-info"
+      "id": "informatique-cmi-poitiers",
+      "type": "double_diplome",
+      "title": "CMI Informatique de l'Université de Poitiers (entrée bac, bac+1 ou bac+2)",
+      "summary": "Cursus Master en Ingénierie de cinq ans (300 ECTS), parcours Conception logicielle et Logiciel et big data ; entrée niveau bac via Parcoursup et entretien, ou niveau bac+1 à bac+2 via eCandidat.",
+      "from": {
+        "level": "terminale ou bac+1/+2",
+        "requirement": "Bac scientifique avec bon niveau en maths ; ou L1/L2 informatique"
+      },
+      "to": {
+        "institution_id": "inst-universite-poitiers",
+        "programme": "CMI Informatique",
+        "entry_level": "L1 à L3"
+      },
+      "eligibility": [
+        {
+          "text": "Niveau bac : Parcoursup, admissibilité sur dossier, admission sur entretien ; bac scientifique avec bon niveau en mathématiques (mention AB recommandée au minimum).",
+          "source_id": "src-d-poitiers-cmi-info"
+        },
+        {
+          "text": "Niveau bac+1 à bac+2 : candidature via eCandidat sur la licence support informatique.",
+          "source_id": "src-d-poitiers-cmi-info"
+        }
+      ],
+      "procedure": [],
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; les dates de candidature figurant sur la fiche sont de 2022 et n'ont pas été reprises"
+        }
+      ]
     }
-   ],
-   "procedure": [],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; les dates de candidature figurant sur la fiche sont de 2022 et n'ont pas été reprises"
-    }
-   ]
-  }
- ]
+  ]
 }

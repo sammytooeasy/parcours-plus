@@ -1,162 +1,267 @@
 {
- "discipline": "sciences",
- "opportunities": [
-  {
-   "id": "sciences-magistere-physique-orsay",
-   "type": "magistere",
-   "title": "Magistère de physique fondamentale d'Orsay (entrée en L3)",
-   "summary": "Cursus sélectif de trois ans à Paris-Saclay recruté sur dossier et entretien après CPGE ou L2 ; candidature sur eCandidat via le parcours LDD3 Magistère de Physique ; deux lettres de recommandation demandées.",
-   "from": {
-    "level": "bac+2",
-    "requirement": "CPGE ou L2 (avec bulletin du 2nd semestre)"
-   },
-   "to": {
-    "institution_id": "inst-universite-paris-saclay",
-    "programme": "Magistère de physique fondamentale",
-    "entry_level": "L3"
-   },
-   "eligibility": [
+  "discipline": "sciences",
+  "opportunities": [
     {
-     "text": "Candidats issus de CPGE ou de L2 ; lettre de motivation, CV, relevés ; lettres de recommandation (2) selon l'origine.",
-     "source_id": "src-d-orsay-magistere-2026"
+      "id": "sciences-magistere-physique-orsay",
+      "type": "magistere",
+      "title": "Magistère de physique fondamentale d'Orsay (entrée en L3)",
+      "summary": "Cursus sélectif de trois ans à Paris-Saclay recruté sur dossier et entretien après CPGE ou L2 ; candidature sur eCandidat via le parcours LDD3 Magistère de Physique ; deux lettres de recommandation demandées.",
+      "from": {
+        "level": "bac+2",
+        "requirement": "CPGE ou L2 (avec bulletin du 2nd semestre)"
+      },
+      "to": {
+        "institution_id": "inst-universite-paris-saclay",
+        "programme": "Magistère de physique fondamentale",
+        "entry_level": "L3"
+      },
+      "eligibility": [
+        {
+          "text": "Candidats issus de CPGE ou de L2 ; lettre de motivation, CV, relevés ; lettres de recommandation (2) selon l'origine.",
+          "source_id": "src-d-orsay-magistere-2026"
+        },
+        {
+          "text": "Les points 3 à 5 (entretien, résultats, confirmation) concernent les seuls candidats retenus.",
+          "source_id": "src-d-orsay-magistere-2026"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Dépôt sur E-candidat du 11 mai au 28 juin 2026 (session 2026) ; dossiers complets avant le 31 mai examinés en priorité, réponse avant le 10 juillet.",
+          "source_id": "src-d-orsay-magistere-2026"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Ouverture eCandidat (session 2026)",
+          "date": "2026-05-11",
+          "source_id": "src-d-orsay-magistere-2026"
+        },
+        {
+          "label": "Fermeture eCandidat (session 2026)",
+          "date": "2026-06-28",
+          "source_id": "src-d-orsay-magistere-2026"
+        }
+      ],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; session 2027 non encore publiée"
+        }
+      ]
     },
     {
-     "text": "Les points 3 à 5 (entretien, résultats, confirmation) concernent les seuls candidats retenus.",
-     "source_id": "src-d-orsay-magistere-2026"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Dépôt sur E-candidat du 11 mai au 28 juin 2026 (session 2026) ; dossiers complets avant le 31 mai examinés en priorité, réponse avant le 10 juillet.",
-     "source_id": "src-d-orsay-magistere-2026"
-    }
-   ],
-   "dates": [
-    {
-     "label": "Ouverture eCandidat (session 2026)",
-     "date": "2026-05-11",
-     "source_id": "src-d-orsay-magistere-2026"
+      "id": "sciences-admission-l3-toulouse-fsi",
+      "type": "admission_directe_l2_l3",
+      "title": "Candidature en L3 à la Faculté Sciences et Ingénierie de Toulouse (eCandidat)",
+      "summary": "La candidature en L3 passe par eCandidat, même sans tous les résultats de l'année en cours ; phase complémentaire pour certaines L3 (physique, EEA, ER, CAPES maths-physique-chimie).",
+      "from": {
+        "level": "bac+2",
+        "requirement": "L2 validée ou équivalent"
+      },
+      "to": {
+        "institution_id": "inst-universite-toulouse",
+        "programme": "L3 de la Faculté Sciences et Ingénierie",
+        "entry_level": "L3"
+      },
+      "eligibility": [
+        {
+          "text": "Il faut candidater même sans avoir obtenu tous les résultats de l'année en cours ; tout dossier incomplet est rejeté.",
+          "source_id": "src-d-utoulouse-l3"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Dépôt eCandidat du 16 mars au 13 mai 2026 (FSI) ; phase complémentaire du 26 mai au 19 juin ou 17 juillet 2026 selon la L3.",
+          "source_id": "src-d-utoulouse-l3"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Dépôt FSI (ouverture)",
+          "date": "2026-03-16",
+          "source_id": "src-d-utoulouse-l3"
+        },
+        {
+          "label": "Dépôt FSI (clôture)",
+          "date": "2026-05-13",
+          "source_id": "src-d-utoulouse-l3"
+        }
+      ],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
     },
     {
-     "label": "Fermeture eCandidat (session 2026)",
-     "date": "2026-06-28",
-     "source_id": "src-d-orsay-magistere-2026"
-    }
-   ],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; session 2027 non encore publiée"
-    }
-   ]
-  },
-  {
-   "id": "sciences-admission-l3-toulouse-fsi",
-   "type": "admission_directe_l2_l3",
-   "title": "Candidature en L3 à la Faculté Sciences et Ingénierie de Toulouse (eCandidat)",
-   "summary": "La candidature en L3 passe par eCandidat, même sans tous les résultats de l'année en cours ; phase complémentaire pour certaines L3 (physique, EEA, ER, CAPES maths-physique-chimie).",
-   "from": {
-    "level": "bac+2",
-    "requirement": "L2 validée ou équivalent"
-   },
-   "to": {
-    "institution_id": "inst-universite-toulouse",
-    "programme": "L3 de la Faculté Sciences et Ingénierie",
-    "entry_level": "L3"
-   },
-   "eligibility": [
-    {
-     "text": "Il faut candidater même sans avoir obtenu tous les résultats de l'année en cours ; tout dossier incomplet est rejeté.",
-     "source_id": "src-d-utoulouse-l3"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Dépôt eCandidat du 16 mars au 13 mai 2026 (FSI) ; phase complémentaire du 26 mai au 19 juin ou 17 juillet 2026 selon la L3.",
-     "source_id": "src-d-utoulouse-l3"
-    }
-   ],
-   "dates": [
-    {
-     "label": "Dépôt FSI (ouverture)",
-     "date": "2026-03-16",
-     "source_id": "src-d-utoulouse-l3"
+      "id": "sciences-cmi-toulouse-fsi",
+      "type": "double_diplome",
+      "title": "Cursus Master en Ingénierie (CMI) à l'Université de Toulouse : label national avec 20 % d'UE supplémentaires",
+      "summary": "Diplôme d'université et label national sur cinq ans (licence-master) ; sélection sur dossier via Parcoursup ou à l'issue du S1 de L1 ; intégration en cours de cursus possible sous conditions de compatibilité.",
+      "from": {
+        "level": "terminale ou L1",
+        "requirement": "Bachelier ou étudiant de L1 (entrée à l'issue du S1)"
+      },
+      "to": {
+        "institution_id": "inst-universite-toulouse",
+        "programme": "CMI (réseau FIGURE)",
+        "entry_level": "L1 ou en cours de cursus"
+      },
+      "eligibility": [
+        {
+          "text": "Sélection sur dossier via Parcoursup, ou exceptionnellement à l'issue du 1er semestre de L1.",
+          "source_id": "src-d-ut3-cmi"
+        },
+        {
+          "text": "Intégration en cours de cursus possible sous conditions de compatibilité des années antérieures.",
+          "source_id": "src-d-ut3-cmi"
+        }
+      ],
+      "procedure": [],
+      "dates": [],
+      "cost": {
+        "text": "Frais supplémentaires d'inscription au DU ; montant non relevé.",
+        "source_id": "src-d-ut3-cmi"
+      },
+      "statistics": [],
+      "academic_year": "2025-2026",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; plaquette non datée précisément ; année à reconfirmer"
+        }
+      ]
     },
     {
-     "label": "Dépôt FSI (clôture)",
-     "date": "2026-05-13",
-     "source_id": "src-d-utoulouse-l3"
-    }
-   ],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "sciences-cmi-toulouse-fsi",
-   "type": "double_diplome",
-   "title": "Cursus Master en Ingénierie (CMI) à l'Université de Toulouse : label national avec 20 % d'UE supplémentaires",
-   "summary": "Diplôme d'université et label national sur cinq ans (licence-master) ; sélection sur dossier via Parcoursup ou à l'issue du S1 de L1 ; intégration en cours de cursus possible sous conditions de compatibilité.",
-   "from": {
-    "level": "terminale ou L1",
-    "requirement": "Bachelier ou étudiant de L1 (entrée à l'issue du S1)"
-   },
-   "to": {
-    "institution_id": "inst-universite-toulouse",
-    "programme": "CMI (réseau FIGURE)",
-    "entry_level": "L1 ou en cours de cursus"
-   },
-   "eligibility": [
-    {
-     "text": "Sélection sur dossier via Parcoursup, ou exceptionnellement à l'issue du 1er semestre de L1.",
-     "source_id": "src-d-ut3-cmi"
+      "id": "sciences-dl-maths-physique-paris-cite-l1-l2-l3",
+      "type": "double_diplome",
+      "title": "Double licence Mathématiques-Physique (Université Paris Cité) : entrée en L1, ou en L2/L3 sur dossier",
+      "summary": "Formation sélective sur dossier (16 places Parcoursup en L1) pour étudiants très solides en maths et physique-chimie ; entrée en 2e ou 3e année possible mais marginale (par exemple CPGE MP), passerelle interne depuis les licences de maths ou de physique après la L1.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Très bons résultats en mathématiques et physique-chimie ; maths expertes fortement recommandées ; L2/L3 : dossier e-candidat"
+      },
+      "to": {
+        "institution_id": "inst-universite-paris-cite",
+        "programme": "Double licence Mathématiques-Physique",
+        "entry_level": "L1 (ou L2/L3)"
+      },
+      "eligibility": [
+        {
+          "text": "Spécialités mathématiques et physique essentielles, maths expertes fortement recommandées ; sélection sur dossier avec entretien éventuel ; charge de travail nettement supérieure à une licence simple.",
+          "source_id": "src-d-uparis-dl-maths-physique"
+        },
+        {
+          "text": "Admission en 2e ou 3e année pour candidats extérieurs sur dossier via e-candidat, de façon marginale (réorientation de CPGE MP citée) ; passerelle interne depuis les licences de maths ou de physique après la L1.",
+          "source_id": "src-d-uparis-dl-maths-physique"
+        }
+      ],
+      "statistics": [
+        {
+          "label": "Capacité Parcoursup L1",
+          "value": "16",
+          "year": 2026,
+          "source_id": "src-d-uparis-dl-maths-physique"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "dates": [],
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     },
     {
-     "text": "Intégration en cours de cursus possible sous conditions de compatibilité des années antérieures.",
-     "source_id": "src-d-ut3-cmi"
+      "id": "sciences-doubles-licences-sciences-lettres-sorbonne-2027",
+      "type": "double_diplome",
+      "title": "Doubles licences Sciences-Histoire / Philosophie / Allemand / Musicologie et Lettres-Informatique (Sorbonne Université) : campagne 2027",
+      "summary": "Doubles licences sélectives de la Faculté des Sciences et Ingénierie avec la Faculté des Lettres, intégrées en 1re année de licence ; candidature Parcoursup du 18 janvier au 11 mars 2027.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Candidature Parcoursup ; procédure spécifique par double licence"
+      },
+      "to": {
+        "institution_id": "inst-sorbonne-universite",
+        "programme": "Doubles licences Sciences-Lettres",
+        "entry_level": "L1"
+      },
+      "eligibility": [
+        {
+          "text": "Formations sélectives intégrées en 1re année de licence, avec procédures de candidature propres ; critères et capacités sur la fiche Parcoursup de chaque double licence (non détaillés sur la page).",
+          "source_id": "src-d-sorbonne-sciences-doubles-licences"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Ouverture de la candidature Parcoursup",
+          "date": "2027-01-18",
+          "source_id": "src-d-sorbonne-sciences-doubles-licences"
+        },
+        {
+          "label": "Clôture de la candidature Parcoursup (inclus)",
+          "date": "2027-03-11",
+          "source_id": "src-d-sorbonne-sciences-doubles-licences"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Une seule inscription administrative, auprès de la Faculté des Sciences et Ingénierie, pour les niveaux L1 à L3. La page présente une incohérence de dates (design hors Parcoursup daté de 2026) : confirmer auprès de la faculté.",
+          "source_id": "src-d-sorbonne-sciences-doubles-licences"
+        }
+      ],
+      "academic_year": "2027-2028",
+      "statistics": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
-   ],
-   "procedure": [],
-   "dates": [],
-   "cost": {
-    "text": "Frais supplémentaires d'inscription au DU ; montant non relevé.",
-    "source_id": "src-d-ut3-cmi"
-   },
-   "statistics": [],
-   "academic_year": "2025-2026",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; plaquette non datée précisément ; année à reconfirmer"
-    }
-   ]
-  }
- ]
+  ]
 }

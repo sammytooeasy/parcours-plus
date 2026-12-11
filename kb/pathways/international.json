@@ -105,6 +105,10 @@
         {
           "text": "L'inscription à l'examen d'admission est restreinte ; frais d'inscription de 150 CHF pour un diplôme étranger.",
           "source_id": "src-d-epfl-exam"
+        },
+        {
+          "text": "Titre de formation générale scientifique ; notes finales en mathématiques et en physique et moyenne générale d'au moins 80 % du maximum ; classement par moyenne générale dans la limite de 3000 places en 1re année.",
+          "source_id": "src-d-epfl-bachelor-page"
         }
       ],
       "procedure": [
@@ -144,6 +148,10 @@
         {
           "date": "2026-12-11",
           "change": "création"
+        },
+        {
+          "date": "2026-12-11",
+          "change": "A2b : seuils de notes (80 %) et plafond de 3000 places ajoutés (page bachelor EPFL)"
         }
       ]
     },

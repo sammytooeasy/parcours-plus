@@ -206,6 +206,50 @@
           "change": "création (A2b)"
         }
       ]
+    },
+    {
+      "id": "shs-magistere-mriae-paris1",
+      "type": "magistere",
+      "title": "Magistère Relations internationales et action à l'étranger (MRIAE, Paris 1) : entrée en L3 ou M1",
+      "summary": "Cursus sélectif de trois ans accessible au sortir d'une L2 ou d'une L3 au minimum (ou équivalents).",
+      "from": {
+        "level": "bac+2/bac+3",
+        "requirement": "L2 ou L3 au minimum, ou équivalents"
+      },
+      "to": {
+        "institution_id": "inst-paris1-pantheon-sorbonne",
+        "programme": "Magistère MRIAE",
+        "entry_level": "Magistère 1 ou 2"
+      },
+      "eligibility": [
+        {
+          "text": "Cursus de trois ans accessible au sortir d'une Licence 2 ou d'une Licence 3 au minimum (ou équivalents).",
+          "source_id": "src-d-paris1-mriae"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Secrétariat : mriae@univ-paris1.fr ; modalités détaillées (dates, pièces) sur le site du programme, non relevées ici.",
+          "source_id": "src-d-paris1-mriae"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "dates": [],
+      "statistics": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
   ]
 }
