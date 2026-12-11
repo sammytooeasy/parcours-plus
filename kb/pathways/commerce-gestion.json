@@ -1,0 +1,1074 @@
+{
+ "discipline": "commerce-gestion",
+ "opportunities": [
+  {
+   "id": "ast-hec-grande-ecole-m1",
+   "type": "admission_sur_titre",
+   "title": "Admission parallèle en M1 du Programme Grande École (HEC Paris)",
+   "summary": "Admission en M1 du Grande Ecole - Master in Management pour les titulaires d'un Bac+3, avec la même procédure pour candidats français et étrangers, en 4 rounds.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Diplôme de niveau Bac+3 (180 ECTS)"
+   },
+   "to": {
+    "institution_id": "inst-hec-paris",
+    "programme": "Grande Ecole - Master in Management",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Ouvert à tous les étudiants titulaires d'un diplôme de niveau Bac+3 (équivalent 180 ECTS).",
+     "source_id": "src-i-hec-admission-parallele"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Formulaire sur le portail d'admission, puis dépôt : lettre de recommandation académique, CV, résultat GMAT/GRE/TAGE MAGE (validité 5 ans), test d'anglais (TOEFL, TOEIC, IELTS ou Cambridge), photo ; frais en ligne ; validation avant la clôture.",
+     "source_id": "src-i-hec-admission-parallele"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Clôture round 1",
+     "date": "2026-10-07",
+     "source_id": "src-i-hec-admission-parallele"
+    },
+    {
+     "label": "Clôture round 2",
+     "date": "2026-11-26",
+     "source_id": "src-i-hec-admission-parallele"
+    },
+    {
+     "label": "Clôture round 3",
+     "date": "2027-02-17",
+     "source_id": "src-i-hec-admission-parallele"
+    },
+    {
+     "label": "Clôture round 4",
+     "date": "2027-04-26",
+     "source_id": "src-i-hec-admission-parallele"
+    },
+    {
+     "label": "Résultats d'admission round 1",
+     "date": "2026-11-19",
+     "source_id": "src-i-hec-admission-parallele"
+    },
+    {
+     "label": "Résultats d'admission round 4",
+     "date": "2027-06-04",
+     "source_id": "src-i-hec-admission-parallele"
+    }
+   ],
+   "cost": {
+    "text": "Frais de dossier : 140 EUR (exonération boursiers CROUS et candidats d'institutions membres CEMS). La version anglaise du site pourrait indiquer un montant différent : non vérifié.",
+    "source_id": "src-i-hec-admission-parallele"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ast-essec-mim-grande-ecole",
+   "type": "admission_sur_titre",
+   "title": "Master in Management (Grande École) en admission sur titre (ESSEC)",
+   "summary": "Admission sur titre au MiM Grande École, filières Intensive (1 an) et Flexible (2-3 ans), sur dossier, test de management, test d'anglais et entretien.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Niveau de diplôme non précisé dans le texte lu"
+   },
+   "to": {
+    "institution_id": "inst-essec",
+    "programme": "Master in Management - Grande École (AST)",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Tests obligatoires : management (GMAT, GRE, TAGE MAGE, CAT) et anglais (TOEIC 850 minimum, IELTS 6,5, TOEFL iBT 95) ; diplôme final exigé à la mi-décembre de l'année d'entrée.",
+     "source_id": "src-i-essec-mim-ast"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier en ligne (CV, diplômes, relevés, 2 recommandations, tests, pièce d'identité), frais 180 EUR, candidature par rounds, entretien en anglais de 45 minutes.",
+     "source_id": "src-i-essec-mim-ast"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": "Frais de candidature 180 EUR ; scolarité promotion 2027 : 39 400 EUR (parcours 1 an) ou 25 500 EUR par an (parcours flexible), plus frais d'inscription et de service.",
+    "source_id": "src-i-essec-mim-ast"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "UNVERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ast-escp-mim-direct-admissions",
+   "type": "admission_sur_titre",
+   "title": "Master in Management - Direct Admissions (ESCP)",
+   "summary": "Admission directe en Master in Management pour les titulaires d'un Bac+3 français visé ou d'un bachelor étranger de 3 ans, par sessions.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Bac+3 français avec visa du ministère ou bachelor étranger (3 ans)"
+   },
+   "to": {
+    "institution_id": "inst-escp",
+    "programme": "Master in Management",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Diplôme Bac+3 français visé par le ministère ou bachelor délivré hors de France après au moins trois ans d'études universitaires.",
+     "source_id": "src-i-escp-mim-direct-admissions"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier (diplôme, relevés, CV, lettre de motivation), test d'anglais et de management, entretien à distance pour les candidats présélectionnés.",
+     "source_id": "src-i-escp-mim-direct-admissions"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": "Frais de candidature 180 EUR non remboursables (gratuit pour les boursiers CROUS).",
+    "source_id": "src-i-escp-mim-direct-admissions"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "UNVERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ast-emlyon-pge-bac3",
+   "type": "admission_sur_titre",
+   "title": "Concours AST français pour le Programme Grande École (emlyon)",
+   "summary": "Concours d'admission sur titre français ouvert aux titulaires d'un Bac+3 minimum visé ou RNCP niveau 6, avec épreuves d'admissibilité puis entretiens.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Diplôme français Bac+3 minimum visé par l'État ou RNCP niveau 6 (obtenu)"
+   },
+   "to": {
+    "institution_id": "inst-emlyon",
+    "programme": "Programme Grande École",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Diplôme français Bac+3 minimum visé par l'État ou de niveau II au RNCP ; l'obtention du diplôme est impérative, la simple validation de crédits ECTS ne suffit pas ; une seule candidature par an à une voie d'admission du PGE, 3 maximum au total.",
+     "source_id": "src-i-emlyon-guide-admission-parallele"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Admissibilité : test d'aptitude management (TAGE MAGE pour l'AST2), test d'anglais, dossier ; admission : entretien de motivation et entretien en anglais.",
+     "source_id": "src-i-emlyon-guide-admission-parallele"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des candidatures",
+     "date": "2026-10-19",
+     "source_id": "src-i-emlyon-ast-page"
+    },
+    {
+     "label": "Clôture des candidatures",
+     "date": "2027-03-12",
+     "source_id": "src-i-emlyon-ast-page"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "admission-parallele-emlyon-global-bba",
+   "type": "admission_directe_l2_l3",
+   "title": "Global BBA en admission parallèle (2e ou 3e année)",
+   "summary": "Admission parallèle au Global BBA (bachelor en 4 ans) pour les étudiants déjà engagés dans le supérieur, en 2e ou 3e année selon les ECTS validés.",
+   "from": {
+    "level": "bac+1",
+    "requirement": "Cursus supérieur commencé ; entrée selon les crédits ECTS validés"
+   },
+   "to": {
+    "institution_id": "inst-emlyon",
+    "programme": "Global BBA",
+    "entry_level": "L2 ou L3"
+   },
+   "eligibility": [
+    {
+     "text": "Étudiants ayant déjà commencé un cursus supérieur, entrée en 2e ou 3e année selon le nombre de crédits ECTS validés.",
+     "source_id": "src-i-emlyon-guide-admission-parallele"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ast2-edhec-pge-cycle-master",
+   "type": "admission_sur_titre",
+   "title": "AST2 : admission en cycle Master du Programme Grande École (EDHEC)",
+   "summary": "Concours sur titres français en 2e année, 225 places, sur dossier, tests et oraux à Lille.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Diplôme universitaire français Bac+3 minimum, école française Bac+5, ou bachelor français visé"
+   },
+   "to": {
+    "institution_id": "inst-edhec",
+    "programme": "Programme Grande École - Master in Management",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaires ou futurs titulaires d'un diplôme universitaire français Bac+3 minimum (L3, M1, M2, IEP, architecture, pharmacie), d'un diplôme d'école française Bac+5 (ingénieur ou école visée) ou d'un bachelor français visé (Bac+3 grade licence ou Bac+4) ; diplôme étranger avec deux ans d'études hors de France : autre concours.",
+     "source_id": "src-i-edhec-ast2"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Création du dossier en ligne ; tests d'anglais (TOEIC minimum 850 ou équivalent) et TAGE MAGE ou GMAT acceptés jusqu'au 31 mars 2027 ; oraux sur le campus de Lille.",
+     "source_id": "src-i-edhec-ast2"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions (mois seul indiqué sur la page)",
+     "date": "2027-01",
+     "source_id": "src-i-edhec-ast2"
+    },
+    {
+     "label": "Clôture d'inscription",
+     "date": "2027-02-28",
+     "source_id": "src-i-edhec-ast2"
+    },
+    {
+     "label": "Résultats d'admissibilité",
+     "date": "2027-05-19",
+     "source_id": "src-i-edhec-ast2"
+    },
+    {
+     "label": "Oraux à Lille (début)",
+     "date": "2027-05-26",
+     "source_id": "src-i-edhec-ast2"
+    },
+    {
+     "label": "Oraux à Lille (fin)",
+     "date": "2027-06-04",
+     "source_id": "src-i-edhec-ast2"
+    },
+    {
+     "label": "Résultats d'admission",
+     "date": "2027-06-09",
+     "source_id": "src-i-edhec-ast2"
+    }
+   ],
+   "cost": {
+    "text": "190 EUR sauf exonération pour boursier du CROUS.",
+    "source_id": "src-i-edhec-ast2"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "concours-edhec-pre-master",
+   "type": "concours_externe",
+   "title": "Concours Pré-Master (EDHEC)",
+   "summary": "Concours EDHEC pour les étudiants de 2e année de classe préparatoire scientifique ou ENS D1/D2 (180 places) ; admission définitive sous réserve des 120 ECTS.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "2e année de CPGE scientifique, CPGE intégrée ou classe ENS D1/D2"
+   },
+   "to": {
+    "institution_id": "inst-edhec",
+    "programme": "Programme Grande École",
+    "entry_level": "Pré-Master"
+   },
+   "eligibility": [
+    {
+     "text": "En 2e année d'une classe préparatoire scientifique (MP, PC, PSI, PT, BCPST, MPI, TSI), d'une prépa intégrée reconnue par la CTI ou d'une classe préparatoire ENS D1 ou D2 ; attestation de 60 ECTS (1re année post-bac) ou 120 ECTS.",
+     "source_id": "src-i-edhec-pre-master"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription en ligne ; épreuves écrites (mathématiques, économie ou droit, etc.) puis oraux à Lille.",
+     "source_id": "src-i-edhec-pre-master"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2026-12-07",
+     "source_id": "src-i-edhec-pre-master"
+    },
+    {
+     "label": "Clôture d'inscription",
+     "date": "2027-03-08",
+     "source_id": "src-i-edhec-pre-master"
+    },
+    {
+     "label": "Épreuves écrites",
+     "date": "2027-04-03",
+     "source_id": "src-i-edhec-pre-master"
+    },
+    {
+     "label": "Résultats d'admissibilité",
+     "date": "2027-05-19",
+     "source_id": "src-i-edhec-pre-master"
+    },
+    {
+     "label": "Résultats d'admission",
+     "date": "2027-06-09",
+     "source_id": "src-i-edhec-pre-master"
+    }
+   ],
+   "cost": {
+    "text": "190 EUR sauf exonération pour boursier du CROUS.",
+    "source_id": "src-i-edhec-pre-master"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ast1-skema-pge-l3",
+   "type": "admission_sur_titre",
+   "title": "Concours AST1 : entrée en L3 du Programme Grande École (SKEMA)",
+   "summary": "Concours sur titre pour les titulaires d'un diplôme Bac+2 visé ou RNCP niveau 5, en 3 sessions d'oraux.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Diplôme Bac+2 visé par le ministère ou titre RNCP niveau 5 (ou dernière année en cours)"
+   },
+   "to": {
+    "institution_id": "inst-skema",
+    "programme": "Programme Grande École (Master in Management)",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaire ou en dernière année d'un diplôme visé Bac+2 ou titre RNCP niveau 5 ; moins de 25 ans au 1er septembre de l'année d'intégration ; ECTS, équivalences et diplômes d'université seuls refusés ; diplôme à obtenir avant le 31 octobre.",
+     "source_id": "src-i-skema-ast-faq"
+    },
+    {
+     "text": "Seuls les futurs titulaires de diplômes français visés par le ministère (ou titres RNCP niveau 5 et 6) sont éligibles.",
+     "source_id": "src-i-skema-ast-session"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription en ligne, score TAGE 2, test d'anglais, dossier, oraux (certains à distance).",
+     "source_id": "src-i-skema-ast-session"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2026-11-24",
+     "source_id": "src-i-skema-ast-faq"
+    },
+    {
+     "label": "Clôture session 1",
+     "date": "2026-12-14",
+     "source_id": "src-i-skema-ast-faq"
+    },
+    {
+     "label": "Clôture session 2",
+     "date": "2027-02-16",
+     "source_id": "src-i-skema-ast-faq"
+    },
+    {
+     "label": "Clôture session 3 (la FAQ indique deux dates : 5 avril et 12 avril 2027)",
+     "date": "2027-04-05",
+     "source_id": "src-i-skema-ast-faq"
+    },
+    {
+     "label": "Oraux session 1",
+     "date": "2027-01-21",
+     "source_id": "src-i-skema-ast-session"
+    },
+    {
+     "label": "Oraux session 2",
+     "date": "2027-03-18",
+     "source_id": "src-i-skema-ast-session"
+    },
+    {
+     "label": "Oraux session 3 (début)",
+     "date": "2027-05-19",
+     "source_id": "src-i-skema-ast-session"
+    }
+   ],
+   "cost": {
+    "text": "Frais de candidature 130 EUR, gratuit pour les boursiers.",
+    "source_id": "src-i-skema-ast-session"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ast2-skema-pge-m1",
+   "type": "admission_sur_titre",
+   "title": "Concours AST2 : entrée en M1 du Programme Grande École (SKEMA)",
+   "summary": "Concours sur titre pour les titulaires d'un Bac+3 visé ou RNCP niveau 6.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Diplôme Bac+3 visé ou titre RNCP niveau 6 (ou dernière année en cours)"
+   },
+   "to": {
+    "institution_id": "inst-skema",
+    "programme": "Programme Grande École (Master in Management)",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaire ou en dernière année d'un diplôme Bac+3 visé ou titre RNCP niveau 6 ; moins de 26 ans au 1er septembre de l'année d'intégration ; ECTS ou équivalences seuls refusés ; pas d'inscription en L3 d'un autre PGE.",
+     "source_id": "src-i-skema-ast-faq"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Mêmes sessions que l'AST1 ; test TAGE MAGE, test d'anglais, dossier et oraux.",
+     "source_id": "src-i-skema-ast-session"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Clôture session 1",
+     "date": "2026-12-14",
+     "source_id": "src-i-skema-ast-faq"
+    },
+    {
+     "label": "Clôture session 2",
+     "date": "2027-02-16",
+     "source_id": "src-i-skema-ast-faq"
+    },
+    {
+     "label": "Oraux session 3 (début)",
+     "date": "2027-05-19",
+     "source_id": "src-i-skema-ast-session"
+    }
+   ],
+   "cost": {
+    "text": "Frais de candidature 130 EUR, gratuit pour les boursiers.",
+    "source_id": "src-i-skema-ast-session"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ast1-tbs-pge-l3",
+   "type": "admission_sur_titre",
+   "title": "Concours AST1 : entrée en L3 du Programme Grande École (TBS Education)",
+   "summary": "Concours AST pour candidats Bac+2 toutes filières, 40 places en 2027, deux sessions.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Diplôme Bac+2 toutes filières (L2 validée 120 ECTS, BTS, BUT...)"
+   },
+   "to": {
+    "institution_id": "inst-tbs-education",
+    "programme": "Programme Grande École",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Candidats français ou étrangers titulaires (ou susceptibles de l'être) d'un diplôme Bac+2, quelle que soit la filière ; étudiants de classes prépas ECG et littéraires non admis au concours L3.",
+     "source_id": "src-i-tbs-concours-ast"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier en ligne, pièces justificatives, paiement des droits ; un seul concours TBS par an ; TAGE 2 / test d'anglais auprès des organismes ; oraux en ligne ou à Toulouse et Paris.",
+     "source_id": "src-i-tbs-concours-ast"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2027-01-15",
+     "source_id": "src-i-tbs-concours-ast"
+    },
+    {
+     "label": "Date limite session 1",
+     "date": "2027-02-22",
+     "source_id": "src-i-tbs-concours-ast"
+    },
+    {
+     "label": "Admissions session 1",
+     "date": "2027-03-22",
+     "source_id": "src-i-tbs-concours-ast"
+    },
+    {
+     "label": "Date limite session 2",
+     "date": "2027-04-26",
+     "source_id": "src-i-tbs-concours-ast"
+    },
+    {
+     "label": "Admissions session 2",
+     "date": "2027-06-09",
+     "source_id": "src-i-tbs-concours-ast"
+    }
+   ],
+   "cost": {
+    "text": "Droits d'inscription 80 EUR, gratuité pour les boursiers de l'enseignement supérieur.",
+    "source_id": "src-i-tbs-concours-ast"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ast2-tbs-pge-m1",
+   "type": "admission_sur_titre",
+   "title": "Concours AST2 : entrée en M1 du Programme Grande École (TBS Education)",
+   "summary": "Concours AST pour candidats Bac+3/4, 380 places en 2027, deux sessions.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Diplôme Bac+3 (180 ECTS) : licence, BUT, bachelor visé, DCG, ingénieur CTI..."
+   },
+   "to": {
+    "institution_id": "inst-tbs-education",
+    "programme": "Programme Grande École",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaires (ou futurs titulaires) d'un diplôme Bac+3 toutes filières : licence 3 ou plus, licence pro, diplôme visé Bac+3/4 ou RNCP 6, bachelor visé, BUT, DCG, ingénieur CTI ; le diplôme doit être obtenu au plus tard le jour de la rentrée 2027.",
+     "source_id": "src-i-tbs-concours-ast"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Même calendrier que l'AST1 ; inscription au concours M1 choisie à l'inscription, sans modification possible.",
+     "source_id": "src-i-tbs-concours-ast"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2027-01-15",
+     "source_id": "src-i-tbs-concours-ast"
+    },
+    {
+     "label": "Date limite session 1",
+     "date": "2027-02-22",
+     "source_id": "src-i-tbs-concours-ast"
+    },
+    {
+     "label": "Date limite session 2",
+     "date": "2027-04-26",
+     "source_id": "src-i-tbs-concours-ast"
+    },
+    {
+     "label": "Admissions session 2",
+     "date": "2027-06-09",
+     "source_id": "src-i-tbs-concours-ast"
+    }
+   ],
+   "cost": {
+    "text": "Droits d'inscription 80 EUR, gratuité pour les boursiers de l'enseignement supérieur.",
+    "source_id": "src-i-tbs-concours-ast"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "concours-passerelle-pm-m1",
+   "type": "admission_sur_titre",
+   "title": "Concours Passerelle PM/M1 (Programme Grande École)",
+   "summary": "Banque d'épreuves : un seul dossier et des entretiens par école pour BSB, EM Normandie et IMT Business School ; voie pré-master (Bac+2) ou M1 (Bac+3).",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Bac+2 minimum (PM) ou Bac+3 minimum (M1)"
+   },
+   "to": {
+    "institution_id": "inst-concours-passerelle",
+    "programme": "Programme Grande École (3 écoles membres)",
+    "entry_level": "L3 (PM) ou M1"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaire avant le 30 novembre 2027 d'un diplôme Bac+2 minimum pour les voies B3 et PM, Bac+3 minimum pour M1, obtenu en France ou à l'étranger.",
+     "source_id": "src-i-passerelle-reglement-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription en ligne ; note d'anglais (test Passerelle ou score externe) ; entretien dans chaque école choisie ; coefficients propres à chaque école.",
+     "source_id": "src-i-passerelle-pm-m1"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2026-11-18",
+     "source_id": "src-i-passerelle-reglement-2027"
+    },
+    {
+     "label": "Clôture des inscriptions (règlement : 25 juin 2027 12h ; page PM/M1 : 26 juin 2027)",
+     "date": "2027-06-25",
+     "source_id": "src-i-passerelle-reglement-2027"
+    }
+   ],
+   "cost": {
+    "text": "Droits d'inscription 50 EUR (boursiers de l'État français exemptés sur justificatif) ; arrhes à l'affectation 200 EUR (nationalité de l'espace Schengen ou étudiant en France) ou 5 000 EUR sinon.",
+    "source_id": "src-i-passerelle-reglement-2027"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "concours-passerelle-bachelor-3",
+   "type": "admission_sur_titre",
+   "title": "Concours Passerelle Bachelor 3",
+   "summary": "Admission sur titre en 3e année de Bachelor dans les écoles membres du concours Passerelle (Bac+2 minimum).",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Bac+2 minimum obtenu avant le 30 novembre 2027"
+   },
+   "to": {
+    "institution_id": "inst-concours-passerelle",
+    "programme": "Bachelor (3e année)",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaire avant le 30 novembre 2027 d'un diplôme Bac+2 minimum pour la voie B3.",
+     "source_id": "src-i-passerelle-reglement-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Mêmes modalités que le concours PM/M1 : inscription en ligne, note d'anglais, entretien par école.",
+     "source_id": "src-i-passerelle-pm-m1"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2026-11-18",
+     "source_id": "src-i-passerelle-reglement-2027"
+    }
+   ],
+   "cost": {
+    "text": "Droits d'inscription 50 EUR ; pas d'arrhes pour les candidats de l'espace Schengen ou étudiants en France, 5 000 EUR sinon.",
+    "source_id": "src-i-passerelle-reglement-2027"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "concours-ecricome-tremplin-bac2",
+   "type": "admission_sur_titre",
+   "title": "ECRICOME Tremplin Bac+2 (AST1)",
+   "summary": "Concours d'admission parallèle en Programme Grande École sur 3 ans (3 écoles : EM Strasbourg, KEDGE, NEOMA), 2 sessions.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "BTS, BUT 2, DUT, Licence 2 (120 ECTS à la rentrée)"
+   },
+   "to": {
+    "institution_id": "inst-ecricome",
+    "programme": "Programme Grande École (3 ans)",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaires (ou en cours d'obtention pour la rentrée 2027) d'un diplôme Bac+2 : BTS, BUT 2, DUT, Licence 2 avec 120 ECTS à la rentrée.",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription en ligne ; épreuves écrites et orales ; deux sessions au choix.",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2026-12-07",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Clôture session 1",
+     "date": "2027-02-01",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Admissibilité session 1",
+     "date": "2027-02-23",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Clôture session 2",
+     "date": "2027-04-19",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    },
+    {
+     "label": "Admission session 2",
+     "date": "2027-06-09",
+     "source_id": "src-i-ecricome-tremplin-bac2"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "concours-ecricome-tremplin-bac3",
+   "type": "admission_sur_titre",
+   "title": "ECRICOME Tremplin Bac+3 (AST2)",
+   "summary": "Concours d'admission parallèle en M1 du Programme Grande École sur 2 ans (EM Strasbourg, KEDGE, NEOMA).",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Diplôme Bac+3 ou Bac+4 (ou en cours d'obtention pour la rentrée 2027)"
+   },
+   "to": {
+    "institution_id": "inst-ecricome",
+    "programme": "Programme Grande École (2 ans)",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Étudiants titulaires, ou en cours d'obtention pour la rentrée 2027, d'un diplôme de niveau Bac+3 ou Bac+4.",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription en ligne ; épreuves écrites (TAGE MAGE, anglais) et oraux ; deux sessions.",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2026-12-07",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Clôture session 1",
+     "date": "2027-02-01",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Épreuves orales session 1 (début)",
+     "date": "2027-02-26",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Clôture session 2",
+     "date": "2027-04-19",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    },
+    {
+     "label": "Admission session 2",
+     "date": "2027-06-09",
+     "source_id": "src-i-ecricome-tremplin-bac3"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ast2-audencia-pge-m1",
+   "type": "admission_sur_titre",
+   "title": "AST 2 : entrée en M1 du Programme Grande École (Audencia)",
+   "summary": "Admission sur titre en M1 pour les titulaires d'un Bac+3 (licence générale, BUT complet, bachelor visé), avec dossier et entretien de motivation.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Licence générale, BUT complet ou bachelor visé"
+   },
+   "to": {
+    "institution_id": "inst-audencia",
+    "programme": "Programme Grande École (Master in Management)",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Accès en AST 2 pour les candidats d'un diplôme de niveau Bac+3 : licence générale, BUT complet, bachelor visé.",
+     "source_id": "src-i-audencia-guide-ap-2027"
+    },
+    {
+     "text": "TAGE MAGE requis pour la voie AST française (Bac+3).",
+     "source_id": "src-i-audencia-mim-overview"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier de candidature, test d'aptitude, certificat d'anglais, entretien individuel de motivation.",
+     "source_id": "src-i-audencia-guide-ap-2027"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Early application (pages internationales)",
+     "date": "2027-01-31",
+     "source_id": "src-i-audencia-mim-overview"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ast-gem-pge-m1",
+   "type": "admission_sur_titre",
+   "title": "Admission sur titre en M1 du Programme Grande École (GEM)",
+   "summary": "Piste : la page officielle d'AST de GEM renvoie une erreur 403 à nos outils ; une annonce citée par recherche web indiquerait la suppression de l'AST1 en 2027 et le maintien de l'AST2 (M1).",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Non vérifié"
+   },
+   "to": {
+    "institution_id": "inst-grenoble-em",
+    "programme": "Programme Grande École",
+    "entry_level": "M1"
+   },
+   "eligibility": [],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "UNVERIFIED",
+   "provenance": "search",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "admission-dauphine-l3-gestion-patrimoine",
+   "type": "admission_directe_l2_l3",
+   "title": "Dauphine-PSL : L3 Gestion de patrimoine (admission externe)",
+   "summary": "Admission en L3 pour les étudiants Bac+2 (120 ECTS) de domaines économie-gestion, AES, maths appliquées, commerce, ou admissibles CPGE ; dossier puis entretien.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Bac+2 ou équivalent, 120 ECTS, domaines liés à l'économie et à la gestion"
+   },
+   "to": {
+    "institution_id": "inst-paris-dauphine-psl",
+    "programme": "Licence Gestion de patrimoine",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Étudiants issus d'un Bac+2 (DUT, BTS, L2) ayant validé 120 ECTS dans les domaines sciences économiques et de gestion, AES, mathématiques appliquées, commerce ; ou issus de L2 Dauphine ; ou de CPGE admissibles.",
+     "source_id": "src-i-dauphine-l3-gestion-patrimoine"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier de candidature à déposer sur MyCandidature ; entretien avec les candidats admissibles, puis décision d'admission.",
+     "source_id": "src-i-dauphine-l3-gestion-patrimoine"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Début de la fenêtre de candidature affichée (année 2027)",
+     "date": "2027-02-01",
+     "source_id": "src-i-dauphine-l3-gestion-patrimoine"
+    },
+    {
+     "label": "Fin de la fenêtre de candidature affichée (année 2027)",
+     "date": "2027-05-03",
+     "source_id": "src-i-dauphine-l3-gestion-patrimoine"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  }
+ ]
+}

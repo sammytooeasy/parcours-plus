@@ -1,0 +1,112 @@
+{
+ "institutions": [
+  {
+   "id": "inst-hec-paris",
+   "name": "HEC Paris",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Jouy-en-Josas",
+   "website": "https://www.hec.edu",
+   "uai": null
+  },
+  {
+   "id": "inst-essec",
+   "name": "ESSEC Business School",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Cergy",
+   "website": "https://www.essec.edu",
+   "uai": null
+  },
+  {
+   "id": "inst-escp",
+   "name": "ESCP Business School",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://escp.eu",
+   "uai": null
+  },
+  {
+   "id": "inst-emlyon",
+   "name": "emlyon business school",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Écully",
+   "website": "https://em-lyon.com",
+   "uai": null
+  },
+  {
+   "id": "inst-edhec",
+   "name": "EDHEC Business School",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Lille",
+   "website": "https://www.edhec.edu",
+   "uai": null
+  },
+  {
+   "id": "inst-skema",
+   "name": "SKEMA Business School",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Lille",
+   "website": "https://www.skema.edu",
+   "uai": null
+  },
+  {
+   "id": "inst-tbs-education",
+   "name": "TBS Education",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Toulouse",
+   "website": "https://www.tbs-education.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-audencia",
+   "name": "Audencia Business School",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Nantes",
+   "website": "https://www.audencia.com",
+   "uai": null
+  },
+  {
+   "id": "inst-grenoble-em",
+   "name": "Grenoble École de Management",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Grenoble",
+   "website": "https://www.grenoble-em.com",
+   "uai": null
+  },
+  {
+   "id": "inst-concours-passerelle",
+   "name": "Concours Passerelle (BSB, EM Normandie, IMT Business School)",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Dijon / Caen / Évry",
+   "website": "https://grande-ecole.passerelle-esc.com",
+   "uai": null
+  },
+  {
+   "id": "inst-ecricome",
+   "name": "ECRICOME (EM Strasbourg, KEDGE, NEOMA)",
+   "kind": "ecole_commerce",
+   "country": "FR",
+   "city": "Bordeaux / Marseille / Reims / Rouen / Strasbourg",
+   "website": "https://www.ecricome.org",
+   "uai": null
+  },
+  {
+   "id": "inst-paris-dauphine-psl",
+   "name": "Université Paris Dauphine-PSL",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://dauphine.psl.eu",
+   "uai": null
+  }
+ ]
+}

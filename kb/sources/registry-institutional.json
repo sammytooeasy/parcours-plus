@@ -65,6 +65,204 @@
    "accessed": "2026-12-11",
    "academic_year": "2027-2028",
    "excerpt": "DAP : inscriptions ouvertes le 1er octobre 2026, clôture indiquée '15 December 2027' ; réponse des universités avant le 30 avril 2027 ; réponse de l'étudiant avant le 31 mai 2027."
+  },
+  {
+   "id": "src-i-hec-admission-parallele",
+   "url": "https://www.hec.edu/fr/admission-parallele",
+   "title": "HEC Paris - Admission parallèle Grande Ecole - Master in Management",
+   "publisher": "HEC Paris",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "campagne 2027",
+   "excerpt": "Admission parallèle en M1 pour les titulaires d'un diplôme de niveau Bac+3 (180 ECTS). Frais de dossier 140 EUR ; clôture round 1 le 7 octobre 2026, round 4 le 26 avril 2027."
+  },
+  {
+   "id": "src-i-essec-mim-ast",
+   "url": "https://www.essec.edu/fr/programme/grande-ecole/grande-ecole-admis-sur-titre-francais/admission/",
+   "title": "ESSEC MiM Grande École - Admission avec diplôme (AST)",
+   "publisher": "ESSEC",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Frais de candidature 180 EUR ; test de management et test d'anglais obligatoires ; entretien de 45 minutes en anglais ; tarifs 'Applicable for Intake 2027'."
+  },
+  {
+   "id": "src-i-escp-mim-direct-admissions",
+   "url": "https://escp.eu/sites/default/files/PDF/Programmes/Master-in-Management/IDA/Guidelines-Direct-Admissions-Master-in-management-ESCP-Business-School.pdf",
+   "title": "ESCP MiM - Direct Admissions (brochure)",
+   "publisher": "ESCP Business School",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": null,
+   "excerpt": "Diplôme Bac+3 français visé ou bachelor non français (3 ans) ; frais 180 EUR ; 4 sessions (automne, hiver, printemps, été) ; poids : dossier 40 %, entretien 30 %, anglais 20 %, test management 10 %."
+  },
+  {
+   "id": "src-i-emlyon-guide-admission-parallele",
+   "url": "https://em-lyon.com/fr/etudiant/guides/admission-parallele-ecole-decommerce",
+   "title": "emlyon - guide de l'admission parallèle (mis à jour le 05/11/2026)",
+   "publisher": "emlyon business school",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "L'AST français d'emlyon s'adresse aux titulaires d'un diplôme français Bac+3 minimum visé par l'État ou RNCP niveau 6 ; l'obtention du diplôme est impérative ; 3 candidatures maximum par an."
+  },
+  {
+   "id": "src-i-emlyon-ast-page",
+   "url": "https://em-lyon.com/en/student/master-in-management/ast",
+   "title": "emlyon - Master in Management Grande Ecole, holders of a French Bac+3/4/5 (AST)",
+   "publisher": "emlyon business school",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Plage de candidatures indiquée : 19 octobre 2026 au 12 mars 2027 (concours AST)."
+  },
+  {
+   "id": "src-i-edhec-ast2",
+   "url": "https://www.edhec.edu/fr/programmes/grande-ecole/admissions-et-financement/voies-admission/admission-cycle-master",
+   "title": "EDHEC - Admission sur titres français en 2e année (AST2)",
+   "publisher": "EDHEC Business School",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "AST2 : 225 places ; diplôme universitaire français Bac+3 minimum, école française Bac+5, bachelor français visé ; frais 190 EUR (sauf boursiers CROUS) ; clôture 28 février 2027."
+  },
+  {
+   "id": "src-i-edhec-pre-master",
+   "url": "https://www.edhec.edu/fr/programmes/grande-ecole/admissions-et-financement/voies-admission/admission-pre-master",
+   "title": "EDHEC - Concours Pré-Master",
+   "publisher": "EDHEC Business School",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Pré-Master : 180 places ; candidats en 2e année de classe préparatoire scientifique ou ENS D1/D2 ; inscriptions 7 décembre 2026 au 8 mars 2027 ; écrits le 3 avril 2027."
+  },
+  {
+   "id": "src-i-skema-ast-session",
+   "url": "https://concours.skema.edu/ast/session",
+   "title": "SKEMA Concours - AST (sessions, frais, diplômes éligibles)",
+   "publisher": "SKEMA Business School",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Seuls les futurs titulaires de diplômes français visés par le ministère sont éligibles ; titres RNCP niveau 5 et 6 admis ; frais de candidature 130 EUR, gratuit pour les boursiers."
+  },
+  {
+   "id": "src-i-skema-ast-faq",
+   "url": "https://concours.skema.edu/faq?pcKey=ast",
+   "title": "SKEMA Concours - FAQ AST",
+   "publisher": "SKEMA Business School",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "AST1 : Bac+2 ou RNCP5, moins de 25 ans au 1er septembre ; AST2 : Bac+3 ou RNCP6, moins de 26 ans ; ECTS seuls non acceptés ; diplôme à obtenir avant le 31 octobre."
+  },
+  {
+   "id": "src-i-tbs-concours-ast",
+   "url": "https://www.tbs-education.fr/formation/grande-ecole/admission/concours-ast/",
+   "title": "TBS Education - Concours AST L3 & M1 Programme Grande École",
+   "publisher": "TBS Education",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Droits d'inscription 80 EUR (gratuit pour les boursiers) ; 2 sessions ; places 2027 : AST1 40, AST2 380 ; ouverture le 15 janvier 2027."
+  },
+  {
+   "id": "src-i-passerelle-reglement-2027",
+   "url": "https://grande-ecole.passerelle-esc.com/reglement-des-concours-passerelle-2027/",
+   "title": "Règlement des Concours Passerelle 2027",
+   "publisher": "Concours Passerelle",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Concours Passerelle Bachelor 3 et PM/M1, admission sur titre dans BSB, EM Normandie, IMT Business School ; droits d'inscription 50 EUR ; diplôme Bac+2 (B3, PM) ou Bac+3 (M1) avant le 30 novembre 2027."
+  },
+  {
+   "id": "src-i-passerelle-pm-m1",
+   "url": "https://grande-ecole.passerelle-esc.com/decouvrir-le-pm-m1/",
+   "title": "Passerelle - Découvrir le PGE (PM/M1)",
+   "publisher": "Concours Passerelle",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Inscriptions en ligne du 18 novembre 2026 (10h) au 26 juin 2027 (12h) selon cette page ; prise de rendez-vous des entretiens dès le 25 novembre 2026."
+  },
+  {
+   "id": "src-i-ecricome-tremplin-bac2",
+   "url": "https://www.ecricome.org/concours-ecole-de-commerce-bac-2-tremplin-bac-2/",
+   "title": "ECRICOME Tremplin Bac+2",
+   "publisher": "ECRICOME",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Session 1 : inscriptions du 7 décembre 2026 au 1er février 2027, admissibilité le 23 février, admission mi-mars. Session 2 : inscriptions jusqu'au 19 avril 2027, admission le 9 juin 2027."
+  },
+  {
+   "id": "src-i-ecricome-tremplin-bac3",
+   "url": "https://www.ecricome.org/concours-ecole-de-commerce-tremplin-bac-",
+   "title": "ECRICOME Tremplin Bac+3",
+   "publisher": "ECRICOME",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Accessible aux titulaires (ou futurs titulaires pour la rentrée 2027) d'un diplôme Bac+3 ou Bac+4 ; 3 écoles : EM Strasbourg, KEDGE, NEOMA ; 2 sessions d'inscription en 2027."
+  },
+  {
+   "id": "src-i-audencia-guide-ap-2027",
+   "url": "https://www.audencia.com/admission-parallele-ecole-de-commerce",
+   "title": "Audencia - Admission parallèle en école de commerce : le guide complet 2027 (25/11/2026)",
+   "publisher": "Audencia",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "L'accès en AST 2 s'adresse aux titulaires d'un diplôme Bac+3 (licence générale, BUT complet, bachelor visé) et donne accès au M1 du Programme Grande École."
+  },
+  {
+   "id": "src-i-audencia-mim-overview",
+   "url": "https://www.audencia.com/en/our-programs/master-in-management-grande-ecole/overview",
+   "title": "Audencia - Master in Management (Grande Ecole), overview",
+   "publisher": "Audencia",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Early application deadline 31 janvier 2027 ; admissions ouvertes jusqu'en juin 2027 ; TAGE MAGE requis pour les candidats de la voie AST française (Bac+3)."
+  },
+  {
+   "id": "src-i-gem-ast",
+   "url": "https://www.grenoble-em.com/concours-admission-sur-titres-ast/",
+   "title": "GEM - Admissions Sur Titres (AST)",
+   "publisher": "Grenoble École de Management",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": null,
+   "excerpt": null
+  },
+  {
+   "id": "src-i-dauphine-l3-gestion-patrimoine",
+   "url": "https://dauphine.psl.eu/formations/licences/gestion/l3-gestion-de-patrimoine/admissions",
+   "title": "Dauphine-PSL - Admissions L3 Gestion de patrimoine",
+   "publisher": "Université Paris Dauphine-PSL",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Accessible aux étudiants Bac+2 (DUT, BTS, L2) ayant validé 120 ECTS dans les domaines économie-gestion, AES, mathématiques appliquées, commerce, ou CPGE admissibles ; candidature sur MyCandidature."
   }
  ]
 }
