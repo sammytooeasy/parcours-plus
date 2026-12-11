@@ -1,0 +1,250 @@
+{
+ "discipline": "architecture-art-design",
+ "opportunities": [
+  {
+   "id": "archi-ensa-normandie-vap-2027",
+   "type": "transfert",
+   "title": "ENSA Normandie : validation d'études et d'acquis pour entrer en cours de cursus (VEEPAP 2027-2028)",
+   "summary": "Les titulaires d'un diplôme de l'enseignement supérieur (ou en cours) peuvent demander à entrer à un niveau choisi ; la commission valide ce niveau ou en propose un autre ; admission selon la capacité d'accueil.",
+   "from": {
+    "level": "bac+1 et plus",
+    "requirement": "Diplôme du supérieur en France (ou en cours) ; bachelier de l'année n-2 ou plus ancien"
+   },
+   "to": {
+    "institution_id": "inst-ensa-normandie",
+    "programme": "Études d'architecture",
+    "entry_level": "Niveau déterminé par la commission"
+   },
+   "eligibility": [
+    {
+     "text": "Public : candidats français titulaires ou préparant un diplôme du supérieur en France et bacheliers de n-2 ; ressortissants EEE/Suisse ; non-EEE titulaires d'un diplôme du supérieur français.",
+     "source_id": "src-d-ensa-normandie-vap"
+    },
+    {
+     "text": "Les bacheliers de l'année n-1 passent par Parcoursup.",
+     "source_id": "src-d-ensa-normandie-vap"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier sur admission.archi.fr (session VEEPAP 2027-2028) ; décision de la commission notifiée en mars 2027.",
+     "source_id": "src-d-ensa-normandie-vap"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Dépôt des dossiers (ouverture)",
+     "date": "2026-11-02",
+     "source_id": "src-d-ensa-normandie-vap"
+    },
+    {
+     "label": "Dépôt des dossiers (clôture)",
+     "date": "2026-12-02",
+     "source_id": "src-d-ensa-normandie-vap"
+    }
+   ],
+   "cost": {
+    "text": "Frais de dossier : 39 € (hors boursiers).",
+    "source_id": "src-d-ensa-normandie-vap"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; fenêtre de dépôt close au 11/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "art-ensapc-admission-equivalence",
+   "type": "transfert",
+   "title": "ENSAPC (Cergy) : admission par équivalence en L2 à M1 avec 60 à 240 ECTS",
+   "summary": "École d'art : entrée en cours de cursus sur présentation de travaux devant un jury, selon les crédits ou équivalents acquis ; pas d'admission en DNSEP (master) en 2026-2027.",
+   "from": {
+    "level": "bac+1 à bac+4",
+    "requirement": "60, 120, 180 ou 240 ECTS ou formation artistique équivalente"
+   },
+   "to": {
+    "institution_id": "inst-ensapc",
+    "programme": "Études d'art (DNA / DNSEP)",
+    "entry_level": "L2 à L3"
+   },
+   "eligibility": [
+    {
+     "text": "Ouvert aux candidats justifiant de 60, 120, 180 ou 240 crédits européens ou équivalent en formation artistique postsecondaire selon l'année visée.",
+     "source_id": "src-d-ensapc-equivalence"
+    },
+    {
+     "text": "Pour 2026-2027, l'école n'organise pas d'admission en cours de cursus en DNSEP.",
+     "source_id": "src-d-ensapc-equivalence"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Calendrier 2026 : retrait du dossier du 6 janvier au 2 février 2026.",
+     "source_id": "src-d-ensapc-equivalence"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Fin de dépôt administratif (session 2026)",
+     "date": "2026-02-02",
+     "source_id": "src-d-ensapc-equivalence"
+    }
+   ],
+   "cost": {
+    "text": "Frais d'examen d'entrée fixés par le ministère de la Culture : 39 € en 2025/26 ; droits annuels 458 € (taux réduit 301 €).",
+    "source_id": "src-d-ensapc-equivalence"
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "design-ensad-entree-en-cours-de-cursus",
+   "type": "transfert",
+   "title": "ENSAD : entrée en cours de cursus en L2, L3 ou M1",
+   "summary": "Commission annuelle unique : présélection sur dossier puis épreuve d'admission ; 60 ECTS pour la 2e année, 120 pour la 3e, 180 pour la 1re année de master ; ouverte aux candidats internationaux.",
+   "from": {
+    "level": "bac+1 à bac+3",
+    "requirement": "60, 120 ou 180 ECTS et parcours artistique avéré"
+   },
+   "to": {
+    "institution_id": "inst-ensad",
+    "programme": "Dix secteurs de spécialisation (design, art espace, cinéma d'animation…)",
+    "entry_level": "L2, L3 ou M1"
+   },
+   "eligibility": [
+    {
+     "text": "Justifier de 60 ECTS (année 2), 120 ECTS (année 3) ou 180 ECTS (année 4, M1) ; une seule session annuelle.",
+     "source_id": "src-d-ensad-cours-cursus"
+    },
+    {
+     "text": "Niveau B2 de français requis pour les candidats concernés (TCF ou DELF).",
+     "source_id": "src-d-ensad-cours-cursus"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Présélection des dossiers puis entretiens d'admission.",
+     "source_id": "src-d-ensad-cours-cursus"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Inscription (ouverture, session 2026)",
+     "date": "2026-03-17",
+     "source_id": "src-d-ensad-cours-cursus"
+    },
+    {
+     "label": "Inscription (clôture, session 2026)",
+     "date": "2026-04-30",
+     "source_id": "src-d-ensad-cours-cursus"
+    },
+    {
+     "label": "Entretiens d'admission",
+     "date": "2026-06-25",
+     "source_id": "src-d-ensad-cours-cursus"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; session 2027 non encore publiée"
+    }
+   ]
+  },
+  {
+   "id": "archi-ensa-premier-cycle-parcoursup",
+   "type": "transfert",
+   "title": "ENSA : inscription en premier cycle via Parcoursup et validation d'études auprès de chaque école",
+   "summary": "Pour le premier cycle, les Français et ressortissants de l'UE/EEE passent par Parcoursup (dossier puis entretien) ; la validation d'études ou d'acquis relève de chaque école.",
+   "from": {
+    "level": "terminale",
+    "requirement": "Bachelier"
+   },
+   "to": {
+    "institution_id": "inst-ministere-culture-ensa",
+    "programme": "Écoles nationales supérieures d'architecture",
+    "entry_level": "Premier cycle (DEEA)"
+   },
+   "eligibility": [],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": null,
+   "status": "DISCOVERED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; page ministérielle sans année de validité ; pas de procédure d'entrée en cours de cursus unifiée"
+    }
+   ]
+  },
+  {
+   "id": "design-dn-made-passerelle-2e-annee",
+   "type": "transfert",
+   "title": "DN MADE : passerelles vers la 2e année depuis une autre formation artistique",
+   "summary": "Piste : entrée en cours de cursus sur dossier, rare et dépendante des places ; l'inscription en 1re année passe par Parcoursup.",
+   "from": {
+    "level": "bac+1",
+    "requirement": "Étudiant d'une autre formation artistique"
+   },
+   "to": {
+    "institution_id": "inst-mesr",
+    "programme": "DN MADE",
+    "entry_level": "L2"
+   },
+   "eligibility": [],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": null,
+   "status": "DISCOVERED",
+   "provenance": "search",
+   "lead_source_id": "src-d-press-letudiant-passerelles",
+   "last_verified": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; preuve manquante : fiche d'un établissement DN MADE ou texte réglementaire ; Parcoursup bloqué par Cloudflare"
+    }
+   ]
+  }
+ ]
+}

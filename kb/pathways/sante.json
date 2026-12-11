@@ -672,6 +672,40 @@
      "change": "création ; répartition de places 2024-2025 ; actualisation à vérifier"
     }
    ]
+  },
+  {
+   "id": "sante-ifmk-las2-las3-ut-capitole",
+   "type": "passerelle_sante",
+   "title": "IFMK : convention d'accès par L.AS 2 et L.AS 3 de Toulouse Capitole",
+   "summary": "Piste : délibération 2024 de l'université sur une convention d'accès à l'IFMK pour les étudiants de LAS2 et LAS3.",
+   "from": {
+    "level": "bac+2/bac+3",
+    "requirement": "L.AS 2 ou L.AS 3"
+   },
+   "to": {
+    "institution_id": "inst-universite-ut-capitole",
+    "programme": "IFMK (convention)",
+    "entry_level": "1re année d'IFMK"
+   },
+   "eligibility": [],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": null,
+   "status": "DISCOVERED",
+   "provenance": "search",
+   "lead_source_id": "src-d-utcapitole-ifmk-las",
+   "last_verified": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; document non lu intégralement ; année d'application à confirmer"
+    }
+   ]
   }
  ]
 }

@@ -114,6 +114,49 @@
      "change": "création"
     }
    ]
+  },
+  {
+   "id": "sciences-cmi-toulouse-fsi",
+   "type": "double_diplome",
+   "title": "Cursus Master en Ingénierie (CMI) à l'Université de Toulouse : label national avec 20 % d'UE supplémentaires",
+   "summary": "Diplôme d'université et label national sur cinq ans (licence-master) ; sélection sur dossier via Parcoursup ou à l'issue du S1 de L1 ; intégration en cours de cursus possible sous conditions de compatibilité.",
+   "from": {
+    "level": "terminale ou L1",
+    "requirement": "Bachelier ou étudiant de L1 (entrée à l'issue du S1)"
+   },
+   "to": {
+    "institution_id": "inst-universite-toulouse",
+    "programme": "CMI (réseau FIGURE)",
+    "entry_level": "L1 ou en cours de cursus"
+   },
+   "eligibility": [
+    {
+     "text": "Sélection sur dossier via Parcoursup, ou exceptionnellement à l'issue du 1er semestre de L1.",
+     "source_id": "src-d-ut3-cmi"
+    },
+    {
+     "text": "Intégration en cours de cursus possible sous conditions de compatibilité des années antérieures.",
+     "source_id": "src-d-ut3-cmi"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": "Frais supplémentaires d'inscription au DU ; montant non relevé.",
+    "source_id": "src-d-ut3-cmi"
+   },
+   "statistics": [],
+   "academic_year": "2025-2026",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; plaquette non datée précisément ; année à reconfirmer"
+    }
+   ]
   }
  ]
 }

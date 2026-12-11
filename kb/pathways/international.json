@@ -244,6 +244,96 @@
      "change": "création"
     }
    ]
+  },
+  {
+   "id": "international-erasmus-allocation-paris-cite",
+   "type": "bourse",
+   "title": "Allocation Erasmus+ Études : forfaits 2026-2027 (exemple Université Paris Cité)",
+   "summary": "Forfait de séjour de 1 600 € par semestre (groupe 1) ou 1 200 € (groupes 2 et 3), 3 200 € ou 2 400 € pour une année ; la bourse est accordée une fois par cycle ; Royaume-Uni éligible en 2026-2027 selon cette page.",
+   "from": {
+    "level": "bac+1 et plus",
+    "requirement": "Étudiant en mobilité d'études Erasmus+ dans un pays éligible"
+   },
+   "to": {
+    "institution_id": "inst-programme-erasmus",
+    "programme": "Mobilité d'études Erasmus+",
+    "entry_level": "Mobilité"
+   },
+   "eligibility": [
+    {
+     "text": "Pas de plafond de revenus Erasmus+, mais attribution limitée aux fonds disponibles et prise en compte du quotient familial par l'université.",
+     "source_id": "src-d-uparis-erasmus"
+    },
+    {
+     "text": "La bourse Erasmus+ études ou stage est accordée une seule fois par cycle d'étude.",
+     "source_id": "src-d-uparis-erasmus"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": "Semestre (4 mois forfaitaires) : 1 600 € groupe 1, 1 200 € groupes 2 et 3 ; année (8 mois) : 3 200 € / 2 400 €.",
+    "source_id": "src-d-uparis-erasmus"
+   },
+   "statistics": [
+    {
+     "label": "Forfait semestre, groupe 1",
+     "value": "1 600 €",
+     "year": 2026,
+     "source_id": "src-d-uparis-erasmus"
+    },
+    {
+     "label": "Forfait année, groupe 1",
+     "value": "3 200 €",
+     "year": 2026,
+     "source_id": "src-d-uparis-erasmus"
+    }
+   ],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; barème propre à l'université ; autres établissements peuvent différer"
+    }
+   ]
+  },
+  {
+   "id": "international-belgique-medecine-dentisterie-ares",
+   "type": "transfert",
+   "title": "Belgique : concours d'accès ARES en médecine et dentisterie avec quota de non-résidents",
+   "summary": "Piste : l'UCLouvain indique que médecine et sciences dentaires sont aussi concernées par le contingentement via le concours d'accès organisé par l'ARES.",
+   "from": {
+    "level": "terminale",
+    "requirement": "Étudiant non-résident"
+   },
+   "to": {
+    "institution_id": "inst-uclouvain",
+    "programme": "Sciences médicales et dentaires",
+    "entry_level": "Bachelier 1re année"
+   },
+   "eligibility": [],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": null,
+   "status": "DISCOVERED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; preuve manquante : règlement et calendrier ARES (page non lue)"
+    }
+   ]
   }
  ]
 }

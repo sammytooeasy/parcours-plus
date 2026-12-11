@@ -143,6 +143,78 @@
    "city": null,
    "website": "https://www.service-public.gouv.fr",
    "uai": null
+  },
+  {
+   "id": "inst-universite-paris-8",
+   "name": "Université Paris 8 Vincennes-Saint-Denis",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Saint-Denis",
+   "website": "https://www.univ-paris8.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-ensa-normandie",
+   "name": "ENSA Normandie",
+   "kind": "autre",
+   "country": "FR",
+   "city": "Darnétal",
+   "website": "https://ensa-normandie.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-ensapc",
+   "name": "École nationale supérieure d'arts de Paris-Cergy (ENSAPC)",
+   "kind": "autre",
+   "country": "FR",
+   "city": "Cergy",
+   "website": "https://www.ensapc.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-ensad",
+   "name": "École nationale supérieure des arts décoratifs (ENSAD)",
+   "kind": "autre",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://www.ensad.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-ministere-culture-ensa",
+   "name": "Écoles nationales supérieures d'architecture (ministère de la Culture)",
+   "kind": "autre",
+   "country": "FR",
+   "city": null,
+   "website": "https://www.culture.gouv.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-42",
+   "name": "École 42",
+   "kind": "autre",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://www.42.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-universite-ut-capitole",
+   "name": "Université Toulouse Capitole",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Toulouse",
+   "website": "https://www.ut-capitole.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-education-nationale-agregation",
+   "name": "Ministère de l'Éducation nationale (concours de l'agrégation)",
+   "kind": "autre",
+   "country": "FR",
+   "city": null,
+   "website": "https://www.devenirenseignant.gouv.fr",
+   "uai": null
   }
  ]
 }

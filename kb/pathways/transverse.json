@@ -241,6 +241,128 @@
      "change": "création ; document 2024-2025 ; règles 2026-2027 à vérifier"
     }
    ]
+  },
+  {
+   "id": "transverse-daeu-diplome-acces-etudes-universitaires",
+   "type": "hors_parcoursup",
+   "title": "DAEU : diplôme d'accès aux études universitaires (équivalent du bac pour la reprise d'études)",
+   "summary": "Diplôme national de niveau IV (option A littéraire ou B scientifique) préparé en un an (plusieurs années possibles) pour les adultes sans bac ; ouvre l'accès à toute formation universitaire.",
+   "from": {
+    "level": "sans bac",
+    "requirement": "Non titulaire du bac ; relève de la formation continue"
+   },
+   "to": {
+    "institution_id": "inst-universite-lille",
+    "programme": "DAEU A ou B",
+    "entry_level": "Accès aux études supérieures"
+   },
+   "eligibility": [
+    {
+     "text": "Avoir 20 ans au moins au 1er octobre de l'année de délivrance du diplôme ; diplôme réservé aux candidats relevant de la formation continue, non titulaires du bac ou d'un équivalent.",
+     "source_id": "src-d-lille-daeu"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Préparation en 2 semestres (septembre-janvier, fin février-juin) ; jurys en février et en juin ; jusqu'à 4 années consécutives.",
+     "source_id": "src-d-lille-daeu"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "transverse-vapp-acces-sans-diplome",
+   "type": "hors_parcoursup",
+   "title": "VAPP : entrer en formation diplômante sans le diplôme requis (validation des acquis personnels et professionnels)",
+   "summary": "Un dossier décrivant compétences et expérience est évalué par une commission d'enseignants qui décide de l'accès à la formation ; exemple de tarif 250 € à la Faculté des sciences d'Orsay.",
+   "from": {
+    "level": "variable",
+    "requirement": "Expérience personnelle ou professionnelle en l'absence du diplôme requis"
+   },
+   "to": {
+    "institution_id": "inst-universite-paris-saclay",
+    "programme": "VAPP (Faculté des sciences d'Orsay)",
+    "entry_level": "Selon la formation visée"
+   },
+   "eligibility": [
+    {
+     "text": "La VAPP permet d'intégrer une formation diplômante en l'absence des diplômes préalablement requis ; décision d'une commission d'enseignants sur dossier.",
+     "source_id": "src-d-saclay-vapp"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Étude du projet par la formation continue, constitution du dossier, évaluation par la commission.",
+     "source_id": "src-d-saclay-vapp"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": "250 € (VAPP, plaquette 2026-2027).",
+    "source_id": "src-d-saclay-vapp"
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "transverse-rentree-decalee-l1-s2",
+   "type": "rentree_decalee",
+   "title": "Rentrée décalée en licence (entrée en 2e semestre de L1, janvier-février)",
+   "summary": "Piste : possibilité de commencer en janvier-février en licence pour se réorienter ; la presse indique des candidatures de novembre à décembre selon les universités.",
+   "from": {
+    "level": "bac+1",
+    "requirement": "Étudiant en réorientation en cours d'année"
+   },
+   "to": {
+    "institution_id": "inst-mesr",
+    "programme": "Licence (S2 de L1)",
+    "entry_level": "S2 de L1"
+   },
+   "eligibility": [],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": null,
+   "status": "DISCOVERED",
+   "provenance": "search",
+   "lead_source_id": "src-d-press-letudiant-rentree-decalee",
+   "last_verified": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; preuve manquante : page officielle d'une université pour 2026-2027 (calendrier et formations concernées)"
+    }
+   ]
   }
  ]
 }

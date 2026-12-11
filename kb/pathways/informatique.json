@@ -103,6 +103,102 @@
      "change": "création"
     }
    ]
+  },
+  {
+   "id": "informatique-l3-miage-alternance-saclay",
+   "type": "apprentissage",
+   "title": "L3 Informatique-MIAGE par alternance (Paris-Saclay, 25 places)",
+   "summary": "Troisième année de licence en apprentissage, 25 places, candidature E-candidat du 16 février au 16 avril 2026 ; programme du 1er septembre 2026 au 30 juin 2027 (dates indicatives).",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Prérequis non affichés dans la page consultée"
+   },
+   "to": {
+    "institution_id": "inst-universite-paris-saclay",
+    "programme": "L3 Informatique-MIAGE par alternance",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Formation en apprentissage dispensée à Orsay ; candidature via la plateforme E-candidat ; les prérequis détaillés ne sont pas visibles sur la page consultée.",
+     "source_id": "src-d-saclay-miage-alt"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Capacité d'accueil : 25 places ; candidature du 16/02/2026 au 16/04/2026.",
+     "source_id": "src-d-saclay-miage-alt"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture E-candidat",
+     "date": "2026-02-16",
+     "source_id": "src-d-saclay-miage-alt"
+    },
+    {
+     "label": "Clôture E-candidat",
+     "date": "2026-04-16",
+     "source_id": "src-d-saclay-miage-alt"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [
+    {
+     "label": "Places offertes",
+     "value": "25",
+     "year": 2026,
+     "source_id": "src-d-saclay-miage-alt"
+    }
+   ],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; prérequis à confirmer sur la brochure"
+    }
+   ]
+  },
+  {
+   "id": "informatique-ecole-42-piscine",
+   "type": "hors_parcoursup",
+   "title": "École 42 : formation en informatique sans diplôme ni frais, par jeux en ligne et piscine d'un mois",
+   "summary": "Recrutement hors Parcoursup : jeux en ligne dès 18 ans, rencontre puis piscine d'un mois ; pas de diplôme requis, pas de limite d'âge, gratuit selon le site de l'école.",
+   "from": {
+    "level": "bac ou sans bac",
+    "requirement": "Aucun diplôme requis"
+   },
+   "to": {
+    "institution_id": "inst-42",
+    "programme": "Cursus 42",
+    "entry_level": "Entrée directe"
+   },
+   "eligibility": [],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": null,
+   "status": "DISCOVERED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; page officielle non datée ; calendrier des piscines et places non relevés"
+    }
+   ]
   }
  ]
 }

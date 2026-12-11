@@ -1,0 +1,60 @@
+{
+ "discipline": "lettres-langues-shs",
+ "opportunities": [
+  {
+   "id": "shs-psychologie-admission-l2-l3-paris8",
+   "type": "admission_directe_l2_l3",
+   "title": "Admission en L2 ou L3 de psychologie à Paris 8 (commission pédagogique)",
+   "summary": "Les demandes d'admission en L2 et L3 de psychologie sont déposées en ligne au printemps et examinées par une commission pédagogique ; formation en distanciel via l'IED.",
+   "from": {
+    "level": "bac+1/bac+2",
+    "requirement": "Étudiant souhaitant intégrer la L2 ou la L3 de psychologie"
+   },
+   "to": {
+    "institution_id": "inst-universite-paris-8",
+    "programme": "Licence de psychologie",
+    "entry_level": "L2 ou L3"
+   },
+   "eligibility": [
+    {
+     "text": "Candidatures dématérialisées sur l'application Candidatures Paris 8 ; dossier traité par la commission pédagogique.",
+     "source_id": "src-d-paris8-psycho-l2l3"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dépôt des dossiers du 2 au 13 mars 2026 ; commission du 16 au 30 mars 2026 (rentrée 2026).",
+     "source_id": "src-d-paris8-psycho-l2l3"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Dépôt des dossiers (ouverture)",
+     "date": "2026-03-02",
+     "source_id": "src-d-paris8-psycho-l2l3"
+    },
+    {
+     "label": "Dépôt des dossiers (clôture)",
+     "date": "2026-03-13",
+     "source_id": "src-d-paris8-psycho-l2l3"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  }
+ ]
+}
