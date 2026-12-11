@@ -168,3 +168,4 @@ html, body { overflow-x: clip; }
 .sim__dream em { font-style: italic; color: var(--accent); }
 #sim { background: transparent; border: 0; border-left: 2px solid var(--accent); border-radius: 0; }
 @media (min-width: 768px) and (max-width: 1099px) { .home__title { font-size: 64px; } }
+@media (max-width: 767px) { #start-demo.textlink { display: none; } }
