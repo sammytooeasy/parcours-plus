@@ -1,0 +1,70 @@
+{
+ "sources": [
+  {
+   "id": "src-i-pp-calendrier-2027",
+   "url": "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-10/calendrier-parcoursup-2027-805_1.pdf",
+   "title": "Calendrier Parcoursup 2026-2027",
+   "publisher": "Parcoursup (MESRE)",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "campagne 2027",
+   "excerpt": "Du lundi 18 janvier au jeudi 11 mars 2027 : jusqu'à 10 vœux sans obligation de les classer ; sous-vœux possibles pour certaines formations ; 10 vœux supplémentaires en apprentissage."
+  },
+  {
+   "id": "src-i-pp-presentation-2027",
+   "url": "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-11/pr-sentation-parcoursup-2027-1192.pdf",
+   "title": "Parcoursup 2027 - présentation institutionnelle (novembre 2026)",
+   "publisher": "Ministère de l'Enseignement supérieur, de la Recherche et de l'Espace",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "campagne 2027",
+   "excerpt": "Un vœu non confirmé avant le 1er avril 2027 (23h59 - heure de Paris) ne sera pas examiné par la formation."
+  },
+  {
+   "id": "src-i-pp-presentation-complete-2026",
+   "url": "https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-02/pr-sentation-compl-te-parcoursup-2026-838.pdf",
+   "title": "Parcoursup 2026 - présentation complète (janvier 2026)",
+   "publisher": "Parcoursup (MESR)",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "campagne 2026",
+   "excerpt": "Un vœu multiple compte pour un vœu parmi les 10 vœux possibles ; sous-vœux limités à 10 par vœu multiple dans la limite de 20 au total pour BTS, BUT, DN MADE, DCG, CPGE, EFTS, DNA."
+  },
+  {
+   "id": "src-i-pp-faq-voeux",
+   "url": "https://www.parcoursup.gouv.fr/faq/thematiques/fonctionnement-de-parcoursup/formuler-ses-voeux",
+   "title": "Parcoursup FAQ - Formuler ses vœux",
+   "publisher": "Parcoursup (MESRE)",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "campagne 2027",
+   "excerpt": null
+  },
+  {
+   "id": "src-i-campusfrance-parcoursup-2027-benin",
+   "url": "https://www.benin.campusfrance.org/ouverture-de-parcoursup-2027",
+   "title": "Ouverture de Parcoursup 2027 (Campus France Bénin, 19/11/2026)",
+   "publisher": "Campus France",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "campagne 2027",
+   "excerpt": "Pour les formations de type BTS, DCG, DSP... vous serez limités à 3 voeux maximum (1 vœu = 1 établissement) pour chacune de ces catégories de formation."
+  },
+  {
+   "id": "src-i-campusfrance-eef-procedure",
+   "url": "https://www.campusfrance.org/en/application-etudes-en-france-procedure",
+   "title": "\"Studying in France\" procedure (mis à jour 28/09/2026)",
+   "publisher": "Campus France",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "DAP : inscriptions ouvertes le 1er octobre 2026, clôture indiquée '15 December 2027' ; réponse des universités avant le 30 avril 2027 ; réponse de l'étudiant avant le 31 mai 2027."
+  }
+ ]
+}
