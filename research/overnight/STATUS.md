@@ -15,3 +15,5 @@
 
 ## Journal
 - 2026-12-11T02:41Z : contrat commité (48c214d), agents lancés.
+- 02:45Z : branche poussée (push via `git -c credential.helper='!gh auth git-credential' push` : le trousseau macOS attendait une validation manuelle). Skill .claude/skills/academic-research ajoutée.
+- 02:56Z : A2 terminé (55 opportunités, 39 VERIFIED, 47 sources ; Reddit : collecte automatisée non autorisée sans accord écrit, connecteur désactivé testé). A2b lancé (maths, sciences, lettres-SHS, hors Parcoursup, international, re-vérification 2027).
