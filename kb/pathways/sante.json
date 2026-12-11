@@ -1,0 +1,677 @@
+{
+ "discipline": "sante",
+ "opportunities": [
+  {
+   "id": "sante-passerelle-paris-cite-2027",
+   "type": "passerelle_sante",
+   "title": "Passerelles Paris Cité : accès direct en 2e ou 3e année de médecine, pharmacie, odontologie, maïeutique (session 2027)",
+   "summary": "Procédure nationale (arrêté du 24 mars 2017 modifié) organisée par chaque université ; Paris Cité ouvre des places en médecine, pharmacie, odontologie et maïeutique pour la session 2027.",
+   "from": {
+    "level": "bac+3 à bac+8",
+    "requirement": "Titulaire d'un des titres listés à l'article 2 de l'arrêté"
+   },
+   "to": {
+    "institution_id": "inst-universite-paris-cite",
+    "programme": "Passerelles santé (MMOP)",
+    "entry_level": "L2 ou L3"
+   },
+   "eligibility": [
+    {
+     "text": "Dossier recevable si le diplôme est obtenu au plus tard le 1er octobre de l'année de candidature ; attestation possible avant l'obtention.",
+     "source_id": "src-d-uparis-passerelles-2027"
+    },
+    {
+     "text": "Une seule formation et une seule UFR par année de candidature ; nul ne peut bénéficier plus de deux fois du dispositif.",
+     "source_id": "src-d-uparis-passerelles-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier sur eCandidat, sans dossier papier ; lettre de motivation, CV, copie du diplôme ou attestation.",
+     "source_id": "src-d-uparis-passerelles-2027"
+    },
+    {
+     "text": "Chaque jury auditionne au plus le double du nombre de places.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Dépôt des candidatures (début)",
+     "date": "2027-02-15",
+     "source_id": "src-d-uparis-passerelles-2027"
+    },
+    {
+     "label": "Dépôt des candidatures (fin)",
+     "date": "2027-03-15",
+     "source_id": "src-d-uparis-passerelles-2027"
+    },
+    {
+     "label": "Jury d'admissibilité",
+     "date": "2027-05-03",
+     "source_id": "src-d-uparis-passerelles-2027"
+    },
+    {
+     "label": "Oraux et jury d'admission (début)",
+     "date": "2027-05-18",
+     "source_id": "src-d-uparis-passerelles-2027"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [
+    {
+     "label": "Places offertes en médecine",
+     "value": "40",
+     "year": 2027,
+     "source_id": "src-d-uparis-passerelles-2027"
+    },
+    {
+     "label": "Places offertes en pharmacie",
+     "value": "30",
+     "year": 2027,
+     "source_id": "src-d-uparis-passerelles-2027"
+    },
+    {
+     "label": "Places offertes en odontologie",
+     "value": "17",
+     "year": 2027,
+     "source_id": "src-d-uparis-passerelles-2027"
+    },
+    {
+     "label": "Places offertes en maïeutique",
+     "value": "7",
+     "year": 2027,
+     "source_id": "src-d-uparis-passerelles-2027"
+    }
+   ],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "sante-passerelle-titulaires-master-ingenieur-doctorat",
+   "type": "passerelle_sante",
+   "title": "Passerelle santé pour titulaires d'un master, d'un titre d'ingénieur diplômé ou d'un doctorat",
+   "summary": "Un diplôme conférant le grade de master, un titre d'ingénieur diplômé ou un doctorat national permet de candidater à l'entrée directe en 2e ou 3e année des formations de santé MMOP.",
+   "from": {
+    "level": "bac+5",
+    "requirement": "Master (grade), ingénieur diplômé ou doctorat"
+   },
+   "to": {
+    "institution_id": "inst-mesr",
+    "programme": "Médecine, pharmacie, odontologie, maïeutique",
+    "entry_level": "L2 ou L3"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaire d'un diplôme du grade de master (art. D.612-34), d'un titre d'ingénieur diplômé ou d'un doctorat national.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    },
+    {
+     "text": "Même liste de titres recevables dans la procédure 2027 de Paris Cité.",
+     "source_id": "src-d-uparis-passerelles-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Chaque université organise ses propres épreuves ; dépôt auprès de l'UFR ou de la structure de maïeutique visée.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; éligibilité vérifiée sur la note DGESIP 2026 et la page 2027 de Paris Cité"
+    }
+   ]
+  },
+  {
+   "id": "sante-passerelle-auxiliaires-medicaux",
+   "type": "passerelle_sante",
+   "title": "Passerelle santé pour auxiliaires médicaux (diplôme d'État d'au moins trois années d'études supérieures)",
+   "summary": "Les titulaires d'un diplôme d'État français d'auxiliaire médical sanctionnant au moins trois années d'études supérieures peuvent candidater aux passerelles MMOP.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Diplôme d'État d'auxiliaire médical (France), ≥ 3 années d'études supérieures"
+   },
+   "to": {
+    "institution_id": "inst-mesr",
+    "programme": "Médecine, pharmacie, odontologie, maïeutique",
+    "entry_level": "L2 ou L3"
+   },
+   "eligibility": [
+    {
+     "text": "Diplôme d'État d'auxiliaire médical obtenu en France, sanctionnant au moins trois années d'études supérieures (liste en annexe de la note).",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    },
+    {
+     "text": "Condition confirmée pour la session 2027.",
+     "source_id": "src-d-uparis-passerelles-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Chaque université organise ses propres épreuves ; dépôt auprès de l'UFR ou de la structure de maïeutique visée.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; éligibilité vérifiée sur la note DGESIP 2026 et la page 2027 de Paris Cité"
+    }
+   ]
+  },
+  {
+   "id": "sante-passerelle-licence-sciences-vers-pharmacie",
+   "type": "passerelle_sante",
+   "title": "Passerelle vers la pharmacie pour titulaires de certaines licences scientifiques ou d'un BUT génie biologique / chimie",
+   "summary": "Pour la seule filière pharmacie, une licence mention Chimie, Physique-chimie, Sciences de la vie, SVT ou Sciences pour la santé, ou un BUT génie biologique ou chimie, ouvre la candidature.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Licence des mentions listées ou BUT génie biologique/chimie"
+   },
+   "to": {
+    "institution_id": "inst-mesr",
+    "programme": "Pharmacie",
+    "entry_level": "L2 ou L3"
+   },
+   "eligibility": [
+    {
+     "text": "Mentions de licence citées : Chimie ; Physique, chimie ; Sciences de la vie ; Sciences de la vie et de la Terre ; Sciences pour la santé ; ou BUT génie biologique/chimie, uniquement pour la pharmacie.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    },
+    {
+     "text": "Dispositif pharmacie spécifique rappelé pour 2027.",
+     "source_id": "src-d-uparis-passerelles-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Chaque université organise ses propres épreuves ; dépôt auprès de l'UFR ou de la structure de maïeutique visée.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; éligibilité vérifiée sur la note DGESIP 2026 et la page 2027 de Paris Cité"
+    }
+   ]
+  },
+  {
+   "id": "sante-passerelle-preparateur-pharmacie",
+   "type": "passerelle_sante",
+   "title": "Passerelle vers la pharmacie pour préparateurs en pharmacie",
+   "summary": "Le brevet professionnel de préparateur en pharmacie, le diplôme de préparateur en pharmacie hospitalière ou le DEUST de préparateur/technicien en pharmacie permettent de candidater, pour la filière pharmacie uniquement.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "BP préparateur en pharmacie, préparateur en pharmacie hospitalière ou DEUST"
+   },
+   "to": {
+    "institution_id": "inst-mesr",
+    "programme": "Pharmacie",
+    "entry_level": "L2 ou L3"
+   },
+   "eligibility": [
+    {
+     "text": "Candidature limitée à la formation de pharmacie pour ces titres.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    },
+    {
+     "text": "Préparateur en pharmacie cité pour la pharmacie uniquement en 2027.",
+     "source_id": "src-d-uparis-passerelles-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Chaque université organise ses propres épreuves ; dépôt auprès de l'UFR ou de la structure de maïeutique visée.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; éligibilité vérifiée sur la note DGESIP 2026 et la page 2027 de Paris Cité"
+    }
+   ]
+  },
+  {
+   "id": "sante-passerelle-anciens-eleves-ens",
+   "type": "passerelle_sante",
+   "title": "Passerelle santé pour anciens élèves des ENS",
+   "summary": "Un ancien élève d'une ENS ayant accompli deux années d'études et une première année de master peut candidater aux passerelles MMOP.",
+   "from": {
+    "level": "bac+4",
+    "requirement": "Ancien élève d'ENS : 2 années d'études + M1"
+   },
+   "to": {
+    "institution_id": "inst-mesr",
+    "programme": "Médecine, pharmacie, odontologie, maïeutique",
+    "entry_level": "L2 ou L3"
+   },
+   "eligibility": [
+    {
+     "text": "Qualité d'ancien élève d'une ENS, avec deux années d'études et une première année de master accomplies.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    },
+    {
+     "text": "Cas confirmé en 2027.",
+     "source_id": "src-d-uparis-passerelles-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Chaque université organise ses propres épreuves ; dépôt auprès de l'UFR ou de la structure de maïeutique visée.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; éligibilité vérifiée sur la note DGESIP 2026 et la page 2027 de Paris Cité"
+    }
+   ]
+  },
+  {
+   "id": "sante-passerelle-changement-filiere-180-ects",
+   "type": "passerelle_sante",
+   "title": "Passerelle pour changer de filière de santé après 180 ECTS validés",
+   "summary": "Un étudiant ayant validé trois années ou 180 ECTS dans une formation de médecine, odontologie, pharmacie ou maïeutique peut candidater dans une autre filière que sa filière d'origine.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "180 ECTS validés en M, O, P ou Ma"
+   },
+   "to": {
+    "institution_id": "inst-mesr",
+    "programme": "Autre filière MMOP",
+    "entry_level": "L2 ou L3"
+   },
+   "eligibility": [
+    {
+     "text": "Validation de trois années d'études ou de 180 crédits dans une formation MMOP, pour une filière différente de la filière d'origine.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    },
+    {
+     "text": "Confirmé pour 2027 (DFGSM3, DFGSO3, DFGSP3, DFGSMa3).",
+     "source_id": "src-d-uparis-passerelles-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Chaque université organise ses propres épreuves ; dépôt auprès de l'UFR ou de la structure de maïeutique visée.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; éligibilité vérifiée sur la note DGESIP 2026 et la page 2027 de Paris Cité"
+    }
+   ]
+  },
+  {
+   "id": "sante-passerelle-diplome-ue-300-ects",
+   "type": "passerelle_sante",
+   "title": "Passerelle santé pour titulaires d'un titre de l'UE/EEE/Suisse/Andorre de 300 ECTS",
+   "summary": "Un titre de 300 crédits européens obtenu dans l'UE, l'EEE, en Suisse ou à Andorre, ou un doctorat étranger (PhD), est recevable ; les équivalences ENIC-NARIC ne sont pas admises à Paris Cité.",
+   "from": {
+    "level": "bac+5",
+    "requirement": "Titre étranger de 300 ECTS (UE/EEE/CH/AD) ou PhD"
+   },
+   "to": {
+    "institution_id": "inst-mesr",
+    "programme": "Médecine, pharmacie, odontologie, maïeutique",
+    "entry_level": "L2 ou L3"
+   },
+   "eligibility": [
+    {
+     "text": "Titre de 300 ECTS obtenu dans l'UE, l'EEE, en Suisse ou à Andorre (art. D.611-2), ou titre étranger niveau doctorat.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    },
+    {
+     "text": "Les équivalences, y compris ENIC-NARIC, ne sont pas admises (page 2027 de Paris Cité).",
+     "source_id": "src-d-uparis-passerelles-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Chaque université organise ses propres épreuves ; dépôt auprès de l'UFR ou de la structure de maïeutique visée.",
+     "source_id": "src-d-dgesip-passerelles-2026"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; éligibilité vérifiée sur la note DGESIP 2026 et la page 2027 de Paris Cité"
+    }
+   ]
+  },
+  {
+   "id": "sante-licence-portail-sante-2027",
+   "type": "passerelle_sante",
+   "title": "Licence portail santé (LPS) : voie unique remplaçant PASS et LAS dès la rentrée 2027",
+   "summary": "Première année de licence de 60 ECTS (bloc santé 24-30, bloc disciplinaire ou infirmier 24-30, bloc transversal 6-12) menant à médecine, pharmacie, odontologie ou maïeutique selon classement et places, ou à la L2 disciplinaire.",
+   "from": {
+    "level": "terminale",
+    "requirement": "Bachelier"
+   },
+   "to": {
+    "institution_id": "inst-mesr",
+    "programme": "Licence portail santé",
+    "entry_level": "L1"
+   },
+   "eligibility": [
+    {
+     "text": "À partir de la rentrée 2027, la LPS remplace PASS et LAS ; deux chances d'accès ; l'inscription en LPS compte comme la première.",
+     "source_id": "src-d-sp-lps-2027"
+    },
+    {
+     "text": "Les élèves actuellement en PASS ou LAS peuvent terminer leur cursus jusqu'en 2028-2029.",
+     "source_id": "src-d-sp-lps-2027"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Procédure Parcoursup, liste des disciplines éligibles et accès à la kinésithérapie : dépendent d'arrêtés à venir (non publiés à la date de vérification).",
+     "source_id": "src-d-sp-lps-2027"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; détails d'application encore à publier"
+    }
+   ]
+  },
+  {
+   "id": "sante-ifmk-staps-toulouse",
+   "type": "passerelle_sante",
+   "title": "Accès à l'IFMK via une licence STAPS « accès kiné » (Université de Toulouse)",
+   "summary": "Voie L1 ou L2 STAPS : validation des semestres à la première tentative avec au moins 10/20 par UE ; sélection sur épreuves écrites (L1) puis écrit et entretien pour les 8 meilleurs (L2).",
+   "from": {
+    "level": "bac+1/bac+2",
+    "requirement": "L1 ou L2 STAPS sans redoublement"
+   },
+   "to": {
+    "institution_id": "inst-universite-toulouse",
+    "programme": "IFMK de Toulouse",
+    "entry_level": "1re année d'IFMK"
+   },
+   "eligibility": [
+    {
+     "text": "L1 STAPS : inscription via Parcoursup « Parcours Accès Kiné », S1 et S2 validés à la première tentative avec ≥ 10/20 à chaque UE.",
+     "source_id": "src-d-utoulouse-ifmk"
+    },
+    {
+     "text": "L2 STAPS : L1 validée sans redoublement, S3 et S4 validés à la première tentative, enquête auprès du référent IFMK.",
+     "source_id": "src-d-utoulouse-ifmk"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "L2 : évaluation de matières scientifiques puis entretien pour les 8 meilleurs candidats.",
+     "source_id": "src-d-utoulouse-ifmk"
+    }
+   ],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "sante-ifmk-sciences-vie-toulouse",
+   "type": "passerelle_sante",
+   "title": "Accès à l'IFMK via une licence Sciences de la vie (Université de Toulouse)",
+   "summary": "La licence Sciences de la vie classique ouvre une voie vers l'IFMK sur enquête ouverte au semestre 1, hors redoublants, anciens PACES/PASS et étudiants en L.AS.",
+   "from": {
+    "level": "bac+1/bac+2",
+    "requirement": "L1/L2 SV hors redoublants, anciens PACES/PASS, L.AS"
+   },
+   "to": {
+    "institution_id": "inst-universite-toulouse",
+    "programme": "IFMK de Toulouse",
+    "entry_level": "1re année d'IFMK"
+   },
+   "eligibility": [
+    {
+     "text": "Inscription à l'enquête spécifique ouverte au S1 ; S1 et S2 validés à la première tentative, sans rattrapage.",
+     "source_id": "src-d-utoulouse-ifmk"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "sante-ifmk-las2-las3-toulouse",
+   "type": "passerelle_sante",
+   "title": "Accès à l'IFMK via L.AS 2 ou L.AS 3 (Université de Toulouse)",
+   "summary": "Les licences de 2e et 3e année avec option santé donnent accès à l'IFMK ; aucune L.AS 1 n'est en entrée directe.",
+   "from": {
+    "level": "bac+2/bac+3",
+    "requirement": "Licence 2 ou 3 avec option accès santé"
+   },
+   "to": {
+    "institution_id": "inst-universite-toulouse",
+    "programme": "IFMK de Toulouse",
+    "entry_level": "1re année d'IFMK"
+   },
+   "eligibility": [
+    {
+     "text": "Ouvert à toutes les licences de 2e et 3e année avec option santé ; pas d'entrée directe en L.AS 1.",
+     "source_id": "src-d-utoulouse-ifmk"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "sante-ifmk-voies-paris-cite",
+   "type": "passerelle_sante",
+   "title": "Voies d'accès à l'IFMK d'Île-de-France via Paris Cité (PASS, L.AS, STAPS, sciences biomédicales)",
+   "summary": "Après une L1 validée dans une des quatre voies, candidature aux IFMK partenaires selon le rang de classement ; répartition de places publiée pour 2024-2025.",
+   "from": {
+    "level": "bac+1",
+    "requirement": "L1 validée : PASS, L.AS, STAPS accès kiné ou sciences biomédicales"
+   },
+   "to": {
+    "institution_id": "inst-universite-paris-cite",
+    "programme": "IFMK partenaires (EFOM, EKP, ENKRE, APHP, ASSAS)",
+    "entry_level": "1re année d'IFMK"
+   },
+   "eligibility": [
+    {
+     "text": "Admission en IFMK après une première année de licence validée ; passage obligatoire par Parcoursup.",
+     "source_id": "src-d-uparis-kine"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [
+    {
+     "label": "Places PASS (total IFMK partenaires)",
+     "value": "37",
+     "year": 2025,
+     "source_id": "src-d-uparis-kine"
+    },
+    {
+     "label": "Places L.AS",
+     "value": "21",
+     "year": 2025,
+     "source_id": "src-d-uparis-kine"
+    },
+    {
+     "label": "Places STAPS (total affiché)",
+     "value": "50",
+     "year": 2025,
+     "source_id": "src-d-uparis-kine"
+    },
+    {
+     "label": "Places sciences biomédicales",
+     "value": "13",
+     "year": 2025,
+     "source_id": "src-d-uparis-kine"
+    }
+   ],
+   "academic_year": "2024-2025",
+   "status": "OUTDATED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; répartition de places 2024-2025 ; actualisation à vérifier"
+    }
+   ]
+  }
+ ]
+}

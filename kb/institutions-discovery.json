@@ -1,0 +1,85 @@
+{
+ "institutions": [
+  {
+   "id": "inst-universite-paris-cite",
+   "name": "Université Paris Cité",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://u-paris.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-universite-toulouse",
+   "name": "Université de Toulouse (ex-Toulouse III Paul Sabatier)",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Toulouse",
+   "website": "https://www.utoulouse.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-universite-montpellier",
+   "name": "Université de Montpellier",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Montpellier",
+   "website": "https://www.umontpellier.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-universite-paris-saclay",
+   "name": "Université Paris-Saclay",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Gif-sur-Yvette",
+   "website": "https://www.universite-paris-saclay.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-universite-cote-azur",
+   "name": "Université Côte d'Azur",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Nice",
+   "website": "https://univ-cotedazur.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-dauphine-psl",
+   "name": "Université Paris Dauphine-PSL",
+   "kind": "grand_etablissement",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://dauphine.psl.eu",
+   "uai": null
+  },
+  {
+   "id": "inst-sorbonne-universite",
+   "name": "Sorbonne Université",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://www.sorbonne-universite.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-mesr",
+   "name": "Ministère chargé de l'enseignement supérieur (MESR / DGESIP)",
+   "kind": "autre",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://www.enseignementsup-recherche.gouv.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-crous",
+   "name": "CROUS / réseau des oeuvres universitaires",
+   "kind": "autre",
+   "country": "FR",
+   "city": null,
+   "website": "https://www.etudiant.gouv.fr",
+   "uai": null
+  }
+ ]
+}

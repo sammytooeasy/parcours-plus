@@ -1,0 +1,59 @@
+{
+ "sources": [
+  {
+   "id": "src-d-uparis-passerelles-2027",
+   "url": "https://u-paris.fr/sante/procedure-passerelles-acces-direct-en-2e-et-3e-annee-des-etudes-de-sante/",
+   "title": "Procédure Passerelles : admission en 2e et 3e année des études de santé (session 2027)",
+   "publisher": "Université Paris Cité",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "session 2027",
+   "excerpt": "Dépôt eCandidat du 15 février au 15 mars 2027 ; jury d'admissibilité 3 mai 2027 ; oraux 18, 19 et 21 mai 2027 ; nul ne peut bénéficier plus de deux fois du dispositif."
+  },
+  {
+   "id": "src-d-dgesip-passerelles-2026",
+   "url": "https://pharmacie.edu.umontpellier.fr/files/2026/02/Note-passerelles-2026.pdf",
+   "title": "Note DGESIP du 11 février 2026 : modalités d'admission en 2e ou 3e année des formations de médecine, pharmacie, odontologie, maïeutique (arrêté du 24 mars 2017 modifié)",
+   "publisher": "DGESIP (ministère de l'enseignement supérieur), copie hébergée par l'Université de Montpellier",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "campagne 2026",
+   "excerpt": "Candidats : dossier déposé au plus tard le 15 mars 2026 ; jury retient au plus le double des places pour audition ; capacités d'accueil fixées par chaque université."
+  },
+  {
+   "id": "src-d-sp-lps-2027",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18890",
+   "title": "Études de santé : la licence portail santé remplace PASS et LAS à la rentrée 2027",
+   "publisher": "Service-Public.gouv.fr (DILA)",
+   "kind": "official_state",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "rentrée 2027",
+   "excerpt": "Licence portail santé de 60 ECTS, voie unique harmonisée nationalement ; PASS/LAS en cours terminables jusqu'en 2028-2029 ; deux chances ; arrêtés d'application à venir."
+  },
+  {
+   "id": "src-d-utoulouse-ifmk",
+   "url": "https://www.utoulouse.fr/decouvrir-nos-diplomes/acces-aux-etude-de-masso-knesitherapie",
+   "title": "Accès aux études de masso-kinésithérapie (Université de Toulouse)",
+   "publisher": "Université de Toulouse",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "rentrée 2026",
+   "excerpt": "Voies : L1/L2 STAPS accès kiné, L1/L2 Sciences de la vie sur enquête, L.AS 2 et L.AS 3 ; aucune L.AS 1 en entrée directe."
+  },
+  {
+   "id": "src-d-uparis-kine",
+   "url": "https://u-paris.fr/sante/?p=7634",
+   "title": "Candidature et inscriptions en masso-kinésithérapie (Université Paris Cité)",
+   "publisher": "Université Paris Cité",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2024-2025",
+   "excerpt": "Accès IFMK après une L1 validée : PASS, L.AS, STAPS accès kiné, sciences biomédicales ; candidature via Parcoursup ; tableau de places 2024-2025."
+  }
+ ]
+}
