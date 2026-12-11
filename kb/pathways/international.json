@@ -313,7 +313,7 @@
       "id": "international-belgique-medecine-dentisterie-ares",
       "type": "transfert",
       "title": "Belgique : concours d'accès ARES en médecine et dentisterie avec quota de non-résidents",
-      "summary": "Piste : l'UCLouvain indique que médecine et sciences dentaires sont aussi concernées par le contingentement via le concours d'accès organisé par l'ARES.",
+      "summary": "Au 1er cycle en Fédération Wallonie-Bruxelles, les non-résidents sont plafonnés à 15 % en médecine et en dentisterie, 20 % en médecine vétérinaire et 30 % en kinésithérapie ; médecine et dentisterie exigent un concours d'entrée en été (vétérinaire dès 2026-2027). Dates 2027-2028 non encore publiées.",
       "from": {
         "level": "terminale",
         "requirement": "Étudiant non-résident"
@@ -323,23 +323,41 @@
         "programme": "Sciences médicales et dentaires",
         "entry_level": "Bachelier 1re année"
       },
-      "eligibility": [],
-      "procedure": [],
+      "eligibility": [
+        {
+          "text": "Quotas de non-résidents : médecine 15 %, dentisterie 15 % (dérogation aux 30 % habituels de 2023-2024 à 2029-2030), vétérinaire 20 %, kinésithérapie 30 %.",
+          "source_id": "src-d-ares-acces-etudes"
+        },
+        {
+          "text": "Concours d'entrée et d'accès obligatoire en médecine et dentisterie depuis 2023-2024, organisé l'été avant la rentrée ; vétérinaire à partir de 2026-2027 ; le statut de résident est déterminé selon l'article 1er du décret du 16 juin 2006.",
+          "source_id": "src-d-ares-acces-etudes"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Un arrêté annuel fixe la date du concours et la date limite d'inscription (celui de 2026-2027 date du 12 décembre 2025) ; aucun arrêté pour 2027-2028 n'est encore publié sur la page.",
+          "source_id": "src-d-ares-acces-etudes"
+        }
+      ],
       "dates": [],
       "cost": {
         "text": null,
         "source_id": null
       },
       "statistics": [],
-      "academic_year": null,
-      "status": "DISCOVERED",
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
       "provenance": "official_site",
       "lead_source_id": null,
-      "last_verified": null,
+      "last_verified": "2026-12-11",
       "history": [
         {
           "date": "2026-12-11",
           "change": "création ; preuve manquante : règlement et calendrier ARES (page non lue)"
+        },
+        {
+          "date": "2026-12-11",
+          "change": "A2b : quotas et concours vérifiés sur ares-ac.be (DISCOVERED -> VERIFIED) ; dates 2027-2028 à publier"
         }
       ]
     },

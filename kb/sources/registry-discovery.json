@@ -799,6 +799,17 @@
       "kind": "official_institution",
       "official": true,
       "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-ares-acces-etudes",
+      "url": "https://ares-ac.be/fr/acces-aux-etudes",
+      "title": "ARES : accès aux études (quotas de non-résidents, concours d'entrée)",
+      "publisher": "ARES (Fédération Wallonie-Bruxelles)",
+      "kind": "official_state",
+      "official": true,
+      "accessed": "2026-12-11",
+      "academic_year": "2026-2027",
+      "excerpt": "Quotas de non-résidents au 1er cycle : médecine 15 %, dentisterie 15 %, médecine vétérinaire 20 %, kinésithérapie 30 % ; concours d'entrée en médecine et dentisterie depuis 2023-2024, vétérinaire dès 2026-2027."
     }
   ]
 }
