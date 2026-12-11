@@ -843,6 +843,17 @@
       "kind": "official_institution",
       "official": true,
       "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-ucas-2027-key-dates",
+      "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+      "title": "UCAS : dates et échéances pour les candidatures (2027 entry)",
+      "publisher": "UCAS",
+      "kind": "official_state",
+      "academic_year": "2027 entry",
+      "excerpt": "Ouverture 12 mai 2026 ; 15 oct 2026 18 h (Oxford, Cambridge, médecine, dentaire, vétérinaire) ; 13 janv 2027 18 h (autres) ; 30 juin 2027 ; Clearing 2 juillet 2027 ; date finale 23 sept 2027.",
+      "official": true,
+      "accessed": "2026-12-11"
     }
   ]
 }

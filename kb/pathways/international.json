@@ -678,6 +678,71 @@
           "change": "création (A2b)"
         }
       ]
+    },
+    {
+      "id": "international-uk-oxbridge-medecine-ucas-2027-passee",
+      "type": "transfert",
+      "title": "Royaume-Uni : échéance UCAS du 15 octobre 2026 (Oxford, Cambridge, médecine, dentaire, vétérinaire) - passée pour la rentrée 2027",
+      "summary": "Les candidatures à Oxford, Cambridge et à la plupart des cursus de médecine, dentaire et vétérinaire devaient parvenir à UCAS avant le 15 octobre 2026 à 18 h (heure UK) ; l'échéance est passée, la suivante est le 13 janvier 2027 pour les autres cursus.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Candidature UCAS ; exigences propres à chaque cursus"
+      },
+      "to": {
+        "institution_id": "inst-ucas-uk",
+        "programme": "Oxford, Cambridge, médecine, dentaire, vétérinaire",
+        "entry_level": "1re année"
+      },
+      "eligibility": [
+        {
+          "text": "Date d'égalité de traitement : Oxford, Cambridge et la plupart des cursus de médecine, dentaire et vétérinaire ; les demandes tardives sont rarement examinées, il faut demander aux universités s'il reste des places.",
+          "source_id": "src-d-ucas-2027-key-dates"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Échéance 15 octobre (18 h UK), passée",
+          "date": "2026-10-15",
+          "source_id": "src-d-ucas-2027-key-dates"
+        },
+        {
+          "label": "Échéance générale (18 h UK)",
+          "date": "2027-01-13",
+          "source_id": "src-d-ucas-2027-key-dates"
+        },
+        {
+          "label": "Dernière date pour les candidatures envoyées aux universités",
+          "date": "2027-06-30",
+          "source_id": "src-d-ucas-2027-key-dates"
+        },
+        {
+          "label": "Ouverture du Clearing",
+          "date": "2027-07-02",
+          "source_id": "src-d-ucas-2027-key-dates"
+        },
+        {
+          "label": "Date finale de candidature 2027",
+          "date": "2027-09-23",
+          "source_id": "src-d-ucas-2027-key-dates"
+        }
+      ],
+      "academic_year": "2027-2028",
+      "statistics": [],
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
   ]
 }
