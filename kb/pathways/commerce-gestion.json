@@ -57,15 +57,20 @@
      "label": "Résultats d'admission round 4",
      "date": "2027-06-04",
      "source_id": "src-i-hec-admission-parallele"
+    },
+    {
+     "label": "Clôture round 4 selon la page anglaise (la page française indique le 26 avril 2027)",
+     "date": "2027-04-28",
+     "source_id": "src-i-hec-mim-admissions-en"
     }
    ],
    "cost": {
-    "text": "Frais de dossier : 140 EUR (exonération boursiers CROUS et candidats d'institutions membres CEMS). La version anglaise du site pourrait indiquer un montant différent : non vérifié.",
+    "text": "Frais de dossier : 140 EUR sur la page française (exonération boursiers CROUS et candidats d'institutions membres CEMS) mais 180 EUR sur la page anglaise (Master in Management) ; 250 EUR via Join a School in France sur les deux pages : montants contradictoires, à confirmer sur le portail de candidature.",
     "source_id": "src-i-hec-admission-parallele"
    },
    "statistics": [],
    "academic_year": "2027-2028",
-   "status": "VERIFIED",
+   "status": "CONFLICTING",
    "provenance": "official_site",
    "lead_source_id": null,
    "last_verified": "2026-12-11",
@@ -73,6 +78,10 @@
     {
      "date": "2026-12-11",
      "change": "création"
+    },
+    {
+     "date": "2026-12-11",
+     "change": "A1b : page EN lue ; frais (140 vs 180 EUR) et clôture round 4 (26 vs 28 avril 2027) contradictoires entre les deux pages officielles HEC -> CONFLICTING"
     }
    ]
   },
@@ -1667,6 +1676,236 @@
     {
      "date": "2026-12-11",
      "change": "création (AIE A1b) ; UNVERIFIED : page sans année ni calendrier"
+    }
+   ]
+  },
+  {
+   "id": "dauphine-l3-management-gestion-organisations-apprentissage-londres",
+   "type": "admission_directe_l2_l3",
+   "title": "Dauphine-PSL : L3 Management et gestion des organisations après un Bac+2 (apprentissage Paris ou initial Londres)",
+   "summary": "Les étudiants ayant validé 120 ECTS (L2, BTS, DUT) d'un autre établissement peuvent candidater en L3 en apprentissage à Paris ou en formation initiale à Londres ; la voie initiale à Paris est réservée aux L2 Dauphine et à certains élèves de CPGE.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Bac+2 validé (L2, BTS, DUT), 120 ECTS"
+   },
+   "to": {
+    "institution_id": "inst-paris-dauphine-psl",
+    "programme": "Licence Management et gestion des organisations",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Parcours apprentissage (Paris) et initial Londres : étudiants ayant validé leur L2 ou équivalent Bac+2 (BTS, DUT) avec 120 ECTS ; l'accès n'est pas de droit mais soumis à sélection ; le parcours initial Paris est limité aux L2 Sciences des Organisations de Dauphine et aux CPGE de lycées partenaires.",
+     "source_id": "src-i-dauphine-l3-mgo"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature en ligne uniquement (MyCandidature).",
+     "source_id": "src-i-dauphine-l3-mgo"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Apprentissage : ouverture des candidatures",
+     "date": "2027-02-01",
+     "source_id": "src-i-dauphine-l3-mgo"
+    },
+    {
+     "label": "Apprentissage : clôture des candidatures",
+     "date": "2027-03-11",
+     "source_id": "src-i-dauphine-l3-mgo"
+    },
+    {
+     "label": "Initial / Londres : ouverture des candidatures",
+     "date": "2027-03-01",
+     "source_id": "src-i-dauphine-l3-mgo"
+    },
+    {
+     "label": "Initial / Londres : clôture des candidatures",
+     "date": "2027-05-18",
+     "source_id": "src-i-dauphine-l3-mgo"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "dauphine-l3-grandes-ecoles-economie-appliquee",
+   "type": "double_diplome",
+   "title": "Dauphine-PSL : L3 Grandes Écoles (économie appliquée) pour élèves de Grande École",
+   "summary": "Parcours de L3 réservé aux étudiants inscrits en 2e ou 3e année d'une Grande École (ingénieur ou commerce), sur candidature, test d'admissibilité en microéconomie puis décision sur dossier.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Étudiant en 2e ou 3e année d'une Grande École (ingénieur, commerce), hors césure"
+   },
+   "to": {
+    "institution_id": "inst-paris-dauphine-psl",
+    "programme": "Licence Économie appliquée - parcours Grandes Écoles",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Étudiants inscrits en 2e ou 3e année d'une Grande École (ingénieur, commerce), ne pas être en césure l'année du parcours, bonnes bases en mathématiques, statistiques et informatique.",
+     "source_id": "src-i-dauphine-l3-grandes-ecoles"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature sur MyCandidature ; test d'admissibilité en présentiel sur le campus Porte Dauphine (microéconomie) ; décision sur dossier et test.",
+     "source_id": "src-i-dauphine-l3-grandes-ecoles"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des candidatures",
+     "date": "2027-03-01",
+     "source_id": "src-i-dauphine-l3-grandes-ecoles"
+    },
+    {
+     "label": "Clôture des candidatures",
+     "date": "2027-05-18",
+     "source_id": "src-i-dauphine-l3-grandes-ecoles"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "dauphine-m1-finance-admission-bac3",
+   "type": "admission_sur_titre",
+   "title": "Dauphine-PSL : Master 1 Finance après un Bac+3",
+   "summary": "Admission en M1 Finance sur dossier puis entretien pour les candidats extérieurs ; admission conditionnée à la validation de trois prérequis pour les licenciés de Dauphine.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Bac+3 (180 ECTS) en gestion, économie appliquée ou mathématiques, ou diplôme de Grande École équivalent"
+   },
+   "to": {
+    "institution_id": "inst-paris-dauphine-psl",
+    "programme": "Master Finance",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaires d'un Bac+3 (180 ECTS) en gestion, économie appliquée ou mathématiques, ou d'un diplôme de Grande École (commerce, ingénieur, ENS) ou Grand Établissement équivalent ; maîtrise de l'anglais ; semestre à l'étranger et stages recommandés.",
+     "source_id": "src-i-dauphine-m1-finance"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Licenciés de Dauphine : admission sous réserve de validation de la licence et de 3 prérequis (Corporate finance, Mathématiques financières, Statistiques appliquées à la gestion). Candidats extérieurs : admissibilité sur dossier puis admission après entretien.",
+     "source_id": "src-i-dauphine-m1-finance"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des candidatures",
+     "date": "2027-01-14",
+     "source_id": "src-i-dauphine-m1-finance"
+    },
+    {
+     "label": "Clôture des candidatures",
+     "date": "2027-02-24",
+     "source_id": "src-i-dauphine-m1-finance"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
+  },
+  {
+   "id": "dauphine-m1-management-organisations-alternance",
+   "type": "admission_sur_titre",
+   "title": "Dauphine-PSL : Master 1 Management et organisations (alternance) après un Bac+3",
+   "summary": "Admission en M1 sur dossier puis entretiens pour les titulaires d'un Bac+3 en gestion, économie ou sciences sociales ; un accès direct en M2 existe pour la plupart des parcours (Bac+4).",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Bac+3 (180 ECTS) en gestion, économie ou sciences sociales"
+   },
+   "to": {
+    "institution_id": "inst-paris-dauphine-psl",
+    "programme": "Master Management et organisations (alternance)",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaires d'un Bac+3 (180 ECTS) ou équivalent, à Dauphine ou dans un autre établissement, en gestion, économie, sciences sociales ; les BBA conférant le grade de licence ne sont pas reconnus comme équivalent M1 (candidature en M1).",
+     "source_id": "src-i-dauphine-m1-mo-alternance"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Admission en 3 étapes : candidature en ligne, décision d'admissibilité aux entretiens sur dossier, décision d'admission par mail.",
+     "source_id": "src-i-dauphine-m1-mo-alternance"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des candidatures",
+     "date": "2027-01-14",
+     "source_id": "src-i-dauphine-m1-mo-alternance"
+    },
+    {
+     "label": "Clôture des candidatures",
+     "date": "2027-02-24",
+     "source_id": "src-i-dauphine-m1-mo-alternance"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
     }
    ]
   }

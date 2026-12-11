@@ -505,6 +505,72 @@
    "accessed": "2026-12-11",
    "academic_year": null,
    "excerpt": "Entry requirements : Bac+2 and Bac+3 ; entry into Master 1 - PGE2 : a Bachelor degree or equivalent ; dossier en ligne (CV, lettre de recommandation, relevés) puis entretien en ligne. Aucun calendrier publie."
+  },
+  {
+   "id": "src-i-hec-mim-admissions-en",
+   "url": "https://www.hec.edu/en/master-s-programs/master-management/admissions",
+   "title": "HEC Paris - Admissions: Master in Management (EN)",
+   "publisher": "HEC Paris",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Non-refundable application fee of 180 EUR (direct application) ; Round 4 deadline April 28, 2027 noon CEST ; via Join a School in France the fee is 250 EUR."
+  },
+  {
+   "id": "src-i-dauphine-l3-mgo",
+   "url": "https://dauphine.psl.eu/formations/licences/gestion/l3-management-et-gestion-des-organisations/admissions",
+   "title": "Dauphine-PSL - Admissions L3 Management et gestion des organisations",
+   "publisher": "Université Paris Dauphine - PSL",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "L3 MGO : apprentissage Paris et initial Londres ouverts aux Bac+2 (120 ECTS) ; initial Paris réservé aux L2 Dauphine et élèves de CPGE de lycées partenaires. Candidatures 2027 : 1er fév.-11 mars (apprentissage), 1er mars-18 mai (initial/Londres)."
+  },
+  {
+   "id": "src-i-dauphine-l3-action-publique",
+   "url": "https://dauphine.psl.eu/formations/licences/sciences-sociales/l3-action-publique/admissions",
+   "title": "Dauphine-PSL - Admissions L3 Action publique",
+   "publisher": "Université Paris Dauphine - PSL",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Accès direct pour L2 Sciences des Organisations de Dauphine ; sur dossier pour L2 MIE et extérieurs ayant suivi sociologie, science politique ou économie (dont khâgne BL via BCE) ; candidatures 2027 : 1er mars-18 mai via MyCandidature."
+  },
+  {
+   "id": "src-i-dauphine-l3-grandes-ecoles",
+   "url": "https://dauphine.psl.eu/formations/licences/economie-appliquee/l3-grandes-ecoles/admissions",
+   "title": "Dauphine-PSL - Admissions L3 Grandes Écoles (économie appliquée)",
+   "publisher": "Université Paris Dauphine - PSL",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Ouvert aux étudiants inscrits en 2e ou 3e année d une Grande École (ingénieur, commerce), hors césure ; candidature MyCandidature, test d admissibilité en présentiel (microéconomie) ; candidatures 2027 : 1er mars-18 mai."
+  },
+  {
+   "id": "src-i-dauphine-m1-finance",
+   "url": "https://dauphine.psl.eu/formations/masters/finance/m1/admissions",
+   "title": "Dauphine-PSL - Admissions Master 1 Finance",
+   "publisher": "Université Paris Dauphine - PSL",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Bac+3 (180 ECTS) en gestion, économie appliquée ou mathématiques, ou Grande École équivalente ; extérieurs : admissibilité sur dossier puis entretien ; candidatures 2027 du 14 janvier au 24 février via MyCandidature."
+  },
+  {
+   "id": "src-i-dauphine-m1-mo-alternance",
+   "url": "https://dauphine.psl.eu/formations/masters/management-et-organisations/m1-alternance/admissions",
+   "title": "Dauphine-PSL - Admissions M1 Management et organisations (alternance)",
+   "publisher": "Université Paris Dauphine - PSL",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Bac+3 (180 ECTS) en gestion, économie ou sciences sociales ; admission en 3 étapes (candidature, admissibilité sur dossier, admission) ; candidatures 2027 du 14 janvier au 24 février ; les BBA ne sont pas équivalents à un M1."
   }
  ]
 }

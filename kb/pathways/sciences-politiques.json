@@ -299,6 +299,61 @@
      "change": "création"
     }
    ]
+  },
+  {
+   "id": "dauphine-l3-action-publique-admission-bac2",
+   "type": "admission_directe_l2_l3",
+   "title": "Dauphine-PSL : L3 Action publique après une L2 ou une khâgne",
+   "summary": "Accès direct pour les L2 Sciences des Organisations de Dauphine ; accès sur dossier pour les L2 MIE et les extérieurs ayant suivi sociologie, science politique ou économie (L2 d'autres universités, khâgne BL via la banque BCE).",
+   "from": {
+    "level": "bac+2",
+    "requirement": "L2 avec enseignements de sociologie, science politique ou économie ; khâgne BL"
+   },
+   "to": {
+    "institution_id": "inst-paris-dauphine-psl",
+    "programme": "Licence Sciences sociales - Action publique",
+    "entry_level": "L3"
+   },
+   "eligibility": [
+    {
+     "text": "Accès sur dossier pour les extérieurs ayant suivi des enseignements de sociologie, science politique ou économie (prépas khâgne BL ou autres universités) ; connaissance des grands auteurs de sociologie et science politique demandée ; notions de droit public souhaitées.",
+     "source_id": "src-i-dauphine-l3-action-publique"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dépôt exclusif sur MyCandidature ; pour la khâgne BL, accès par la banque d'épreuves BCE et dépôt de pièces complémentaires sur la plateforme.",
+     "source_id": "src-i-dauphine-l3-action-publique"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des candidatures",
+     "date": "2027-03-01",
+     "source_id": "src-i-dauphine-l3-action-publique"
+    },
+    {
+     "label": "Clôture des candidatures",
+     "date": "2027-05-18",
+     "source_id": "src-i-dauphine-l3-action-publique"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création (AIE A1b)"
+    }
+   ]
   }
  ]
 }
