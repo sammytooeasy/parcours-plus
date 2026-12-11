@@ -147,22 +147,71 @@
     {
      "text": "Diplôme Bac+3 français visé par le ministère ou bachelor délivré hors de France après au moins trois ans d'études universitaires.",
      "source_id": "src-i-escp-mim-direct-admissions"
+    },
+    {
+     "text": "Page ESCP (candidatures pour septembre 2027) : être titulaire d'un bachelor délivré hors de France après au moins trois ans d'études universitaires, d'une licence française ou d'un diplôme visé bac+3 ; anglais B2 ; candidature possible l'année d'obtention du bachelor ; une seule candidature par an et par voie (directe ou Join a School in France). Les dates limites varient selon le pays de résidence.",
+     "source_id": "src-i-escp-mim-page-2027"
     }
    ],
    "procedure": [
     {
      "text": "Dossier (diplôme, relevés, CV, lettre de motivation), test d'anglais et de management, entretien à distance pour les candidats présélectionnés.",
      "source_id": "src-i-escp-mim-direct-admissions"
+    },
+    {
+     "text": "Candidature en ligne, étude du dossier, entretien de motivation pour les candidats retenus ; tests GMAT, GRE, CAT ou TAGE MAGE et test d'anglais (Cambridge, IELTS, TOEIC, TOEFL) listés sur la page.",
+     "source_id": "src-i-escp-mim-page-2027"
     }
    ],
-   "dates": [],
+   "dates": [
+    {
+     "label": "Clôture round 1",
+     "date": "2026-10-22",
+     "source_id": "src-i-escp-mim-page-2027"
+    },
+    {
+     "label": "Résultats round 1 (au plus tard)",
+     "date": "2026-11-25",
+     "source_id": "src-i-escp-mim-page-2027"
+    },
+    {
+     "label": "Clôture round 2",
+     "date": "2027-01-14",
+     "source_id": "src-i-escp-mim-page-2027"
+    },
+    {
+     "label": "Résultats round 2 (au plus tard)",
+     "date": "2027-02-25",
+     "source_id": "src-i-escp-mim-page-2027"
+    },
+    {
+     "label": "Clôture round 3",
+     "date": "2027-03-11",
+     "source_id": "src-i-escp-mim-page-2027"
+    },
+    {
+     "label": "Résultats round 3 (au plus tard)",
+     "date": "2027-04-21",
+     "source_id": "src-i-escp-mim-page-2027"
+    },
+    {
+     "label": "Clôture round 4 (réservé aux études antérieures hors de France)",
+     "date": "2027-05-04",
+     "source_id": "src-i-escp-mim-page-2027"
+    },
+    {
+     "label": "Résultats round 4 (au plus tard)",
+     "date": "2027-06-09",
+     "source_id": "src-i-escp-mim-page-2027"
+    }
+   ],
    "cost": {
     "text": "Frais de candidature 180 EUR non remboursables (gratuit pour les boursiers CROUS).",
     "source_id": "src-i-escp-mim-direct-admissions"
    },
    "statistics": [],
    "academic_year": "2027-2028",
-   "status": "UNVERIFIED",
+   "status": "VERIFIED",
    "provenance": "official_site",
    "lead_source_id": null,
    "last_verified": "2026-12-11",
@@ -170,6 +219,10 @@
     {
      "date": "2026-12-11",
      "change": "création"
+    },
+    {
+     "date": "2026-12-11",
+     "change": "A1b : page ESCP MiM lue (admissions septembre 2027, calendrier des rounds 2026/2027) -> VERIFIED"
     }
    ]
   },
