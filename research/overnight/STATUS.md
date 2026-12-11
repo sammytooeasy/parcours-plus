@@ -1,0 +1,17 @@
+# Nuit AIE v2 — état (résumé persistant pour reprise)
+
+- Fenêtre : 2026-12-11T02:41Z → 2026-12-11T10:41Z (8 h, UTC). Arrêt propre de tous les processus avant 2026-12-11T10:41Z.
+- Worktree : ~/hackathon/parcours-plus-aie, branche feature/academic-intelligence-engine-v2 (depuis funnel f363e0a).
+- Une autre session Claude travaille dans ~/hackathon/parcours-plus (branche funnel) : ne pas y toucher.
+- Contrat : docs/aie/CONTRACT.md. Dépôt GitHub PUBLIC : pas de secret, pas de donnée personnelle, pas de contenu non redistribuable.
+- Interdits : prod, dépense, API payante, migration distante, collecte Reddit automatisée, contournement.
+
+## Agents (max 3)
+| Agent | Périmètre d'écriture | État |
+|---|---|---|
+| A1 Institutional Research | kb/rules/, kb/sources/registry-institutional.json, kb/institutions-institutional.json, kb/pathways/{commerce-gestion,ingenierie,sciences-politiques,enseignement-recherche}.json, docs/aie/parcoursup-2027.md | lancé |
+| A2 Opportunity Discovery | kb/pathways/{sante,droit,informatique,mathematiques,sciences,lettres-langues-shs,architecture-art-design,international,transverse}.json, kb/sources/registry-discovery.json, kb/institutions-discovery.json, pipeline/community/, research/queries/ | lancé |
+| A3 Data Engineering | pipeline/ (hors community/), data/opendata/, js/aie/, tests/aie/, supabase/migrations/003_*.sql, kb/graph/ | lancé |
+
+## Journal
+- 2026-12-11T02:41Z : contrat commité (48c214d), agents lancés.

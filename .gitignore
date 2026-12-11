@@ -2,3 +2,7 @@
 node_modules/
 .env
 .vercel
+# AIE v2 : caches et téléchargements bruts (non versionnés)
+research/overnight/cache/
+pipeline/state/
+data/raw/
