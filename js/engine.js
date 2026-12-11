@@ -20,7 +20,7 @@
   const strength = d => Math.min(100, (d.pct_b || 0) + (d.pct_tb || 0) + (d.pct_tbf || 0));
 
   const E = {
-    ready: false, DATA: [], LIC: [], PLACES: new Map(), CITIES: new Map(),
+    ready: false, SOURCE: null, DATA: [], LIC: [], PLACES: new Map(), CITIES: new Map(),
     DOMAINS: { com: "Business school", ing: "Engineering school" }
   };
 
@@ -44,12 +44,29 @@
     }));
     E.ready = true;
   }
-  async function load() {
-    const r = await G.fetch(API + "?" + new URLSearchParams(QUERY));
-    if (!r.ok) throw new Error(`Parcoursup open data request failed (HTTP ${r.status})`);
-    const rows = await r.json();
-    if (!Array.isArray(rows)) throw new Error("Parcoursup open data returned an unexpected format");
-    useData(rows);
+  // Live official API first. If it fails or is slower than timeoutMs, use the saved copy of the same
+  // query (data/parcoursup-2025.json, downloaded 10/12/2026) and say so: E.SOURCE tells the UI which one is shown.
+  const SNAPSHOT = { url: "data/parcoursup-2025.json", saved: "10/12/2026" };
+  async function fetchRows(url, ms) {
+    const ctl = typeof AbortController === "function" ? new AbortController() : null;
+    const t = ctl && ms ? setTimeout(() => ctl.abort(), ms) : null;
+    try {
+      const r = await G.fetch(url, ctl ? { signal: ctl.signal } : undefined);
+      if (!r.ok) throw new Error(`Parcoursup open data request failed (HTTP ${r.status})`);
+      const rows = await r.json();
+      if (!Array.isArray(rows)) throw new Error("Parcoursup open data returned an unexpected format");
+      return rows;
+    } finally { if (t) clearTimeout(t); }
+  }
+  async function load(opts = {}) {
+    try {
+      useData(await fetchRows(API + "?" + new URLSearchParams(QUERY), opts.timeoutMs));
+      E.SOURCE = "live";
+    } catch (liveErr) {
+      if (!opts.snapshotUrl) throw liveErr;
+      useData(await fetchRows(opts.snapshotUrl));
+      E.SOURCE = "snapshot";
+    }
   }
 
   /* ---------- Places, distance, explorer ---------- */
@@ -412,7 +429,7 @@
   const SOURCE_NOTE = "Source: Parcoursup open data, 2025 session (French Ministry of Higher Education, Licence Ouverte / Open Licence). The ambitious / profile-aligned / lower-risk tiers compare your average with the bac honours of admitted students. GEI-UNIV criteria come from the 2026 notice (https://www.geiuniv.com/wp-content/uploads/2026/02/Notice-GEI-UNIV-2026-V4.pdf) and may change. This is not a probability of admission: programmes also look at teachers' comments, your specialities and your cover letter. In non-selective licences, applicants from the local académie have priority. Parcours+ is independent and not affiliated with Parcoursup or the French government.";
 
   Object.assign(E, {
-    API, QUERY, load, useData, inPlaces, distance, matches, csv, ABROAD, COUNTRIES, abroadList,
+    API, QUERY, SNAPSHOT, load, useData, inPlaces, distance, matches, csv, ABROAD, COUNTRIES, abroadList,
     GEI, SCHOOLS, routes, reroute, position, level, portfolio, TIERS, strategy, gems, safetyNet,
     SYNTHETIC_REPORT, analyseReport, SOURCE_NOTE
   });

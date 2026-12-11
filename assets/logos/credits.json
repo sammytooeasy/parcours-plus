@@ -1,0 +1,262 @@
+[
+ {
+  "name": "HEC Paris",
+  "cat": "business",
+  "src": "assets/logos/hec-paris.png",
+  "file": "File:HEC Paris.svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:HEC_Paris.svg",
+  "author": "École des hautes études commerciales de Paris"
+ },
+ {
+  "name": "ESSEC",
+  "cat": "business",
+  "src": "assets/logos/essec-business-school.png",
+  "file": "File:ESSEC Logo.svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:ESSEC_Logo.svg",
+  "author": "Unknown authorUnknown author"
+ },
+ {
+  "name": "ESCP",
+  "cat": "business",
+  "src": "assets/logos/escp-business-school.jpg",
+  "file": "File:ESCP LOGO CMJN.png",
+  "license": "CC BY-SA 4.0",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:ESCP_LOGO_CMJN.png",
+  "author": "ESCP Business School"
+ },
+ {
+  "name": "emlyon",
+  "cat": "business",
+  "src": "assets/logos/emlyon-business-school.jpg",
+  "file": "File:Logo emlyon 2021.png",
+  "license": "Public domain",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_emlyon_2021.png",
+  "author": "Unknown authorUnknown author"
+ },
+ {
+  "name": "IÉSEG",
+  "cat": "business",
+  "src": "assets/logos/iseg-school-of-management.jpg",
+  "file": "File:IESEGLogo2012.jpg",
+  "license": "CC BY-SA 3.0",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:IESEGLogo2012.jpg",
+  "author": "Webmasterieseg"
+ },
+ {
+  "name": "École polytechnique",
+  "cat": "engineering",
+  "src": "assets/logos/cole-polytechnique.png",
+  "file": "File:École polytechnique signature.svg",
+  "license": "Public domain",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:%C3%89cole_polytechnique_signature.svg",
+  "author": "École polytechnique"
+ },
+ {
+  "name": "CentraleSupélec",
+  "cat": "engineering",
+  "src": "assets/logos/centralesuplec.png",
+  "file": "File:Ecole Centrale Supelec logo.svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Ecole_Centrale_Supelec_logo.svg",
+  "author": "Unknown authorUnknown author"
+ },
+ {
+  "name": "École des Ponts",
+  "cat": "engineering",
+  "src": "assets/logos/cole-des-ponts-paristech.png",
+  "file": "File:Logo de l'Ecole des Ponts ParisTech (avec bordure).svg",
+  "license": "Public domain",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_de_l%27Ecole_des_Ponts_ParisTech_(avec_bordure).svg",
+  "author": "École nationale des ponts et chaussées"
+ },
+ {
+  "name": "INSA Lyon",
+  "cat": "engineering",
+  "src": "assets/logos/insa-lyon.png",
+  "file": "File:Logo INSA Lyon (2014).svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_INSA_Lyon_(2014).svg",
+  "author": "INSA"
+ },
+ {
+  "name": "INSA Toulouse",
+  "cat": "engineering",
+  "src": "assets/logos/insa-toulouse.jpg",
+  "file": "File:Logo INSAToulouse-RVB.jpg",
+  "license": "CC BY-SA 4.0",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_INSAToulouse-RVB.jpg",
+  "author": "Servicecom-insat"
+ },
+ {
+  "name": "ESPCI Paris",
+  "cat": "engineering",
+  "src": "assets/logos/espci-paris.jpg",
+  "file": "File:ESPCI-PSL.png",
+  "license": "CC BY-SA 4.0",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:ESPCI-PSL.png",
+  "author": "DanielE"
+ },
+ {
+  "name": "Arts et Métiers",
+  "cat": "engineering",
+  "src": "assets/logos/arts-et-mtiers-paristech.png",
+  "file": "File:New logo AM.svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:New_logo_AM.svg",
+  "author": "ArtsetMétiersDG"
+ },
+ {
+  "name": "ENS-PSL (Ulm)",
+  "cat": "research",
+  "src": "assets/logos/cole-normale-suprieure.png",
+  "file": "File:Logo École normale supérieure - PSL (ENS-PSL).svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_%C3%89cole_normale_sup%C3%A9rieure_-_PSL_(ENS-PSL).svg",
+  "author": "LeGraphiste"
+ },
+ {
+  "name": "ENS de Lyon",
+  "cat": "research",
+  "src": "assets/logos/cole-normale-suprieure-de-lyon.jpg",
+  "file": "File:Logo ENS de Lyon 2010.png",
+  "license": "Public domain",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_ENS_de_Lyon_2010.png",
+  "author": "User:Akiro, modified by User:Jameslwoodward"
+ },
+ {
+  "name": "Sciences Po",
+  "cat": "politics",
+  "src": "assets/logos/sciences-po.png",
+  "file": "File:Logo Sciences Po.svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_Sciences_Po.svg",
+  "author": "Paris Institute of Political Studies"
+ },
+ {
+  "name": "Sorbonne Université",
+  "cat": "university",
+  "src": "assets/logos/sorbonne-university.png",
+  "file": "File:Logo of Sorbonne University.svg",
+  "license": "Public domain",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_of_Sorbonne_University.svg",
+  "author": "Sorbonne Université"
+ },
+ {
+  "name": "Université Paris-Saclay",
+  "cat": "university",
+  "src": "assets/logos/paris-saclay-university.png",
+  "file": "File:Logo Université Paris-Saclay (ComUE).svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_Universit%C3%A9_Paris-Saclay_(ComUE).svg",
+  "author": "Université Paris-Saclay"
+ },
+ {
+  "name": "Dauphine-PSL",
+  "cat": "university",
+  "src": "assets/logos/paris-dauphine-university.jpg",
+  "file": "File:Dauphine logo 2019 - Bleu.png",
+  "license": "CC BY-SA 4.0",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:Dauphine_logo_2019_-_Bleu.png",
+  "author": "Dauphine-PSL"
+ },
+ {
+  "name": "Université Paris Cité",
+  "cat": "university",
+  "src": "assets/logos/universit-paris-cit.png",
+  "file": "File:Logo Université Paris-Cité (partenariat Wikimédia).svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_Universit%C3%A9_Paris-Cit%C3%A9_(partenariat_Wikim%C3%A9dia).svg",
+  "author": "Graphéine"
+ },
+ {
+  "name": "Paris-Panthéon-Assas",
+  "cat": "university",
+  "src": "assets/logos/panthon-assas-university.png",
+  "file": "File:Logo Panthéon-Assas.svg",
+  "license": "Public domain",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_Panth%C3%A9on-Assas.svg",
+  "author": "Université Panthéon-Assas"
+ },
+ {
+  "name": "Université Grenoble Alpes",
+  "cat": "university",
+  "src": "assets/logos/grenoble-alpes-university.jpg",
+  "file": "File:Logo Université Grenoble-Alpes (2020).jpg",
+  "license": "CC BY-SA 4.0",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_Universit%C3%A9_Grenoble-Alpes_(2020).jpg",
+  "author": "Dragibus123"
+ },
+ {
+  "name": "Aix-Marseille Université",
+  "cat": "university",
+  "src": "assets/logos/aix-marseille-university.jpg",
+  "file": "File:Aix Marseille Université logo 2024.png",
+  "license": "Public domain",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:Aix_Marseille_Universit%C3%A9_logo_2024.png",
+  "author": "Université d'Aix-Marseille"
+ },
+ {
+  "name": "Université de Strasbourg",
+  "cat": "university",
+  "src": "assets/logos/university-of-strasbourg.png",
+  "file": "File:Université de Strasbourg.svg",
+  "license": "Public domain",
+  "trademark": false,
+  "source": "https://commons.wikimedia.org/wiki/File:Universit%C3%A9_de_Strasbourg.svg",
+  "author": "Université de Strasbourg"
+ },
+ {
+  "name": "Université de Bordeaux",
+  "cat": "university",
+  "src": "assets/logos/university-of-bordeaux.png",
+  "file": "File:Universität Bordeaux Logo.svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Universit%C3%A4t_Bordeaux_Logo.svg",
+  "author": "Unknown authorUnknown author"
+ },
+ {
+  "name": "UNIL Lausanne",
+  "cat": "international",
+  "src": "assets/logos/university-of-lausanne.png",
+  "file": "File:Logo Université de Lausanne.svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_Universit%C3%A9_de_Lausanne.svg",
+  "author": "University of Lausanne"
+ },
+ {
+  "name": "EPFL",
+  "cat": "international",
+  "src": "assets/logos/cole-polytechnique-fdrale-de-lausanne.png",
+  "file": "File:Logo EPFL 2019.svg",
+  "license": "Public domain",
+  "trademark": true,
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_EPFL_2019.svg",
+  "author": "Unknown authorUnknown author"
+ }
+]

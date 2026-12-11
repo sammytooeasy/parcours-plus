@@ -8,8 +8,8 @@
   --muted: #5A6273;          /* 5.9:1 on --bg */
   --line: #E3E3DC;
   --line-strong: #CFCFC6;
-  --accent: #635BDB;         /* 4.9:1 on white */
-  --accent-ink: #4A42C2;
+  --accent: #4338CA;         /* about 7.9:1 on white (estimate; checked below) */
+  --accent-ink: #3730A3;
   --accent-soft: #EEEDFB;
   --ok: #1F6B45;
   --warn: #8A5300;

@@ -331,7 +331,7 @@
     const sim = $("sim");
     if (res.route) {
       sim.className = "sim sim--ok";
-      sim.innerHTML = `<p class="sim__dream">The route changes. The dream doesn't.</p>
+      sim.innerHTML = `<p class="sim__dream">The route changes. The dream <em>doesn't.</em></p>
         <p>${prefix}<strong>Alternative pathway found.</strong> <span class="muted">(Hypothetical simulation.)</span></p>
         <p class="small">${esc(res.route.label)} — ${esc(kindLabel(res.route.kind))}</p>
         ${res.steps && res.steps.length ? `<ol class="sim__steps">${res.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>` : ""}`;
@@ -451,13 +451,14 @@
     refreshStrategy();
     $("stats").textContent = "Loading the open data…";
     try {
-      await E.load();
+      await E.load({ timeoutMs: 8000, snapshotUrl: E.SNAPSHOT.url });
       dataStatus = "ready";
       const fill = (id, keys) => { $(id).replaceChildren(...[...keys].sort((a, b) => a.localeCompare(b, "fr")).map((k) => new Option(k))); };
       if (E.PLACES) fill("places", E.PLACES.keys());
       if (E.CITIES) fill("cities", E.CITIES.keys());
       const lic = E.LIC || [];
-      $("stats").textContent = `${lic.length} programmes (licences, LAS and PASS) across ${new Set(lic.map((d) => d.g_ea_lib_vx)).size} universities and other institutions.`;
+      $("stats").textContent = `${lic.length} programmes (licences, LAS and PASS) across ${new Set(lic.map((d) => d.g_ea_lib_vx)).size} universities and other institutions.` +
+        (E.SOURCE === "snapshot" ? ` The live official API did not respond in time, so this is our saved copy of the same official data (downloaded ${E.SNAPSHOT.saved}).` : "");
       $("csv").disabled = false;
       explore();
     } catch (e) {

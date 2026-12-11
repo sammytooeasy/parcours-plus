@@ -21,17 +21,68 @@
     "Ecole d'Ingénieur": "Engineering school", "Ecole de Commerce": "Business school", "IFSI": "Nursing school (IFSI)",
     "EFTS": "Social work school", "Autre formation": "Other programme" };
   const list = $("inst-list"), input = $("start-school"), hint = $("start-school-hint");
+  // Categories: by programme type (fili), by name for school families, and by discipline from the
+  // programmes each institution offers in the engine's official dataset. Nothing here is invented.
+  const PROGS = new Map();      // normalised institution name -> Set of programme names (lower case)
+  const has = (x, ...t) => t.some(f => x.types.has(f));
+  const named = re => x => re.test(norm(x.name));
+  const offers = re => x => [...(PROGS.get(norm(x.name)) || [])].some(p => re.test(p));
+  const CATS = [
+    ["all", "All", () => true],
+    ["roadmap", "Roadmap available", x => VERIFIED.has(norm(x.name))],
+    ["business", "Business", x => has(x, "Ecole de Commerce")],
+    ["engineering", "Engineering", x => has(x, "Ecole d'Ingénieur")],
+    ["university", "Universities", x => has(x, "Licence", "Licence_Las")],
+    ["iep", "Sciences Po & IEPs", named(/sciences po|etudes politiques/)],
+    ["ens", "ENS", named(/normale superieure/)],
+    ["health", "Medicine & health", x => has(x, "PASS", "Licence_Las", "IFSI") || offers(/sante|medecine|pharmacie/)(x)],
+    ["law", "Law", offers(/droit/)],
+    ["maths", "Mathematics", offers(/mathematiques/)],
+    ["cs", "Computer science", offers(/informatique/)],
+    ["econ", "Economics", offers(/economie/)],
+    ["cpge", "Prep classes (CPGE)", x => has(x, "CPGE")],
+    ["bts", "BTS", x => has(x, "BTS")],
+    ["but", "BUT & IUT", x => has(x, "BUT") || named(/\biut\b/)(x)],
+    ["arts", "Arts & design", named(/beaux-arts|\bart(s)?\b|design/)],
+    ["architecture", "Architecture", named(/architecture/)],
+    ["vet", "Veterinary", named(/veterinaire|vetagro|oniris/)],
+    ["apprentice", "Apprenticeships", named(/apprenti|\bcfa\b/)],
+    ["social", "Social work", x => has(x, "EFTS")]
+  ];
+  let cat = "all";
+  const cats = $("cats");
+  function pool() {
+    const test = CATS.find(c => c[0] === cat)[2];
+    const v = [...VERIFIED.values()].map(x => ({ name: x.sc, types: new Set(), verified: true }));
+    const o = [...ALL.values()].filter(x => !VERIFIED.has(norm(x.name)));
+    return [...v, ...o].filter(test);
+  }
   function fillList() {
-    const v = [...VERIFIED.values()].map(x => `<option value="${esc(x.sc)}">Roadmap available</option>`);
-    const o = [...ALL.values()].filter(x => !VERIFIED.has(norm(x.name))).sort((a, b) => a.name.localeCompare(b.name, "fr"))
-      .map(x => `<option value="${esc(x.name)}">${esc([...x.types].map(t => FILI[t] || t).slice(0, 2).join(", "))}</option>`);
-    list.innerHTML = v.join("") + o.join("");
+    const items = pool().sort((a, b) => (b.verified ? 1 : 0) - (a.verified ? 1 : 0) || a.name.localeCompare(b.name, "fr"));
+    list.innerHTML = items.map(x => `<option value="${esc(x.name)}">${x.verified ? "Roadmap available" : esc([...x.types].map(t => FILI[t] || t).slice(0, 2).join(", "))}</option>`).join("");
+    const label = CATS.find(c => c[0] === cat)[1];
+    input.placeholder = cat === "all" ? `Search ${items.length.toLocaleString("en-GB")} institutions` : `${label}: ${items.length.toLocaleString("en-GB")} institutions`;
+  }
+  if (cats) {
+    cats.innerHTML = CATS.map(([id, label]) => `<button type="button" class="cat" data-cat="${id}" aria-pressed="${id === cat}">${esc(label)}</button>`).join("");
+    cats.addEventListener("click", e => {
+      const b = e.target.closest("[data-cat]"); if (!b) return;
+      cat = b.dataset.cat;
+      cats.querySelectorAll("[data-cat]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+      fillList(); input.value = ""; describe(); input.focus();
+    });
   }
   fillList();
-  fetch(API + "?" + new URLSearchParams({ select: "g_ea_lib_vx,fili", group_by: "g_ea_lib_vx,fili" }))
+  // Institution list: the official 2025 Parcoursup open data, saved with the site so search never waits on the API.
+  fetch("data/institutions-2025.json")
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(rows => { rows.forEach(r => { const k = norm(r.g_ea_lib_vx); if (!k) return; (ALL.get(k) || ALL.set(k, { name: r.g_ea_lib_vx, types: new Set() }).get(k)).types.add(r.fili); }); fillList(); describe(); })
     .catch(() => { hint.textContent = "Only institutions with a documented roadmap can be searched right now."; });
+  (function progs() {   // disciplines become filterable once the engine's official dataset is loaded
+    if (!E.ready) return setTimeout(progs, 400);
+    E.DATA.forEach(d => { const k = norm(d.g_ea_lib_vx); (PROGS.get(k) || PROGS.set(k, new Set()).get(k)).add(norm(d.fil_lib_voe_acc)); });
+    fillList();
+  })();
   function lookup() {
     const k = norm(input.value);
     if (VERIFIED.has(k)) return { kind: "verified", ...VERIFIED.get(k) };
@@ -42,7 +93,7 @@
     const r = lookup();
     hint.className = "start__hint" + (r.kind === "verified" ? " is-ok" : "");
     hint.textContent = r.kind === "verified" ? "Roadmap available" : r.kind === "data" ? "Pathways not yet documented: official programme data only"
-      : input.value.trim() ? "Choose an institution from the list" : "Search more than 3,000 institutions";
+      : input.value.trim() ? "Choose an institution from the list" : "Pick a category or start typing";
   }
   input.addEventListener("input", describe);
   describe();
@@ -152,155 +203,140 @@
   $("pricing-btn").addEventListener("click", () => { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); });
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 
-  /* ---------- Academic constellation ---------- */
-  // Field icons are generic glyphs drawn for Parcours+, not institutional logos. Names are shown for
-  // illustration only and imply no affiliation or endorsement.
-  const ICON = {
-    business: '<path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/>',
-    engineering: '<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>',
-    university: '<path d="M3 9l9-5 9 5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/>',
-    research: '<path d="M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4zM20 5h-4a3 3 0 0 0-3 3"/>',
-    politics: '<path d="M12 4v16M6 8h12M6 8l-3 6h6zM18 8l-3 6h6zM8 20h8"/>',
-    health: '<path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z"/>',
-    arts: '<path d="M12 4a8 8 0 1 0 0 16c1.5 0 2-1 1.5-2s.2-2 1.5-2H18a3 3 0 0 0 3-3c0-5-4-9-9-9z"/><circle cx="8" cy="11" r="1"/><circle cx="12" cy="8" r="1"/><circle cx="16" cy="11" r="1"/>',
-    architecture: '<path d="M12 3l-7 17M12 3l7 17M7.5 14h9M12 3v3"/>',
-    veterinary: '<circle cx="7" cy="9" r="1.6"/><circle cx="17" cy="9" r="1.6"/><circle cx="10" cy="5.5" r="1.6"/><circle cx="14" cy="5.5" r="1.6"/><path d="M12 12c-3 0-5 3-5 5s2 2 5 1c3 1 5 1 5-1s-2-5-5-5z"/>',
-    prep: '<path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/>',
-    vocational: '<path d="M14 6a4 4 0 0 0-5 5l-5 5 3 3 5-5a4 4 0 0 0 5-5l-2 2-3-3z"/>',
-    maths: '<path d="M18 5H7l6 7-6 7h11"/>'
+  /* ---------- Academic constellation ----------
+     Official logos (assets/logos/credits.json: Wikimedia Commons files linked from each institution's
+     Wikidata entry, licence recorded per file) orbit on three tilted elliptical rings with depth.
+     Fine "route" strands fan behind them and comets travel along the strands. Spec: docs/design/DIRECTION.md. */
+  const orbit = $("orbit"), host = $("marks"), svg = $("strands"), home = document.querySelector(".home");
+  if (!orbit || !host || !svg) return;
+  const NS = "http://www.w3.org/2000/svg";
+  const RINGS = [{ rx: 150, n: 4, rev: 70, dir: 1 }, { rx: 250, n: 6, rev: 110, dir: -1 }, { rx: 360, n: 8, rev: 160, dir: 1 }];
+  const TILT = -12 * Math.PI / 180, RATIO = 1.9;
+  let logos = [], chips = [], spare = [], geo = null, zones = [], running = true, last = 0, nextComet = 1.2, lastStrand = -1, swapT = 20;
+  const mode = () => innerWidth < 768 ? "marquee" : innerWidth < 1100 ? "band" : "full";
+  const chipEl = l => {
+    const el = document.createElement("span"); el.className = "chip";
+    el.innerHTML = `<img src="${esc(l.src)}" alt="" width="24" height="24" decoding="async"><span>${esc(l.name)}</span>`;
+    return el;
   };
-  const POOL = [
-    ["HEC Paris", "business"], ["ESSEC", "business"], ["ESCP", "business"], ["EDHEC", "business"], ["emlyon", "business"], ["IÉSEG", "business"],
-    ["École polytechnique", "engineering"], ["CentraleSupélec", "engineering"], ["MINES Paris", "engineering"], ["École des Ponts", "engineering"], ["INSA Lyon", "engineering"],
-    ["Université Paris-Saclay", "university"], ["Sorbonne Université", "university"], ["Université Paris Cité", "university"], ["Paris Dauphine-PSL", "university"],
-    ["Université Paris-Panthéon-Assas · Law", "university"], ["UPEC", "university"], ["ENS-PSL", "research"], ["ENS de Lyon", "research"], ["ENS Paris-Saclay", "research"], ["INSA Toulouse", "engineering"],
-    ["Sciences Po", "politics"], ["Sciences Po Lyon", "politics"], ["Medicine · PASS & LAS", "health"], ["Pharmacy", "health"], ["Nursing · IFSI", "health"],
-    ["Maths & computer science", "maths"], ["Beaux-Arts de Paris", "arts"], ["Arts & design", "arts"], ["ENSA Paris-Belleville · Architecture", "architecture"],
-    ["Vet school · ENVA", "veterinary"], ["CPGE preparatory classes", "prep"], ["BUT · IUT", "vocational"], ["BTS", "vocational"], ["Apprenticeships", "vocational"]
-  ];
-  const host = $("marks"), hero = document.querySelector(".home"), center = $("hero-center"), sky = $("sky");
-  if (!host || !hero || !center) return;
-  const rand = (a, b) => a + Math.random() * (b - a);
-  const mq = () => window.innerWidth;
-  const count = () => mq() < 700 ? 0 : mq() < 1200 ? 8 : 16;
-  let order = POOL.map((_, i) => i).sort(() => Math.random() - .5), cursor = 0;
-  const nextInst = () => POOL[order[cursor++ % order.length]];
-  function makeMark(i, n) {
-    const el = document.createElement("button");
-    el.type = "button"; el.tabIndex = -1; el.className = "mark-i";
-    const m = { el, z: rand(.55, 1), zone: i % 2, rf: rand(.5, 1), th: (i / n) * Math.PI * 2, dir: i % 2 ? 1 : -1,
-      occ: 1, speed: rand(.1, .2), bob: rand(0, 6.28), life: rand(9, 18), age: rand(0, 5), shoot: 0, hover: false, w: 0, h: 0, p: null };
-    assign(m, nextInst());
-    el.addEventListener("mouseenter", () => m.hover = true); el.addEventListener("mouseleave", () => m.hover = false);
-    el.addEventListener("click", () => { const v = VERIFIED.get(norm(m.name)); input.value = v ? v.sc : m.name; describe(); input.focus(); });
-    host.appendChild(el);
-    return m;
+  function layout() {
+    const r = orbit.getBoundingClientRect(), W = r.width, H = r.height, m = mode();
+    const cx = m === "full" ? W * .72 : W / 2, cy = m === "full" ? H * .46 : H / 2;
+    const s = m === "full" ? Math.max(.7, Math.min(1.15, W / 1440)) : Math.min(1, (W / 2 - 70) / 360, (H / 2 - 10) / (360 / RATIO));
+    geo = { W, H, cx, cy, s, m };
+    // keep-out zones: every hero text/form block, in orbit coordinates
+    zones = [...document.querySelectorAll("#hero-center > *, #affil, .home__world")].filter(e => e.offsetParent).map(e => {
+      const b = e.getBoundingClientRect();
+      return { l: b.left - r.left - 24, t: b.top - r.top - 24, r: b.right - r.left + 24, b: b.bottom - r.top + 24 };
+    });
+    drawStrands();
   }
-  function assign(m, [name, cat]) {
-    m.name = name;
-    const ok = VERIFIED.has(norm(name));
-    m.el.style.setProperty("--fs", `${Math.round(12 + m.z * 4)}px`);
-    m.el.innerHTML = `<span class="mark-i__in"><svg class="mark-i__ico" viewBox="0 0 24 24" aria-hidden="true">${ICON[cat]}</svg><span>${esc(name)}</span>${ok ? '<span class="mark-i__ok" title="Roadmap available"></span>' : ""}</span>`;
-    m.w = m.el.offsetWidth; m.h = m.el.offsetHeight;
+  function ringPos(ring, th) {
+    const rx = ring.rx * geo.s, ry = rx / RATIO, x = Math.cos(th) * rx, y = Math.sin(th) * ry;
+    return [geo.cx + x * Math.cos(TILT) - y * Math.sin(TILT), geo.cy + x * Math.sin(TILT) + y * Math.cos(TILT)];
   }
-  let marks = [], W = 0, H = 0, protect = null, zones = [];
+  let strandPaths = [];
+  function drawStrands() {
+    const { W, H, cx, cy, s } = geo;
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    const R = 360 * s, ox = cx - R * 1.05, oy = cy + R / RATIO * 1.35;   // shared origin, bottom-left of the rings
+    let html = `<defs><linearGradient id="comet" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#4338CA" stop-opacity="0"/><stop offset="1" stop-color="#4338CA"/></linearGradient></defs>`;
+    strandPaths = [];
+    for (let i = 0; i < 28; i++) {
+      const a = (-100 + (100 * i) / 27) * Math.PI / 180;         // fan of ~100 degrees, opening up and to the right
+      const ex = ox + Math.cos(a) * R * 2.6, ey = oy + Math.sin(a) * R * 1.55;
+      const c1x = ox + R * .55, c1y = oy - R * .05, c2x = cx + (ex - cx) * .35, c2y = cy + (ey - cy) * .35;
+      const d = `M${ox.toFixed(1)} ${oy.toFixed(1)} C${c1x.toFixed(1)} ${c1y.toFixed(1)} ${c2x.toFixed(1)} ${c2y.toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}`;
+      strandPaths.push(d);
+      html += `<path class="s" d="${d}" opacity="${i % 3 === 2 ? .18 : .35}"/>`;
+    }
+    svg.innerHTML = html;
+  }
+  function place(c, t) {
+    const ring = RINGS[c.ring], th = c.th0 + c.dir * (t * 2 * Math.PI / ring.rev);
+    const [x, y] = ringPos(ring, th), z = (Math.sin(th) + 1) / 2;   // front half of the ellipse is nearer
+    const w = c.el.offsetWidth || 140, h = 36, sc = .78 + .22 * z;
+    const box = { l: x - w * sc / 2, r: x + w * sc / 2, t: y - h * sc / 2, b: y + h * sc / 2 };
+    const blocked = zones.some(q => box.r > q.l && box.l < q.r && box.b > q.t && box.t < q.b) || box.l < 0 || box.r > geo.W || box.t < 0 || box.b > geo.H;
+    c.x = x; c.y = y; c.box = box; c.z = z;
+    c.el.style.transform = `translate3d(${(x - w / 2).toFixed(1)}px, ${(y - h / 2).toFixed(1)}px, 0) scale(${sc.toFixed(3)})`;
+    c.el.style.opacity = blocked || c.fading ? 0 : (.45 + .55 * z).toFixed(3);
+    c.el.style.filter = z < .5 ? `blur(${(1.2 * (1 - z * 2)).toFixed(2)}px)` : "none";
+    c.el.style.zIndex = String(Math.round(z * 100));
+  }
+  function hideOverlaps() {   // two chips crossing on the tilted rings: the farther one steps back
+    for (let i = 0; i < chips.length; i++) for (let j = i + 1; j < chips.length; j++) {
+      const a = chips[i].box, b = chips[j].box;
+      if (a && b && a.r > b.l - 6 && a.l < b.r + 6 && a.b > b.t - 4 && a.t < b.b + 4) (chips[i].z < chips[j].z ? chips[i] : chips[j]).el.style.opacity = 0;
+    }
+  }
   function build() {
-    host.innerHTML = ""; marks = [];
-    const n = reduce ? Math.min(count(), 10) : count();
-    for (let i = 0; i < n; i++) marks.push(makeMark(i, n));
-    measure();
-    marks.forEach(m => { respawn(m); m.p = pos(m); });
-    marks.forEach((m, i) => setTimeout(() => m.el.classList.add("is-on"), reduce ? 0 : 300 + i * 90));
-  }
-  function measure() {
-    const r = host.getBoundingClientRect(), c = center.getBoundingClientRect();
-    W = r.width; H = r.height;
-    protect = { l: c.left - r.left - 24, r: c.right - r.left + 24, t: c.top - r.top - 12, b: c.bottom - r.top + 12 };
-    marks.forEach(m => { m.w = m.el.offsetWidth; m.h = m.el.offsetHeight; });
-    const side = protect.l;
-    zones = [{ cx: side / 2, cy: H / 2, rx: Math.max(10, side / 2 - 70), ry: H * .4 }, { cx: W - side / 2, cy: H / 2, rx: Math.max(10, side / 2 - 70), ry: H * .4 }];
-  }
-  function pos(m) {
-    const z = zones[m.zone];
-    const x = z.cx + Math.cos(m.th) * z.rx * m.rf, y = z.cy + Math.sin(m.th) * z.ry * m.rf + Math.sin(m.bob) * 5;
-    return [Math.min(W - m.w / 2 - 8, Math.max(m.w / 2 + 8, x)), Math.min(H - m.h / 2 - 8, Math.max(m.h / 2 + 8, y))];
-  }
-  function clear(x, y, m) {   // 0 over the text/product column, 1 well clear of it
-    const hw = m.w / 2, hh = m.h / 2;
-    const dx = Math.max(protect.l - (x + hw), (x - hw) - protect.r, 0), dy = Math.max(protect.t - (y + hh), (y - hh) - protect.b, 0);
-    return Math.min(1, Math.max(dx, dy) / 30);
-  }
-  function place(m, a) {
-    const [x, y] = pos(m); m.p = [x, y];
-    const vis = clear(x, y, m);
-    m.el.style.transform = `translate3d(${(x - m.w / 2).toFixed(1)}px, ${(y - m.h / 2).toFixed(1)}px, 0)`;
-    m.el.style.opacity = (a * vis * m.occ * (0.5 + m.z * 0.5)).toFixed(3);
-    m.el.style.pointerEvents = vis > .5 && a > .5 ? "auto" : "none";
-  }
-  function respawn(m) {   // re-enter at the free spot farthest from every other badge
-    let best = null, bestD = -1;
-    for (let k = 0; k < 12; k++) {
-      m.th = rand(0, 6.28); m.zone = Math.random() < .5 ? 0 : 1; m.rf = rand(.45, 1);
-      const [x, y] = pos(m);
-      const d = Math.min(...marks.filter(o => o !== m && o.p).map(o => Math.hypot((o.p[0] - x) / ((o.w + m.w) / 2), (o.p[1] - y) / ((o.h + m.h) / 2 + 8))), 9);
-      if (d > bestD) { bestD = d; best = [m.th, m.zone, m.rf]; }
+    host.innerHTML = ""; chips = []; spare = [];
+    const m = mode();
+    if (m === "marquee") {   // two identical runs make a seamless loop
+      [...logos, ...logos].forEach(l => host.appendChild(chipEl(l)));
+      svg.innerHTML = "";
+      return;
     }
-    [m.th, m.zone, m.rf] = best;
-  }
-  function separate() {
-    for (let i = 0; i < marks.length; i++) for (let j = i + 1; j < marks.length; j++) {
-      const a = marks[i], b = marks[j];
-      if (a.p && b.p && Math.abs(a.p[0] - b.p[0]) < (a.w + b.w) / 2 + 6 && Math.abs(a.p[1] - b.p[1]) < (a.h + b.h) / 2 + 4) {
-        const back = a.z < b.z ? a : b; if (!back.hover) { back.th += 0.04 * back.dir; back.rf = Math.max(.35, Math.min(1, back.rf + (back.p[1] < (a === back ? b : a).p[1] ? -.01 : .01))); }
+    const order = [...logos];
+    let k = 0;
+    RINGS.forEach((ring, ri) => {
+      for (let i = 0; i < ring.n && k < order.length; i++, k++) {
+        const el = chipEl(order[k]); host.appendChild(el);
+        chips.push({ el, ring: ri, dir: ring.dir, th0: (i / ring.n) * 2 * Math.PI + ri * .5, logo: order[k] });
       }
-    }
+    });
+    spare = order.slice(k);
+    layout();
+    const t = reduce ? 0 : performance.now() / 1000;
+    chips.forEach(c => place(c, t)); hideOverlaps();
+    if (!reduce) chips.forEach((c, i) => { c.el.animate([{ opacity: 0 }, { opacity: c.el.style.opacity }], { duration: 700, delay: 150 + i * 60, fill: "backwards", easing: "ease-out" }); });
   }
-  build();
-  let lastW = window.innerWidth;
-  window.addEventListener("resize", () => { if (Math.abs(window.innerWidth - lastW) > 80) { lastW = window.innerWidth; build(); } else measure(); if (reduce) marks.forEach(m => place(m, 1)); });
-  if (reduce) { marks.forEach(m => place(m, 1)); return; }
-  let running = true, last = performance.now(), nextShoot = 3, nextMeteor = 1.5;
-  function meteor() {
-    if (!sky || mq() < 700) return;
-    const s = document.createElement("span"); s.className = "meteor";
-    s.style.left = `${rand(55, 100)}%`; s.style.top = `${rand(-5, 30)}%`; s.style.setProperty("--d", `${rand(3.5, 6).toFixed(1)}s`);
-    sky.appendChild(s); s.addEventListener("animationend", () => s.remove());
+  function comet() {
+    if (!strandPaths.length) return;
+    let i; do { i = Math.floor(Math.random() * strandPaths.length); } while (i === lastStrand && strandPaths.length > 1);
+    lastStrand = i;
+    const p = document.createElementNS(NS, "path");
+    p.setAttribute("d", strandPaths[i]); p.setAttribute("class", "c");
+    svg.appendChild(p);
+    const L = p.getTotalLength();
+    p.style.strokeDasharray = `90 ${L + 90}`;
+    const a = p.animate([{ strokeDashoffset: 90 }, { strokeDashoffset: -L }], { duration: 2400, easing: "ease-in-out" });
+    a.onfinish = () => {
+      p.remove();
+      const near = chips.filter(c => c.ring === 0 && +c.el.style.opacity > .4);
+      const hit = near[Math.floor(Math.random() * near.length)];
+      if (hit) { hit.el.classList.add("is-hit"); setTimeout(() => hit.el.classList.remove("is-hit"), 400); }
+    };
+  }
+  function swap() {   // crossfade one orbiting logo for one waiting off-stage, so all institutions appear over time
+    if (!spare.length || !chips.length) return;
+    const c = chips[Math.floor(Math.random() * chips.length)];
+    c.fading = true;
+    setTimeout(() => {
+      spare.push(c.logo); c.logo = spare.shift();
+      const n = chipEl(c.logo); c.el.innerHTML = n.innerHTML; c.fading = false;
+    }, 400);
   }
   function tick(now) {
-    if (!running || document.hidden) return;
+    if (!running || document.hidden || mode() === "marquee") return;
     const dt = Math.min(.05, (now - last) / 1000); last = now;
-    if ((nextShoot -= dt) <= 0) {
-      const c = marks.filter(m => !m.hover && !m.shoot), m = c[Math.floor(Math.random() * c.length)];
-      if (m) { m.shoot = 1.2; m.el.classList.add("is-shooting"); }
-      nextShoot = rand(4.5, 8);
-    }
-    if ((nextMeteor -= dt) <= 0) { meteor(); nextMeteor = rand(4.2, 8.7); }
-    separate();
-    const hit = new Set();
-    for (let i = 0; i < marks.length; i++) for (let j = i + 1; j < marks.length; j++) {
-      const p = marks[i], q = marks[j];
-      if (p.p && q.p && Math.abs(p.p[0] - q.p[0]) < (p.w + q.w) / 2 + 4 && Math.abs(p.p[1] - q.p[1]) < (p.h + q.h) / 2 + 2) hit.add(p.hover ? q : q.hover ? p : (p.z < q.z ? p : q));
-    }
-    for (const m of marks) m.occ += ((hit.has(m) ? 0 : 1) - m.occ) * Math.min(1, dt * 10);
-    for (const m of marks) {
-      if (!m.hover) {
-        let v = m.speed * (m.zone ? 1 : -1);
-        if (m.shoot > 0) {
-          m.shoot -= dt; v *= 12;
-          const sd = m.zone ? 1 : -1, z = zones[m.zone], vx = -Math.sin(m.th) * z.rx * sd, vy = Math.cos(m.th) * z.ry * sd;
-          m.el.style.setProperty("--trail", `${(Math.atan2(vy, vx) * 180 / Math.PI).toFixed(0)}deg`);
-          if (m.shoot <= 0) { m.shoot = 0; m.el.classList.remove("is-shooting"); }
-        }
-        m.th += v * dt; m.bob += dt * .9; m.age += dt;
-      }
-      let a = 1;   // lifecycle: fade out, swap to the next institution in the rotation, fade back in elsewhere
-      if (m.age > m.life) { a = Math.max(0, 1 - (m.age - m.life) / .8); if (a === 0) { m.age = 0; m.life = rand(9, 18); assign(m, nextInst()); respawn(m); } }
-      else if (m.age < .8) a = m.age / .8;
-      if (m.hover) a = 1;
-      place(m, a);
-    }
+    const t = now / 1000;
+    chips.forEach(c => place(c, t));
+    hideOverlaps();
+    if ((nextComet -= dt) <= 0) { if (svg.querySelectorAll(".c").length < 2) comet(); nextComet = 3.2; }
+    if ((swapT -= dt) <= 0) { swap(); swapT = 20; }
     requestAnimationFrame(tick);
   }
-  new IntersectionObserver(es => { running = es[0].isIntersecting; if (running) { last = performance.now(); requestAnimationFrame(tick); } }).observe(hero);
-  document.addEventListener("visibilitychange", () => { if (!document.hidden && running) { last = performance.now(); requestAnimationFrame(tick); } });
+  const start = () => { if (reduce) return; last = performance.now(); requestAnimationFrame(tick); };
+  fetch("assets/logos/credits.json").then(r => r.json()).then(list => {
+    logos = list;
+    build(); start();
+    let lastMode = mode();
+    let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (mode() !== lastMode) { lastMode = mode(); build(); start(); } else if (lastMode !== "marquee") { layout(); if (reduce) { chips.forEach(c => place(c, 0)); hideOverlaps(); } } }, 120); });
+    // the form grows when grades are extracted: refresh the keep-out zones
+    new ResizeObserver(() => { if (geo && mode() !== "marquee") { layout(); if (reduce) { chips.forEach(c => place(c, 0)); hideOverlaps(); } } }).observe($("hero-center"));
+    new IntersectionObserver(es => { running = es[0].isIntersecting; if (running) start(); }).observe(home);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden && running) start(); });
+  }).catch(() => { orbit.hidden = true; });
 })();

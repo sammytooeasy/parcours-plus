@@ -95,3 +95,34 @@ test("explorer: matches, distance, csv, abroadList, safetyNet", () => {
   const sn = E.safetyNet({ domain: "com", school: "HEC Paris", average: 14 });
   assert.ok(sn.sections.length >= 5);
 });
+
+function engineWithFetch(fetchImpl) {
+  const ctx = { PP: {}, fetch: fetchImpl, AbortController, URLSearchParams, setTimeout, clearTimeout };
+  ctx.globalThis = ctx;
+  vm.createContext(ctx);
+  vm.runInContext(src, ctx);
+  return ctx.PP.engine;
+}
+const ok = rows => ({ ok: true, status: 200, json: async () => rows });
+
+test("load: slow live API falls back to the labelled snapshot", async () => {
+  const E = engineWithFetch((url, init) => url.startsWith("data/")
+    ? Promise.resolve(ok(FIX))
+    : new Promise((_, rej) => init.signal.addEventListener("abort", () => rej(new Error("aborted")))));
+  await E.load({ timeoutMs: 50, snapshotUrl: "data/x.json" });
+  assert.equal(E.SOURCE, "snapshot");
+  assert.equal(E.ready, true);
+  assert.equal(E.DATA.length, FIX.length);
+});
+
+test("load: live API is used when it answers in time", async () => {
+  const E = engineWithFetch(url => Promise.resolve(ok(url.startsWith("data/") ? [] : FIX)));
+  await E.load({ timeoutMs: 1000, snapshotUrl: "data/x.json" });
+  assert.equal(E.SOURCE, "live");
+  assert.equal(E.DATA.length, FIX.length);
+});
+
+test("load: without a snapshot the live error is reported, not hidden", async () => {
+  const E = engineWithFetch(() => Promise.resolve({ ok: false, status: 503, json: async () => null }));
+  await assert.rejects(() => E.load({}), /HTTP 503/);
+});

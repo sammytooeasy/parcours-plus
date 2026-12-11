@@ -8,7 +8,7 @@
 <meta name="description" content="Parcours+ is an independent higher-education route planner. Choose your dream school and discover every documented path that could take you there.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="css/app.css">
 <link rel="stylesheet" href="css/home.css">
@@ -48,44 +48,39 @@
 
 <main id="top">
   <section class="home" aria-labelledby="hero-title">
-    <div class="sky" id="sky" aria-hidden="true"></div>
-    <div class="marks" id="marks" aria-hidden="true"></div>
+    <div class="orbit" id="orbit" aria-hidden="true">
+      <svg class="strands" id="strands" preserveAspectRatio="none"></svg>
+      <div class="marks" id="marks"></div>
+    </div>
     <div class="home__inner" id="hero-center">
-      <h1 id="hero-title" class="home__title">Rethinking French Higher Education.</h1>
+      <h1 id="hero-title" class="home__title">Rethinking French <em>Higher Education.</em></h1>
       <p class="home__punch">Same talent. Different access to information.</p>
-      <button type="button" class="btn btn--primary home__quick" id="quick-demo">Try the instant demo · no sign-up</button>
-      <div class="home__copy">
-        <p>Parcoursup is France's national higher education admissions platform, broadly France's equivalent of UCAS, though the two systems work differently. Its selection processes can leave even outstanding students without their desired offer.</p>
-        <p>Students from privileged academic networks, particularly in Paris, often know alternative admission pathways that others never discover. <strong>We're closing this information gap.</strong></p>
-      </div>
-      <p class="home__solution">Upload your school report. Discover alternative admissions. Build a personalised roadmap to your dream institution.</p>
+      <p class="home__copy">Parcoursup is France's national higher education admissions platform, comparable in purpose to UCAS in the United Kingdom. Even outstanding students can face rejection from their preferred institutions. Students with privileged academic networks often know alternative admission pathways that others never discover. We're closing this information gap.</p>
+      <button type="button" class="pill home__quick" id="quick-demo">Try an instant demo</button>
       <form class="start" id="start" novalidate aria-label="Build your roadmap">
-        <div class="start__row">
-          <div class="start__field">
-            <label class="field" for="start-school">Dream institution</label>
-            <input id="start-school" class="start__input" list="inst-list" autocomplete="off" spellcheck="false" placeholder="Search a school or university" value="HEC Paris" aria-describedby="start-school-hint">
-            <datalist id="inst-list"></datalist>
-            <span class="start__hint" id="start-school-hint">Roadmap available</span>
-          </div>
-          <div class="start__field">
-            <span class="field" id="start-report-label">School report</span>
-            <label class="drop" for="start-file" id="drop">
-              <input type="file" id="start-file" accept=".txt,.pdf,text/plain,application/pdf" aria-labelledby="start-report-label" aria-describedby="drop-sub">
-              <span class="drop__main" id="drop-main">Upload PDF or text</span>
-              <span class="drop__sub" id="drop-sub">Read on this device only. Never uploaded or stored.</span>
-            </label>
-          </div>
+        <label class="sr-only" for="start-school">Dream institution</label>
+        <div class="search">
+          <svg class="search__ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input id="start-school" class="search__input" list="inst-list" autocomplete="off" spellcheck="false" placeholder="Search your dream institution" value="HEC Paris" aria-describedby="start-school-hint">
+          <datalist id="inst-list"></datalist>
+        </div>
+        <p class="start__hint" id="start-school-hint">Roadmap available</p>
+        <div class="cats" id="cats" role="group" aria-label="Filter institutions by category"></div>
+        <div class="upload">
+          <label class="upload__link" for="start-file" id="drop"><input type="file" id="start-file" class="sr-only" accept=".txt,.pdf,text/plain,application/pdf" aria-describedby="drop-sub"><span id="drop-main">Upload your report (PDF or text)</span></label>
+          <span class="upload__sub" id="drop-sub">Read on this device only. Never uploaded or stored.</span>
         </div>
         <div class="extract" id="extract" hidden aria-live="polite"></div>
         <p class="start__error" id="start-error" role="alert"></p>
         <div class="start__actions">
-          <button type="submit" class="btn btn--primary btn--lg" id="start-go">Generate my roadmap</button>
-          <button type="button" class="btn btn--ghost btn--lg" id="start-demo">Try an instant demo <span class="start__demo-sub">no sign-up</span></button>
+          <button type="submit" class="pill" id="start-go">Generate my roadmap <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button>
+          <button type="button" class="textlink" id="start-demo">Try an instant demo</button>
         </div>
-        <p class="start__note">The demo uses a synthetic report. Grades are read by transparent rules, not an AI model, and you confirm every one. Never a guarantee of admission.</p>
+        <p class="start__note">No sign-up. The demo uses a synthetic report, read by transparent rules (not AI). Never a guarantee of admission.</p>
       </form>
-      <p class="home__world"><strong>Built for France. Designed for the world.</strong> France is our first market; the UK and other countries could follow.</p>
     </div>
+    <p class="affil" id="affil">Logos belong to their owners. Parcours+ is independent and not affiliated with these institutions or with Parcoursup. <a href="assets/logos/credits.json">Logo credits</a></p>
+    <p class="home__world"><strong>Built for France. Designed for the world.</strong> France is our first market; the UK and other countries could follow.</p>
   </section>
 
   <section class="undoc" id="undoc" hidden aria-live="polite"></section>
