@@ -1,368 +1,427 @@
 {
- "discipline": "transverse",
- "opportunities": [
-  {
-   "id": "transverse-bourse-criteres-sociaux-2026-2027",
-   "type": "bourse",
-   "title": "Bourse sur critères sociaux (CROUS) 2026-2027 : conditions et barème",
-   "summary": "Bourse sur 8 échelons (0 bis à 7), de 1 454 € à 6 335 € par an sur 10 mois ; dossier social étudiant du 1er mars au 31 mai 2026 pour 2026-2027 ; moins de 28 ans à la première demande.",
-   "from": {
-    "level": "terminale ou bac+",
-    "requirement": "Étudiant en formation initiale à temps plein dans un établissement habilité"
-   },
-   "to": {
-    "institution_id": "inst-crous",
-    "programme": "Bourse sur critères sociaux",
-    "entry_level": "Tous niveaux"
-   },
-   "eligibility": [
+  "discipline": "transverse",
+  "opportunities": [
     {
-     "text": "Moins de 28 ans au 1er septembre lors de la première demande, avec dérogations (service civique, étudiants parents, handicap).",
-     "source_id": "src-d-sp-bourse-cbcs"
+      "id": "transverse-bourse-criteres-sociaux-2026-2027",
+      "type": "bourse",
+      "title": "Bourse sur critères sociaux (CROUS) 2026-2027 : conditions et barème",
+      "summary": "Bourse sur 8 échelons (0 bis à 7), de 1 454 € à 6 335 € par an sur 10 mois ; dossier social étudiant du 1er mars au 31 mai 2026 pour 2026-2027 ; moins de 28 ans à la première demande.",
+      "from": {
+        "level": "terminale ou bac+",
+        "requirement": "Étudiant en formation initiale à temps plein dans un établissement habilité"
+      },
+      "to": {
+        "institution_id": "inst-crous",
+        "programme": "Bourse sur critères sociaux",
+        "entry_level": "Tous niveaux"
+      },
+      "eligibility": [
+        {
+          "text": "Moins de 28 ans au 1er septembre lors de la première demande, avec dérogations (service civique, étudiants parents, handicap).",
+          "source_id": "src-d-sp-bourse-cbcs"
+        },
+        {
+          "text": "Formation initiale à temps plein dans un établissement habilité, en France ou dans l'UE ; bac français ou équivalent.",
+          "source_id": "src-d-sp-bourse-cbcs"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Dossier social étudiant à saisir entre le 1er mars et le 31 mai (fenêtre 2026 pour 2026-2027).",
+          "source_id": "src-d-sp-bourse-cbcs"
+        }
+      ],
+      "dates": [
+        {
+          "label": "DSE 2026-2027 (ouverture)",
+          "date": "2026-03-01",
+          "source_id": "src-d-sp-bourse-cbcs"
+        },
+        {
+          "label": "DSE 2026-2027 (clôture)",
+          "date": "2026-05-31",
+          "source_id": "src-d-sp-bourse-cbcs"
+        }
+      ],
+      "cost": {
+        "text": "Montants annuels (10 mois) : échelon 0 bis 1 454 € ; 1 : 2 163 € ; 7 : 6 335 € ; +300 € en outre-mer.",
+        "source_id": "src-d-etu-bourse-montants"
+      },
+      "statistics": [
+        {
+          "label": "Montant annuel échelon 0 bis",
+          "value": "1 454 €",
+          "year": 2026,
+          "source_id": "src-d-etu-bourse-montants"
+        },
+        {
+          "label": "Montant annuel échelon 7",
+          "value": "6 335 €",
+          "year": 2026,
+          "source_id": "src-d-etu-bourse-montants"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; la page d'Étudiant.gouv cite aussi l'arrêté 2025-2026 en référence ; montants affichés 2026/2027"
+        }
+      ]
     },
     {
-     "text": "Formation initiale à temps plein dans un établissement habilité, en France ou dans l'UE ; bac français ou équivalent.",
-     "source_id": "src-d-sp-bourse-cbcs"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Dossier social étudiant à saisir entre le 1er mars et le 31 mai (fenêtre 2026 pour 2026-2027).",
-     "source_id": "src-d-sp-bourse-cbcs"
-    }
-   ],
-   "dates": [
-    {
-     "label": "DSE 2026-2027 (ouverture)",
-     "date": "2026-03-01",
-     "source_id": "src-d-sp-bourse-cbcs"
+      "id": "transverse-aide-au-merite",
+      "type": "bourse",
+      "title": "Aide au mérite (bachelier mention très bien, boursier)",
+      "summary": "Aide de 900 € pour 2025-2026, versée en 10 mensualités de septembre à juin, aux boursiers ayant eu la mention très bien au bac ; trois aides au maximum.",
+      "from": {
+        "level": "bac",
+        "requirement": "Mention très bien au bac et bourse sur critères sociaux"
+      },
+      "to": {
+        "institution_id": "inst-crous",
+        "programme": "Aide au mérite",
+        "entry_level": "Licence"
+      },
+      "eligibility": [
+        {
+          "text": "Être boursier ou bénéficiaire d'une allocation annuelle spécifique, et avoir la mention très bien au bac ou avoir reçu l'aide l'année précédente.",
+          "source_id": "src-d-etu-aide-merite"
+        },
+        {
+          "text": "Pas plus de trois aides au mérite ; un redoublement met fin au droit sauf raison médicale.",
+          "source_id": "src-d-etu-aide-merite"
+        }
+      ],
+      "procedure": [],
+      "dates": [],
+      "cost": {
+        "text": "900 € pour 2025/2026 ; montant 2026-2027 non confirmé sur la page officielle consultée.",
+        "source_id": "src-d-etu-aide-merite"
+      },
+      "statistics": [],
+      "academic_year": "2025-2026",
+      "status": "OUTDATED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; page officielle encore sur 2025/2026"
+        }
+      ]
     },
     {
-     "label": "DSE 2026-2027 (clôture)",
-     "date": "2026-05-31",
-     "source_id": "src-d-sp-bourse-cbcs"
-    }
-   ],
-   "cost": {
-    "text": "Montants annuels (10 mois) : échelon 0 bis 1 454 € ; 1 : 2 163 € ; 7 : 6 335 € ; +300 € en outre-mer.",
-    "source_id": "src-d-etu-bourse-montants"
-   },
-   "statistics": [
-    {
-     "label": "Montant annuel échelon 0 bis",
-     "value": "1 454 €",
-     "year": 2026,
-     "source_id": "src-d-etu-bourse-montants"
+      "id": "transverse-aide-mobilite-master",
+      "type": "bourse",
+      "title": "Aide à la mobilité en master (1 000 €)",
+      "summary": "Aide unique de 1 000 € versée par le CROUS aux boursiers titulaires d'une licence (hors licence professionnelle) obtenue l'année précédente qui s'inscrivent pour la première fois en M1 dans une autre région académique.",
+      "from": {
+        "level": "bac+3",
+        "requirement": "Licence obtenue l'année précédente, boursier"
+      },
+      "to": {
+        "institution_id": "inst-crous",
+        "programme": "Aide à la mobilité en master",
+        "entry_level": "M1"
+      },
+      "eligibility": [
+        {
+          "text": "Licence obtenue l'année précédente (licence professionnelle exclue) ; première inscription en M1 ; bourse sur critères sociaux ; université d'une autre région académique.",
+          "source_id": "src-d-sp-aide-mobilite-master"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Pas de démarche ; fournir attestation de réussite de licence et certificat d'inscription en M1.",
+          "source_id": "src-d-sp-aide-mobilite-master"
+        }
+      ],
+      "dates": [],
+      "cost": {
+        "text": "1 000 € versés en une fois, le mois suivant les justificatifs ; cumulable avec la bourse Talents, l'aide au mérite et l'aide spécifique ponctuelle.",
+        "source_id": "src-d-sp-aide-mobilite-master"
+      },
+      "statistics": [],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
     },
     {
-     "label": "Montant annuel échelon 7",
-     "value": "6 335 €",
-     "year": 2026,
-     "source_id": "src-d-etu-bourse-montants"
-    }
-   ],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; la page d'Étudiant.gouv cite aussi l'arrêté 2025-2026 en référence ; montants affichés 2026/2027"
-    }
-   ]
-  },
-  {
-   "id": "transverse-aide-au-merite",
-   "type": "bourse",
-   "title": "Aide au mérite (bachelier mention très bien, boursier)",
-   "summary": "Aide de 900 € pour 2025-2026, versée en 10 mensualités de septembre à juin, aux boursiers ayant eu la mention très bien au bac ; trois aides au maximum.",
-   "from": {
-    "level": "bac",
-    "requirement": "Mention très bien au bac et bourse sur critères sociaux"
-   },
-   "to": {
-    "institution_id": "inst-crous",
-    "programme": "Aide au mérite",
-    "entry_level": "Licence"
-   },
-   "eligibility": [
-    {
-     "text": "Être boursier ou bénéficiaire d'une allocation annuelle spécifique, et avoir la mention très bien au bac ou avoir reçu l'aide l'année précédente.",
-     "source_id": "src-d-etu-aide-merite"
+      "id": "transverse-reorientation-semestrielle-paris-cite",
+      "type": "rentree_decalee",
+      "title": "Réorientation semestrielle après le premier semestre (rentrée décalée en janvier-février)",
+      "summary": "Les étudiants de 1re année (licence, BUT, BTS, CPGE) peuvent candidater à une autre formation à l'issue du 1er semestre ; dossier examiné par une commission pédagogique, en interne ou dans un autre établissement.",
+      "from": {
+        "level": "bac+1",
+        "requirement": "Étudiant inscrit en 1re année : licence, BUT, BTS ou CPGE"
+      },
+      "to": {
+        "institution_id": "inst-universite-paris-cite",
+        "programme": "Réorientation semestrielle",
+        "entry_level": "S2"
+      },
+      "eligibility": [
+        {
+          "text": "Le dispositif concerne les étudiants de 1re année d'une université française, de BUT, BTS ou CPGE ; il est un droit mais soumis à candidature et commission pédagogique.",
+          "source_id": "src-d-uparis-reorientation"
+        }
+      ],
+      "procedure": [],
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2025-2026",
+      "status": "OUTDATED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; page citant la campagne Parcoursup 2026 ; calendrier 2026-2027 à vérifier"
+        }
+      ]
     },
     {
-     "text": "Pas plus de trois aides au mérite ; un redoublement met fin au droit sauf raison médicale.",
-     "source_id": "src-d-etu-aide-merite"
-    }
-   ],
-   "procedure": [],
-   "dates": [],
-   "cost": {
-    "text": "900 € pour 2025/2026 ; montant 2026-2027 non confirmé sur la page officielle consultée.",
-    "source_id": "src-d-etu-aide-merite"
-   },
-   "statistics": [],
-   "academic_year": "2025-2026",
-   "status": "OUTDATED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; page officielle encore sur 2025/2026"
-    }
-   ]
-  },
-  {
-   "id": "transverse-aide-mobilite-master",
-   "type": "bourse",
-   "title": "Aide à la mobilité en master (1 000 €)",
-   "summary": "Aide unique de 1 000 € versée par le CROUS aux boursiers titulaires d'une licence (hors licence professionnelle) obtenue l'année précédente qui s'inscrivent pour la première fois en M1 dans une autre région académique.",
-   "from": {
-    "level": "bac+3",
-    "requirement": "Licence obtenue l'année précédente, boursier"
-   },
-   "to": {
-    "institution_id": "inst-crous",
-    "programme": "Aide à la mobilité en master",
-    "entry_level": "M1"
-   },
-   "eligibility": [
-    {
-     "text": "Licence obtenue l'année précédente (licence professionnelle exclue) ; première inscription en M1 ; bourse sur critères sociaux ; université d'une autre région académique.",
-     "source_id": "src-d-sp-aide-mobilite-master"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Pas de démarche ; fournir attestation de réussite de licence et certificat d'inscription en M1.",
-     "source_id": "src-d-sp-aide-mobilite-master"
-    }
-   ],
-   "dates": [],
-   "cost": {
-    "text": "1 000 € versés en une fois, le mois suivant les justificatifs ; cumulable avec la bourse Talents, l'aide au mérite et l'aide spécifique ponctuelle.",
-    "source_id": "src-d-sp-aide-mobilite-master"
-   },
-   "statistics": [],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "transverse-reorientation-semestrielle-paris-cite",
-   "type": "rentree_decalee",
-   "title": "Réorientation semestrielle après le premier semestre (rentrée décalée en janvier-février)",
-   "summary": "Les étudiants de 1re année (licence, BUT, BTS, CPGE) peuvent candidater à une autre formation à l'issue du 1er semestre ; dossier examiné par une commission pédagogique, en interne ou dans un autre établissement.",
-   "from": {
-    "level": "bac+1",
-    "requirement": "Étudiant inscrit en 1re année : licence, BUT, BTS ou CPGE"
-   },
-   "to": {
-    "institution_id": "inst-universite-paris-cite",
-    "programme": "Réorientation semestrielle",
-    "entry_level": "S2"
-   },
-   "eligibility": [
-    {
-     "text": "Le dispositif concerne les étudiants de 1re année d'une université française, de BUT, BTS ou CPGE ; il est un droit mais soumis à candidature et commission pédagogique.",
-     "source_id": "src-d-uparis-reorientation"
-    }
-   ],
-   "procedure": [],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2025-2026",
-   "status": "OUTDATED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; page citant la campagne Parcoursup 2026 ; calendrier 2026-2027 à vérifier"
-    }
-   ]
-  },
-  {
-   "id": "transverse-cpge-inscription-parallele-sorbonne",
-   "type": "cpge_vers_universite",
-   "title": "CPGE scientifique : inscription parallèle à Sorbonne Université et réorientation en licence",
-   "summary": "Les élèves de CPGE peuvent s'inscrire en parallèle en licence (175 €) ; en fin d'année ils peuvent être autorisés à entrer en 1re ou 2e année de licence après commission ; la faculté ne délivre pas d'attestation d'équivalence ECTS.",
-   "from": {
-    "level": "bac+1/bac+2",
-    "requirement": "Élève de CPGE scientifique en lycée conventionné"
-   },
-   "to": {
-    "institution_id": "inst-sorbonne-universite",
-    "programme": "Licence de la Faculté des Sciences et Ingénierie",
-    "entry_level": "L1 ou L2"
-   },
-   "eligibility": [
-    {
-     "text": "Inscription en parallèle ouverte aux élèves de CPGE scientifique ; droits de 175 € fixés par arrêté national.",
-     "source_id": "src-d-sorbonne-cpge"
+      "id": "transverse-cpge-inscription-parallele-sorbonne",
+      "type": "cpge_vers_universite",
+      "title": "CPGE scientifique : inscription parallèle à Sorbonne Université et réorientation en licence",
+      "summary": "Les élèves de CPGE peuvent s'inscrire en parallèle en licence (175 €) ; en fin d'année ils peuvent être autorisés à entrer en 1re ou 2e année de licence après commission ; la faculté ne délivre pas d'attestation d'équivalence ECTS.",
+      "from": {
+        "level": "bac+1/bac+2",
+        "requirement": "Élève de CPGE scientifique en lycée conventionné"
+      },
+      "to": {
+        "institution_id": "inst-sorbonne-universite",
+        "programme": "Licence de la Faculté des Sciences et Ingénierie",
+        "entry_level": "L1 ou L2"
+      },
+      "eligibility": [
+        {
+          "text": "Inscription en parallèle ouverte aux élèves de CPGE scientifique ; droits de 175 € fixés par arrêté national.",
+          "source_id": "src-d-sorbonne-cpge"
+        },
+        {
+          "text": "Aucune attestation d'équivalence ECTS pour les acquis de CPGE délivrée par la faculté.",
+          "source_id": "src-d-sorbonne-cpge"
+        }
+      ],
+      "procedure": [],
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2024-2025",
+      "status": "OUTDATED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; document 2024-2025 ; règles 2026-2027 à vérifier"
+        }
+      ]
     },
     {
-     "text": "Aucune attestation d'équivalence ECTS pour les acquis de CPGE délivrée par la faculté.",
-     "source_id": "src-d-sorbonne-cpge"
-    }
-   ],
-   "procedure": [],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2024-2025",
-   "status": "OUTDATED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
+      "id": "transverse-daeu-diplome-acces-etudes-universitaires",
+      "type": "hors_parcoursup",
+      "title": "DAEU : diplôme d'accès aux études universitaires (équivalent du bac pour la reprise d'études)",
+      "summary": "Diplôme national de niveau IV (option A littéraire ou B scientifique) préparé en un an (plusieurs années possibles) pour les adultes sans bac ; ouvre l'accès à toute formation universitaire.",
+      "from": {
+        "level": "sans bac",
+        "requirement": "Non titulaire du bac ; relève de la formation continue"
+      },
+      "to": {
+        "institution_id": "inst-universite-lille",
+        "programme": "DAEU A ou B",
+        "entry_level": "Accès aux études supérieures"
+      },
+      "eligibility": [
+        {
+          "text": "Avoir 20 ans au moins au 1er octobre de l'année de délivrance du diplôme ; diplôme réservé aux candidats relevant de la formation continue, non titulaires du bac ou d'un équivalent.",
+          "source_id": "src-d-lille-daeu"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Préparation en 2 semestres (septembre-janvier, fin février-juin) ; jurys en février et en juin ; jusqu'à 4 années consécutives.",
+          "source_id": "src-d-lille-daeu"
+        }
+      ],
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
+    },
     {
-     "date": "2026-12-11",
-     "change": "création ; document 2024-2025 ; règles 2026-2027 à vérifier"
-    }
-   ]
-  },
-  {
-   "id": "transverse-daeu-diplome-acces-etudes-universitaires",
-   "type": "hors_parcoursup",
-   "title": "DAEU : diplôme d'accès aux études universitaires (équivalent du bac pour la reprise d'études)",
-   "summary": "Diplôme national de niveau IV (option A littéraire ou B scientifique) préparé en un an (plusieurs années possibles) pour les adultes sans bac ; ouvre l'accès à toute formation universitaire.",
-   "from": {
-    "level": "sans bac",
-    "requirement": "Non titulaire du bac ; relève de la formation continue"
-   },
-   "to": {
-    "institution_id": "inst-universite-lille",
-    "programme": "DAEU A ou B",
-    "entry_level": "Accès aux études supérieures"
-   },
-   "eligibility": [
+      "id": "transverse-vapp-acces-sans-diplome",
+      "type": "hors_parcoursup",
+      "title": "VAPP : entrer en formation diplômante sans le diplôme requis (validation des acquis personnels et professionnels)",
+      "summary": "Un dossier décrivant compétences et expérience est évalué par une commission d'enseignants qui décide de l'accès à la formation ; exemple de tarif 250 € à la Faculté des sciences d'Orsay.",
+      "from": {
+        "level": "variable",
+        "requirement": "Expérience personnelle ou professionnelle en l'absence du diplôme requis"
+      },
+      "to": {
+        "institution_id": "inst-universite-paris-saclay",
+        "programme": "VAPP (Faculté des sciences d'Orsay)",
+        "entry_level": "Selon la formation visée"
+      },
+      "eligibility": [
+        {
+          "text": "La VAPP permet d'intégrer une formation diplômante en l'absence des diplômes préalablement requis ; décision d'une commission d'enseignants sur dossier.",
+          "source_id": "src-d-saclay-vapp"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Étude du projet par la formation continue, constitution du dossier, évaluation par la commission.",
+          "source_id": "src-d-saclay-vapp"
+        }
+      ],
+      "dates": [],
+      "cost": {
+        "text": "250 € (VAPP, plaquette 2026-2027).",
+        "source_id": "src-d-saclay-vapp"
+      },
+      "statistics": [],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
+    },
     {
-     "text": "Avoir 20 ans au moins au 1er octobre de l'année de délivrance du diplôme ; diplôme réservé aux candidats relevant de la formation continue, non titulaires du bac ou d'un équivalent.",
-     "source_id": "src-d-lille-daeu"
-    }
-   ],
-   "procedure": [
+      "id": "transverse-rentree-decalee-l1-s2",
+      "type": "rentree_decalee",
+      "title": "Rentrée décalée en licence (entrée en 2e semestre de L1, janvier-février)",
+      "summary": "Piste : possibilité de commencer en janvier-février en licence pour se réorienter ; la presse indique des candidatures de novembre à décembre selon les universités.",
+      "from": {
+        "level": "bac+1",
+        "requirement": "Étudiant en réorientation en cours d'année"
+      },
+      "to": {
+        "institution_id": "inst-mesr",
+        "programme": "Licence (S2 de L1)",
+        "entry_level": "S2 de L1"
+      },
+      "eligibility": [],
+      "procedure": [],
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": null,
+      "status": "DISCOVERED",
+      "provenance": "search",
+      "lead_source_id": "src-d-press-letudiant-rentree-decalee",
+      "last_verified": null,
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; preuve manquante : page officielle d'une université pour 2026-2027 (calendrier et formations concernées)"
+        }
+      ]
+    },
     {
-     "text": "Préparation en 2 semestres (septembre-janvier, fin février-juin) ; jurys en février et en juin ; jusqu'à 4 années consécutives.",
-     "source_id": "src-d-lille-daeu"
+      "id": "transverse-cpes-ens-lyon-entree-2a-3a",
+      "type": "admission_directe_l2_l3",
+      "title": "CPES ENS de Lyon - Lycée du Parc : entrée directe en 2e ou 3e année",
+      "summary": "Le CPES est un cursus de licence en 3 ans porté par un lycée à CPGE et un établissement supérieur ; à l'ENS de Lyon, la 1re année passe par Parcoursup, la 2e (L1 validée) et la 3e (L2 validée) par la plateforme Cadens, jusqu'à 8 places par parcours en 2026-2027.",
+      "from": {
+        "level": "bac+1/bac+2",
+        "requirement": "L1 (2A, parcours Économie et société ou Sciences) ou L2 (3A) ; lettre de recommandation"
+      },
+      "to": {
+        "institution_id": "inst-ens-lyon",
+        "programme": "CPES ENS de Lyon - Lycée du Parc",
+        "entry_level": "2A ou 3A"
+      },
+      "eligibility": [
+        {
+          "text": "2A ouvert aux étudiants de L1, 3A aux étudiants de L2 ; jusqu'à 8 places par parcours en 2026-2027 ; une lettre de recommandation est obligatoire.",
+          "source_id": "src-d-enslyon-cpes"
+        },
+        {
+          "text": "Le CPES délivre une licence et vise l'accès à des masters sélectifs ; environ 40 % de boursiers par promotion.",
+          "source_id": "src-d-etudiant-gouv-cpes"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Dossier Cadens : pièce d'identité, CV, lettre de motivation, relevés (secondaire et supérieur), justificatif de bourse Crous le cas échéant ; résultats mi-juillet.",
+          "source_id": "src-d-enslyon-cpes"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Ouverture des candidatures (calendrier 2026, 2027 non publié)",
+          "date": "2026-05-05",
+          "source_id": "src-d-enslyon-cpes"
+        },
+        {
+          "label": "Clôture des candidatures (calendrier 2026)",
+          "date": "2026-06-09",
+          "source_id": "src-d-enslyon-cpes"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "statistics": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
-   ],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "transverse-vapp-acces-sans-diplome",
-   "type": "hors_parcoursup",
-   "title": "VAPP : entrer en formation diplômante sans le diplôme requis (validation des acquis personnels et professionnels)",
-   "summary": "Un dossier décrivant compétences et expérience est évalué par une commission d'enseignants qui décide de l'accès à la formation ; exemple de tarif 250 € à la Faculté des sciences d'Orsay.",
-   "from": {
-    "level": "variable",
-    "requirement": "Expérience personnelle ou professionnelle en l'absence du diplôme requis"
-   },
-   "to": {
-    "institution_id": "inst-universite-paris-saclay",
-    "programme": "VAPP (Faculté des sciences d'Orsay)",
-    "entry_level": "Selon la formation visée"
-   },
-   "eligibility": [
-    {
-     "text": "La VAPP permet d'intégrer une formation diplômante en l'absence des diplômes préalablement requis ; décision d'une commission d'enseignants sur dossier.",
-     "source_id": "src-d-saclay-vapp"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Étude du projet par la formation continue, constitution du dossier, évaluation par la commission.",
-     "source_id": "src-d-saclay-vapp"
-    }
-   ],
-   "dates": [],
-   "cost": {
-    "text": "250 € (VAPP, plaquette 2026-2027).",
-    "source_id": "src-d-saclay-vapp"
-   },
-   "statistics": [],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "transverse-rentree-decalee-l1-s2",
-   "type": "rentree_decalee",
-   "title": "Rentrée décalée en licence (entrée en 2e semestre de L1, janvier-février)",
-   "summary": "Piste : possibilité de commencer en janvier-février en licence pour se réorienter ; la presse indique des candidatures de novembre à décembre selon les universités.",
-   "from": {
-    "level": "bac+1",
-    "requirement": "Étudiant en réorientation en cours d'année"
-   },
-   "to": {
-    "institution_id": "inst-mesr",
-    "programme": "Licence (S2 de L1)",
-    "entry_level": "S2 de L1"
-   },
-   "eligibility": [],
-   "procedure": [],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": null,
-   "status": "DISCOVERED",
-   "provenance": "search",
-   "lead_source_id": "src-d-press-letudiant-rentree-decalee",
-   "last_verified": null,
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; preuve manquante : page officielle d'une université pour 2026-2027 (calendrier et formations concernées)"
-    }
-   ]
-  }
- ]
+  ]
 }

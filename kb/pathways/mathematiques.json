@@ -1,137 +1,188 @@
 {
- "discipline": "mathematiques",
- "opportunities": [
-  {
-   "id": "maths-double-licence-maths-info-lille",
-   "type": "double_diplome",
-   "title": "Double licence Mathématiques-Informatique (Université de Lille)",
-   "summary": "Formation sélective de trois ans menant aux licences de mathématiques et d'informatique ; admission en L1 par Parcoursup (mi-janvier à mi-mars), capacité d'accueil limitée.",
-   "from": {
-    "level": "terminale",
-    "requirement": "Bachelier ou étudiant en réorientation"
-   },
-   "to": {
-    "institution_id": "inst-universite-lille",
-    "programme": "Double licence Mathématiques-Informatique",
-    "entry_level": "L1"
-   },
-   "eligibility": [
+  "discipline": "mathematiques",
+  "opportunities": [
     {
-     "text": "Admission en double licence sélective : caractéristiques, attendus et critères publiés sur Parcoursup ; proposition d'admission dans la limite de la capacité d'accueil.",
-     "source_id": "src-d-lille-dl-maths-info"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Demande d'admission sur Parcoursup de la mi-janvier à la mi-mars ; étrangers hors UE : procédure internationale de l'université.",
-     "source_id": "src-d-lille-dl-maths-info"
-    }
-   ],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "maths-agregation-externe-2027",
-   "type": "concours_externe",
-   "title": "Agrégation externe de mathématiques, session 2027",
-   "summary": "Piste : inscriptions 2027 closes le 25 novembre 2026 selon la presse ; écrits du 17 février au 5 mars 2027 ; épreuves : composition de 6 h puis trois oraux.",
-   "from": {
-    "level": "bac+5",
-    "requirement": "Conditions de diplôme à confirmer"
-   },
-   "to": {
-    "institution_id": "inst-education-nationale-agregation",
-    "programme": "Agrégation externe de mathématiques",
-    "entry_level": "Concours"
-   },
-   "eligibility": [],
-   "procedure": [],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2027",
-   "status": "DISCOVERED",
-   "provenance": "search",
-   "lead_source_id": "src-d-press-digischool-agreg-2027",
-   "last_verified": null,
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; preuve manquante : arrêté d'ouverture et conditions de diplôme sur devenirenseignant.gouv.fr"
-    }
-   ]
-  },
-  {
-   "id": "maths-dl-maths-info-cote-azur-l2-l3",
-   "type": "admission_directe_l2_l3",
-   "title": "Double licence Mathématiques-Informatique (Côte d'Azur) : entrée en L2 ou L3",
-   "summary": "Admission en L2 avec 60 ECTS d'une L1 maths ou info (ou une année de CPGE scientifique) ; en L3 avec L2 maths et L2 info validées, ou dossier de très grande qualité avec une seule des deux.",
-   "from": {
-    "level": "bac+1/bac+2",
-    "requirement": "L1 maths/info validée ou CPGE ; L2 maths et info"
-   },
-   "to": {
-    "institution_id": "inst-universite-cote-azur",
-    "programme": "Double Licence Mathématiques-Informatique",
-    "entry_level": "L2 ou L3"
-   },
-   "eligibility": [
-    {
-     "text": "L2 : 60 ECTS dans une L1 Mathématiques ou Informatique ; une année de CPGE scientifique permet L2 ou réorientation en L1 après examen du dossier.",
-     "source_id": "src-d-cotedazur-dl-maths-info"
+      "id": "maths-double-licence-maths-info-lille",
+      "type": "double_diplome",
+      "title": "Double licence Mathématiques-Informatique (Université de Lille)",
+      "summary": "Formation sélective de trois ans menant aux licences de mathématiques et d'informatique ; admission en L1 par Parcoursup (mi-janvier à mi-mars), capacité d'accueil limitée.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Bachelier ou étudiant en réorientation"
+      },
+      "to": {
+        "institution_id": "inst-universite-lille",
+        "programme": "Double licence Mathématiques-Informatique",
+        "entry_level": "L1"
+      },
+      "eligibility": [
+        {
+          "text": "Admission en double licence sélective : caractéristiques, attendus et critères publiés sur Parcoursup ; proposition d'admission dans la limite de la capacité d'accueil.",
+          "source_id": "src-d-lille-dl-maths-info"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Demande d'admission sur Parcoursup de la mi-janvier à la mi-mars ; étrangers hors UE : procédure internationale de l'université.",
+          "source_id": "src-d-lille-dl-maths-info"
+        }
+      ],
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
     },
     {
-     "text": "L3 : avoir validé une L2 Mathématiques et une L2 Informatique.",
-     "source_id": "src-d-cotedazur-dl-maths-info"
-    }
-   ],
-   "procedure": [
+      "id": "maths-agregation-externe-2027",
+      "type": "concours_externe",
+      "title": "Agrégation externe de mathématiques, session 2027",
+      "summary": "Piste : inscriptions 2027 closes le 25 novembre 2026 selon la presse ; écrits du 17 février au 5 mars 2027 ; épreuves : composition de 6 h puis trois oraux.",
+      "from": {
+        "level": "bac+5",
+        "requirement": "Conditions de diplôme à confirmer"
+      },
+      "to": {
+        "institution_id": "inst-education-nationale-agregation",
+        "programme": "Agrégation externe de mathématiques",
+        "entry_level": "Concours"
+      },
+      "eligibility": [],
+      "procedure": [],
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2027",
+      "status": "DISCOVERED",
+      "provenance": "search",
+      "lead_source_id": "src-d-press-digischool-agreg-2027",
+      "last_verified": null,
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; preuve manquante : arrêté d'ouverture et conditions de diplôme sur devenirenseignant.gouv.fr"
+        }
+      ]
+    },
     {
-     "text": "Ouverture de la carte des formations Parcoursup le 17 décembre 2026 pour l'entrée en L1.",
-     "source_id": "src-d-cotedazur-dl-maths-info"
-    }
-   ],
-   "dates": [
+      "id": "maths-dl-maths-info-cote-azur-l2-l3",
+      "type": "admission_directe_l2_l3",
+      "title": "Double licence Mathématiques-Informatique (Côte d'Azur) : entrée en L2 ou L3",
+      "summary": "Admission en L2 avec 60 ECTS d'une L1 maths ou info (ou une année de CPGE scientifique) ; en L3 avec L2 maths et L2 info validées, ou dossier de très grande qualité avec une seule des deux.",
+      "from": {
+        "level": "bac+1/bac+2",
+        "requirement": "L1 maths/info validée ou CPGE ; L2 maths et info"
+      },
+      "to": {
+        "institution_id": "inst-universite-cote-azur",
+        "programme": "Double Licence Mathématiques-Informatique",
+        "entry_level": "L2 ou L3"
+      },
+      "eligibility": [
+        {
+          "text": "L2 : 60 ECTS dans une L1 Mathématiques ou Informatique ; une année de CPGE scientifique permet L2 ou réorientation en L1 après examen du dossier.",
+          "source_id": "src-d-cotedazur-dl-maths-info"
+        },
+        {
+          "text": "L3 : avoir validé une L2 Mathématiques et une L2 Informatique.",
+          "source_id": "src-d-cotedazur-dl-maths-info"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Ouverture de la carte des formations Parcoursup le 17 décembre 2026 pour l'entrée en L1.",
+          "source_id": "src-d-cotedazur-dl-maths-info"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Ouverture de la carte Parcoursup",
+          "date": "2026-12-17",
+          "source_id": "src-d-cotedazur-dl-maths-info"
+        }
+      ],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2027-2028",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
+    },
     {
-     "label": "Ouverture de la carte Parcoursup",
-     "date": "2026-12-17",
-     "source_id": "src-d-cotedazur-dl-maths-info"
+      "id": "maths-magistere-maths-orsay-l3",
+      "type": "magistere",
+      "title": "Magistère de mathématiques d'Orsay (Paris-Saclay) : entrée en L3 ou M1",
+      "summary": "Formation sélective sur dossier (60 places par an) ; entrée en 1re année après un L2 de maths ou équivalent (par ex. admissibilité à certains concours de CPGE), exceptionnellement en M1 avec licence de maths.",
+      "from": {
+        "level": "bac+2",
+        "requirement": "L2 de mathématiques ou équivalent (dont admissibilité à certains concours CPGE) ; M1 : licence de mathématiques"
+      },
+      "to": {
+        "institution_id": "inst-universite-paris-saclay",
+        "programme": "Magistère de mathématiques",
+        "entry_level": "L3 (LDD3) ou M1"
+      },
+      "eligibility": [
+        {
+          "text": "L3 : avoir validé le L2 de mathématiques ou un équivalent ; M1 (exceptionnel) : licence de mathématiques ; sélection sur dossier.",
+          "source_id": "src-d-saclay-magistere-maths"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Candidature sur eCandidat en choisissant une seule entrée correspondant à la situation ; calendrier et pièces sur le site du laboratoire de mathématiques d'Orsay (non précisés sur la page).",
+          "source_id": "src-d-saclay-magistere-maths"
+        }
+      ],
+      "statistics": [
+        {
+          "label": "Places par an",
+          "value": "60",
+          "year": 2026,
+          "source_id": "src-d-saclay-magistere-maths"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
-   ],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2027-2028",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  }
- ]
+  ]
 }

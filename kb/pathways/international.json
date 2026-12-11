@@ -1,339 +1,602 @@
 {
- "discipline": "international",
- "opportunities": [
-  {
-   "id": "international-belgique-etudes-contingentees-uclouvain",
-   "type": "transfert",
-   "title": "Belgique : accès des étudiants non-résidents (dont Français) aux études contingentées de l'UCLouvain",
-   "summary": "Kinésithérapie, médecine vétérinaire et logopédie : quota de non-résidents limité à 30 % (20 % en vétérinaire), tirage au sort sous contrôle d'huissier si les dossiers dépassent les places ; médecine et dentisterie passent par le concours de l'ARES.",
-   "from": {
-    "level": "terminale",
-    "requirement": "Étudiant non-résident en Belgique (par ex. Français)"
-   },
-   "to": {
-    "institution_id": "inst-uclouvain",
-    "programme": "Kinésithérapie / vétérinaire / logopédie",
-    "entry_level": "Bachelier 1re année"
-   },
-   "eligibility": [
+  "discipline": "international",
+  "opportunities": [
     {
-     "text": "Quota de non-résidents : 30 % des inscrits de l'année précédente, 20 % en médecine vétérinaire ; tirage au sort en cas de dépassement.",
-     "source_id": "src-d-uclouvain-contingentees"
+      "id": "international-belgique-etudes-contingentees-uclouvain",
+      "type": "transfert",
+      "title": "Belgique : accès des étudiants non-résidents (dont Français) aux études contingentées de l'UCLouvain",
+      "summary": "Kinésithérapie, médecine vétérinaire et logopédie : quota de non-résidents limité à 30 % (20 % en vétérinaire), tirage au sort sous contrôle d'huissier si les dossiers dépassent les places ; médecine et dentisterie passent par le concours de l'ARES.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Étudiant non-résident en Belgique (par ex. Français)"
+      },
+      "to": {
+        "institution_id": "inst-uclouvain",
+        "programme": "Kinésithérapie / vétérinaire / logopédie",
+        "entry_level": "Bachelier 1re année"
+      },
+      "eligibility": [
+        {
+          "text": "Quota de non-résidents : 30 % des inscrits de l'année précédente, 20 % en médecine vétérinaire ; tirage au sort en cas de dépassement.",
+          "source_id": "src-d-uclouvain-contingentees"
+        },
+        {
+          "text": "Dossiers incomplets ou non finançables classés en ordre utile déclarés irrecevables.",
+          "source_id": "src-d-uclouvain-contingentees"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Dépôt de la demande en ligne sur une fenêtre de trois jours en août (2026 : du 25 au 27 août).",
+          "source_id": "src-d-uclouvain-contingentees"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Fenêtre de dépôt 2026 (ouverture)",
+          "date": "2026-08-25",
+          "source_id": "src-d-uclouvain-contingentees"
+        },
+        {
+          "label": "Fenêtre de dépôt 2026 (clôture)",
+          "date": "2026-08-27",
+          "source_id": "src-d-uclouvain-contingentees"
+        }
+      ],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [
+        {
+          "label": "Places non-résidents en kinésithérapie 2026-2027 (310 dossiers déposés)",
+          "value": "139",
+          "year": 2026,
+          "source_id": "src-d-uclouvain-contingentees"
+        },
+        {
+          "label": "Places non-résidents en sciences vétérinaires (64 dossiers)",
+          "value": "28",
+          "year": 2026,
+          "source_id": "src-d-uclouvain-contingentees"
+        },
+        {
+          "label": "Places non-résidents en logopédie (50 dossiers)",
+          "value": "26",
+          "year": 2026,
+          "source_id": "src-d-uclouvain-contingentees"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
     },
     {
-     "text": "Dossiers incomplets ou non finançables classés en ordre utile déclarés irrecevables.",
-     "source_id": "src-d-uclouvain-contingentees"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Dépôt de la demande en ligne sur une fenêtre de trois jours en août (2026 : du 25 au 27 août).",
-     "source_id": "src-d-uclouvain-contingentees"
-    }
-   ],
-   "dates": [
-    {
-     "label": "Fenêtre de dépôt 2026 (ouverture)",
-     "date": "2026-08-25",
-     "source_id": "src-d-uclouvain-contingentees"
+      "id": "international-suisse-epfl-bachelor-bac-francais",
+      "type": "transfert",
+      "title": "Suisse : entrée en bachelor à l'EPFL avec un baccalauréat français ou via l'examen d'admission",
+      "summary": "Les titulaires d'un diplôme secondaire de l'UE, de l'AELE ou du Royaume-Uni sont acceptés début août dans la limite des places, classés sur leur moyenne générale ; l'examen d'admission est une autre voie (session du 18 au 22 janvier 2027, inscription close le 1er décembre 2026).",
+      "from": {
+        "level": "terminale",
+        "requirement": "Diplôme de fin d'études secondaires UE/AELE/UK ; niveau B2 de français"
+      },
+      "to": {
+        "institution_id": "inst-epfl",
+        "programme": "Bachelor EPFL",
+        "entry_level": "1re année"
+      },
+      "eligibility": [
+        {
+          "text": "Diplômes secondaires UE/AELE/UK acceptés dans la limite des places, classement sur la moyenne générale.",
+          "source_id": "src-d-epfl-bachelor"
+        },
+        {
+          "text": "Niveau B2 de français requis (C1 recommandé).",
+          "source_id": "src-d-epfl-bachelor"
+        },
+        {
+          "text": "L'inscription à l'examen d'admission est restreinte ; frais d'inscription de 150 CHF pour un diplôme étranger.",
+          "source_id": "src-d-epfl-exam"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Examen d'admission : matières scientifiques du 18 au 22 janvier 2027 ; culture générale août-septembre 2027.",
+          "source_id": "src-d-epfl-exam"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Inscription à l'examen (ouverture)",
+          "date": "2026-10-01",
+          "source_id": "src-d-epfl-exam"
+        },
+        {
+          "label": "Inscription à l'examen (clôture)",
+          "date": "2026-12-01",
+          "source_id": "src-d-epfl-exam"
+        },
+        {
+          "label": "Examen, matières scientifiques (début)",
+          "date": "2027-01-18",
+          "source_id": "src-d-epfl-exam"
+        }
+      ],
+      "cost": {
+        "text": "Frais d'inscription à l'examen : 150 CHF pour un diplôme étranger (50 CHF pour les autres) ; frais d'examen 550 CHF (réduit) ou 800 CHF (complet).",
+        "source_id": "src-d-epfl-exam"
+      },
+      "statistics": [],
+      "academic_year": "2027-2028",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
     },
     {
-     "label": "Fenêtre de dépôt 2026 (clôture)",
-     "date": "2026-08-27",
-     "source_id": "src-d-uclouvain-contingentees"
-    }
-   ],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [
-    {
-     "label": "Places non-résidents en kinésithérapie 2026-2027 (310 dossiers déposés)",
-     "value": "139",
-     "year": 2026,
-     "source_id": "src-d-uclouvain-contingentees"
+      "id": "international-quebec-tarif-francais",
+      "type": "transfert",
+      "title": "Québec : tarifs de scolarité préférentiels pour les étudiants français en 1er, 2e et 3e cycle",
+      "summary": "Les Français à temps plein en 1er cycle obtiennent le tarif des Canadiens non-résidents du Québec sans majoration (CNRQ préférentiel) ; en 2e et 3e cycle ils paient le tarif québécois. Passeport français, permis d'études et CAQ requis.",
+      "from": {
+        "level": "terminale ou licence",
+        "requirement": "Citoyen français sans double nationalité canadienne"
+      },
+      "to": {
+        "institution_id": "inst-gouv-quebec",
+        "programme": "Études universitaires au Québec",
+        "entry_level": "Tous cycles"
+      },
+      "eligibility": [
+        {
+          "text": "Français inscrits à temps plein au 1er cycle : tarif CNRQ préférentiel ; 2e et 3e cycle : tarif applicable aux Québécois.",
+          "source_id": "src-d-quebec-ententes"
+        },
+        {
+          "text": "Conditions : passeport français valide, permis d'études conforme, certificat d'acceptation du Québec ; double nationalité canado-française exclue.",
+          "source_id": "src-d-quebec-ententes"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Durée d'exemption : 3 ou 4 années au 1er cycle selon les crédits, 2 ans en maîtrise, 3 ans en doctorat.",
+          "source_id": "src-d-quebec-ententes"
+        }
+      ],
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
     },
     {
-     "label": "Places non-résidents en sciences vétérinaires (64 dossiers)",
-     "value": "28",
-     "year": 2026,
-     "source_id": "src-d-uclouvain-contingentees"
+      "id": "international-erasmus-royaume-uni-2027",
+      "type": "international_ects",
+      "title": "Erasmus+ : retour du Royaume-Uni dans le programme à partir du 1er janvier 2027",
+      "summary": "Les élèves et étudiants inscrits dans un établissement participant pourront de nouveau partir au Royaume-Uni avec Erasmus+ à partir de 2027 ; les conditions financières et le calendrier seront précisés ultérieurement.",
+      "from": {
+        "level": "bac+1 et plus",
+        "requirement": "Inscrit dans un établissement participant à Erasmus+"
+      },
+      "to": {
+        "institution_id": "inst-programme-erasmus",
+        "programme": "Mobilité d'études Erasmus+ au Royaume-Uni",
+        "entry_level": "Mobilité"
+      },
+      "eligibility": [
+        {
+          "text": "Il faut être inscrit dans une structure participant au programme (école, université, CFA, etc.).",
+          "source_id": "src-d-sp-erasmus-uk"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Réintégration du Royaume-Uni à Erasmus+ au 1er janvier 2027 ; modalités à préciser par accords d'association.",
+          "source_id": "src-d-sp-erasmus-uk"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Réintégration du Royaume-Uni",
+          "date": "2027-01-01",
+          "source_id": "src-d-sp-erasmus-uk"
+        }
+      ],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
     },
     {
-     "label": "Places non-résidents en logopédie (50 dossiers)",
-     "value": "26",
-     "year": 2026,
-     "source_id": "src-d-uclouvain-contingentees"
-    }
-   ],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "international-suisse-epfl-bachelor-bac-francais",
-   "type": "transfert",
-   "title": "Suisse : entrée en bachelor à l'EPFL avec un baccalauréat français ou via l'examen d'admission",
-   "summary": "Les titulaires d'un diplôme secondaire de l'UE, de l'AELE ou du Royaume-Uni sont acceptés début août dans la limite des places, classés sur leur moyenne générale ; l'examen d'admission est une autre voie (session du 18 au 22 janvier 2027, inscription close le 1er décembre 2026).",
-   "from": {
-    "level": "terminale",
-    "requirement": "Diplôme de fin d'études secondaires UE/AELE/UK ; niveau B2 de français"
-   },
-   "to": {
-    "institution_id": "inst-epfl",
-    "programme": "Bachelor EPFL",
-    "entry_level": "1re année"
-   },
-   "eligibility": [
-    {
-     "text": "Diplômes secondaires UE/AELE/UK acceptés dans la limite des places, classement sur la moyenne générale.",
-     "source_id": "src-d-epfl-bachelor"
+      "id": "international-erasmus-allocation-paris-cite",
+      "type": "bourse",
+      "title": "Allocation Erasmus+ Études : forfaits 2026-2027 (exemple Université Paris Cité)",
+      "summary": "Forfait de séjour de 1 600 € par semestre (groupe 1) ou 1 200 € (groupes 2 et 3), 3 200 € ou 2 400 € pour une année ; la bourse est accordée une fois par cycle ; Royaume-Uni éligible en 2026-2027 selon cette page.",
+      "from": {
+        "level": "bac+1 et plus",
+        "requirement": "Étudiant en mobilité d'études Erasmus+ dans un pays éligible"
+      },
+      "to": {
+        "institution_id": "inst-programme-erasmus",
+        "programme": "Mobilité d'études Erasmus+",
+        "entry_level": "Mobilité"
+      },
+      "eligibility": [
+        {
+          "text": "Pas de plafond de revenus Erasmus+, mais attribution limitée aux fonds disponibles et prise en compte du quotient familial par l'université.",
+          "source_id": "src-d-uparis-erasmus"
+        },
+        {
+          "text": "La bourse Erasmus+ études ou stage est accordée une seule fois par cycle d'étude.",
+          "source_id": "src-d-uparis-erasmus"
+        }
+      ],
+      "procedure": [],
+      "dates": [],
+      "cost": {
+        "text": "Semestre (4 mois forfaitaires) : 1 600 € groupe 1, 1 200 € groupes 2 et 3 ; année (8 mois) : 3 200 € / 2 400 €.",
+        "source_id": "src-d-uparis-erasmus"
+      },
+      "statistics": [
+        {
+          "label": "Forfait semestre, groupe 1",
+          "value": "1 600 €",
+          "year": 2026,
+          "source_id": "src-d-uparis-erasmus"
+        },
+        {
+          "label": "Forfait année, groupe 1",
+          "value": "3 200 €",
+          "year": 2026,
+          "source_id": "src-d-uparis-erasmus"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; barème propre à l'université ; autres établissements peuvent différer"
+        }
+      ]
     },
     {
-     "text": "Niveau B2 de français requis (C1 recommandé).",
-     "source_id": "src-d-epfl-bachelor"
+      "id": "international-belgique-medecine-dentisterie-ares",
+      "type": "transfert",
+      "title": "Belgique : concours d'accès ARES en médecine et dentisterie avec quota de non-résidents",
+      "summary": "Piste : l'UCLouvain indique que médecine et sciences dentaires sont aussi concernées par le contingentement via le concours d'accès organisé par l'ARES.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Étudiant non-résident"
+      },
+      "to": {
+        "institution_id": "inst-uclouvain",
+        "programme": "Sciences médicales et dentaires",
+        "entry_level": "Bachelier 1re année"
+      },
+      "eligibility": [],
+      "procedure": [],
+      "dates": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": null,
+      "status": "DISCOVERED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": null,
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; preuve manquante : règlement et calendrier ARES (page non lue)"
+        }
+      ]
     },
     {
-     "text": "L'inscription à l'examen d'admission est restreinte ; frais d'inscription de 150 CHF pour un diplôme étranger.",
-     "source_id": "src-d-epfl-exam"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Examen d'admission : matières scientifiques du 18 au 22 janvier 2027 ; culture générale août-septembre 2027.",
-     "source_id": "src-d-epfl-exam"
-    }
-   ],
-   "dates": [
-    {
-     "label": "Inscription à l'examen (ouverture)",
-     "date": "2026-10-01",
-     "source_id": "src-d-epfl-exam"
+      "id": "international-uk-ucas-2027-echeance-generale",
+      "type": "transfert",
+      "title": "Royaume-Uni : date limite UCAS 2027 pour la plupart des cursus de licence",
+      "summary": "Les candidatures de premier cycle pour la rentrée 2027 doivent parvenir à UCAS avant le 13 janvier 2027 à 18 h (heure du Royaume-Uni) pour être examinées à égalité ; les cursus à échéance du 15 octobre sont exclus.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Candidature UCAS ; exigences propres à chaque cursus"
+      },
+      "to": {
+        "institution_id": "inst-ucas-uk",
+        "programme": "Cursus de premier cycle (UCAS)",
+        "entry_level": "1re année"
+      },
+      "eligibility": [
+        {
+          "text": "Date « d'égalité de traitement » : les établissements doivent examiner de la même manière toutes les candidatures reçues avant l'échéance ; après, ils peuvent refuser. Les conditions d'entrée dépendent de chaque cursus (outil de recherche UCAS).",
+          "source_id": "src-d-ucas-2027-deadline"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Date limite UCAS (18 h, heure UK)",
+          "date": "2027-01-13",
+          "source_id": "src-d-ucas-2027-deadline"
+        }
+      ],
+      "academic_year": "2027-2028",
+      "statistics": [],
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     },
     {
-     "label": "Inscription à l'examen (clôture)",
-     "date": "2026-12-01",
-     "source_id": "src-d-epfl-exam"
+      "id": "international-pays-bas-numerus-fixus-vu-2027",
+      "type": "transfert",
+      "title": "Pays-Bas : candidature à un bachelor à numerus fixus (exemple VU Amsterdam) pour 2027-2028",
+      "summary": "Pour un cursus à numerus fixus avec diplôme non néerlandais, candidature sur Studielink et auprès de l'université avant le 15 janvier 2027 ; classement le 15 avril, diplôme certifié et paiement avant le 15 juillet 2027.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Diplôme secondaire ouvrant à l'université ; test d'anglais si cursus en anglais"
+      },
+      "to": {
+        "institution_id": "inst-vu-amsterdam",
+        "programme": "Bachelors à numerus fixus",
+        "entry_level": "1re année"
+      },
+      "eligibility": [
+        {
+          "text": "Dossier complet avant le 15 janvier 2027 y compris frais de candidature non remboursables de 100 EUR ; résultats du test d'anglais au 1er juin 2027 si visa ou titre de séjour requis, sinon au 1er août 2027.",
+          "source_id": "src-d-vu-numerus-fixus-2027"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Demande créée dans Studielink (option étudiants internationaux, copie du passeport ou de la carte d'identité) ; acceptation de la place sous deux semaines ; inscription complète au 1er août 2027.",
+          "source_id": "src-d-vu-numerus-fixus-2027"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Date limite Studielink et VU",
+          "date": "2027-01-15",
+          "source_id": "src-d-vu-numerus-fixus-2027"
+        },
+        {
+          "label": "Numéros de classement publiés (à partir du)",
+          "date": "2027-04-15",
+          "source_id": "src-d-vu-numerus-fixus-2027"
+        },
+        {
+          "label": "Diplôme certifié et paiement",
+          "date": "2027-07-15",
+          "source_id": "src-d-vu-numerus-fixus-2027"
+        }
+      ],
+      "cost": {
+        "text": "Frais de candidature VU : 100 EUR non remboursables ; droits de scolarité non indiqués sur cette page.",
+        "source_id": "src-d-vu-numerus-fixus-2027"
+      },
+      "academic_year": "2027-2028",
+      "statistics": [],
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     },
     {
-     "label": "Examen, matières scientifiques (début)",
-     "date": "2027-01-18",
-     "source_id": "src-d-epfl-exam"
-    }
-   ],
-   "cost": {
-    "text": "Frais d'inscription à l'examen : 150 CHF pour un diplôme étranger (50 CHF pour les autres) ; frais d'examen 550 CHF (réduit) ou 800 CHF (complet).",
-    "source_id": "src-d-epfl-exam"
-   },
-   "statistics": [],
-   "academic_year": "2027-2028",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "international-quebec-tarif-francais",
-   "type": "transfert",
-   "title": "Québec : tarifs de scolarité préférentiels pour les étudiants français en 1er, 2e et 3e cycle",
-   "summary": "Les Français à temps plein en 1er cycle obtiennent le tarif des Canadiens non-résidents du Québec sans majoration (CNRQ préférentiel) ; en 2e et 3e cycle ils paient le tarif québécois. Passeport français, permis d'études et CAQ requis.",
-   "from": {
-    "level": "terminale ou licence",
-    "requirement": "Citoyen français sans double nationalité canadienne"
-   },
-   "to": {
-    "institution_id": "inst-gouv-quebec",
-    "programme": "Études universitaires au Québec",
-    "entry_level": "Tous cycles"
-   },
-   "eligibility": [
-    {
-     "text": "Français inscrits à temps plein au 1er cycle : tarif CNRQ préférentiel ; 2e et 3e cycle : tarif applicable aux Québécois.",
-     "source_id": "src-d-quebec-ententes"
+      "id": "international-quebec-mcgill-bac-francais",
+      "type": "transfert",
+      "title": "Québec : admission à McGill avec le baccalauréat français",
+      "summary": "McGill examine les bulletins de Première et Terminale (ou le bac final) ; bac général uniquement, avec obtention en premier groupe ; candidature au 15 janvier, pièces au 1er mars.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Baccalauréat français général (réformé ou ancien) ; pas de bac pro/techno"
+      },
+      "to": {
+        "institution_id": "inst-mcgill",
+        "programme": "Programmes de premier cycle",
+        "entry_level": "1re année"
+      },
+      "eligibility": [
+        {
+          "text": "Bac professionnel ou technologique non accepté ; bac à obtenir en « premier groupe » ; anciens de CPGE évalués sur leurs résultats du bac.",
+          "source_id": "src-d-mcgill-bac-francais"
+        },
+        {
+          "text": "Moyennes indicatives sur 20 (lignes directrices, sans garantie) : Management 17-18,5 ; Sciences physiques/maths/informatique 16,5-17,5 (15,5-16,5 par matière) ; Génie civil/électrique/info 17-18 ; Arts 16,5-17,5. La spécialité mathématiques est requise pour la plupart des programmes de sciences, génie et soins infirmiers.",
+          "source_id": "src-d-mcgill-bac-francais"
+        },
+        {
+          "text": "Preuve d'anglais non exigée si au moins quatre ans de scolarité dans un pays à langue principale anglaise ; sinon test officiel avant la date des pièces.",
+          "source_id": "src-d-mcgill-bac-francais"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Demande d'admission",
+          "date": "2027-01-15",
+          "source_id": "src-d-mcgill-bac-francais"
+        },
+        {
+          "label": "Pièces justificatives",
+          "date": "2027-03-01",
+          "source_id": "src-d-mcgill-bac-francais"
+        }
+      ],
+      "academic_year": "2027-2028",
+      "statistics": [],
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     },
     {
-     "text": "Conditions : passeport français valide, permis d'études conforme, certificat d'acceptation du Québec ; double nationalité canado-française exclue.",
-     "source_id": "src-d-quebec-ententes"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Durée d'exemption : 3 ou 4 années au 1er cycle selon les crédits, 2 ans en maîtrise, 3 ans en doctorat.",
-     "source_id": "src-d-quebec-ententes"
-    }
-   ],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "international-erasmus-royaume-uni-2027",
-   "type": "international_ects",
-   "title": "Erasmus+ : retour du Royaume-Uni dans le programme à partir du 1er janvier 2027",
-   "summary": "Les élèves et étudiants inscrits dans un établissement participant pourront de nouveau partir au Royaume-Uni avec Erasmus+ à partir de 2027 ; les conditions financières et le calendrier seront précisés ultérieurement.",
-   "from": {
-    "level": "bac+1 et plus",
-    "requirement": "Inscrit dans un établissement participant à Erasmus+"
-   },
-   "to": {
-    "institution_id": "inst-programme-erasmus",
-    "programme": "Mobilité d'études Erasmus+ au Royaume-Uni",
-    "entry_level": "Mobilité"
-   },
-   "eligibility": [
-    {
-     "text": "Il faut être inscrit dans une structure participant au programme (école, université, CFA, etc.).",
-     "source_id": "src-d-sp-erasmus-uk"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Réintégration du Royaume-Uni à Erasmus+ au 1er janvier 2027 ; modalités à préciser par accords d'association.",
-     "source_id": "src-d-sp-erasmus-uk"
-    }
-   ],
-   "dates": [
-    {
-     "label": "Réintégration du Royaume-Uni",
-     "date": "2027-01-01",
-     "source_id": "src-d-sp-erasmus-uk"
-    }
-   ],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "international-erasmus-allocation-paris-cite",
-   "type": "bourse",
-   "title": "Allocation Erasmus+ Études : forfaits 2026-2027 (exemple Université Paris Cité)",
-   "summary": "Forfait de séjour de 1 600 € par semestre (groupe 1) ou 1 200 € (groupes 2 et 3), 3 200 € ou 2 400 € pour une année ; la bourse est accordée une fois par cycle ; Royaume-Uni éligible en 2026-2027 selon cette page.",
-   "from": {
-    "level": "bac+1 et plus",
-    "requirement": "Étudiant en mobilité d'études Erasmus+ dans un pays éligible"
-   },
-   "to": {
-    "institution_id": "inst-programme-erasmus",
-    "programme": "Mobilité d'études Erasmus+",
-    "entry_level": "Mobilité"
-   },
-   "eligibility": [
-    {
-     "text": "Pas de plafond de revenus Erasmus+, mais attribution limitée aux fonds disponibles et prise en compte du quotient familial par l'université.",
-     "source_id": "src-d-uparis-erasmus"
+      "id": "international-quebec-laval-bac-francais",
+      "type": "transfert",
+      "title": "Québec : admission à l'Université Laval avec le baccalauréat français",
+      "summary": "Bac général, technologique ou BI : admissible directement au 1er cycle, sauf en sciences et génie, foresterie-géographie et agriculture-alimentation (année préparatoire exigée) ; date limite indicative du 1er février 2027 pour les programmes à capacité limitée.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Baccalauréat français général ou technologique (ou BI)"
+      },
+      "to": {
+        "institution_id": "inst-ulaval",
+        "programme": "Programmes de 1er cycle",
+        "entry_level": "1re année"
+      },
+      "eligibility": [
+        {
+          "text": "Le bac français vaut 13 années de scolarité (équivalent d'un DEC québécois) ; trois facultés (sciences et génie : tous les programmes ; foresterie, géographie et géomatique ; sciences de l'agriculture et de l'alimentation, avec exceptions) exigent une année préparatoire.",
+          "source_id": "src-d-ulaval-exigences-france"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Date limite de dépôt, capacité limitée, international (indicative)",
+          "date": "2027-02-01",
+          "source_id": "src-d-ulaval-dates-limites"
+        },
+        {
+          "label": "Ouverture de la demande en ligne",
+          "date": "2026-08-15",
+          "source_id": "src-d-ulaval-dates-limites"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Les démarches d'immigration peuvent prendre 4 à 6 mois ; une demande après la date limite est en principe reportée à une session ultérieure ; la date du programme prévaut.",
+          "source_id": "src-d-ulaval-dates-limites"
+        }
+      ],
+      "academic_year": "2027-2028",
+      "statistics": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     },
     {
-     "text": "La bourse Erasmus+ études ou stage est accordée une seule fois par cycle d'étude.",
-     "source_id": "src-d-uparis-erasmus"
+      "id": "international-quebec-umontreal-bac-francais",
+      "type": "transfert",
+      "title": "Québec : admission à l'Université de Montréal avec le baccalauréat français",
+      "summary": "Bac général ou technologique : admission directe sur dossier au baccalauréat ; candidature au plus tard le 1er février pour l'automne, droits réduits pour les Français.",
+      "from": {
+        "level": "terminale",
+        "requirement": "Bac général ou technologique ; bac pro après une année de transition"
+      },
+      "to": {
+        "institution_id": "inst-umontreal",
+        "programme": "Baccalauréats",
+        "entry_level": "1re année"
+      },
+      "eligibility": [
+        {
+          "text": "Bac général ou technologique : candidature directe, étude sur dossier, exigences de niveau ou de spécialités possibles selon le programme ; certains programmes de sciences exigent des cours préparatoires (biologie, chimie, maths, physique ou statistique) à réussir en parallèle.",
+          "source_id": "src-d-umontreal-france"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Date limite générale (automne), à confirmer par programme",
+          "date": "2027-02-01",
+          "source_id": "src-d-umontreal-france"
+        }
+      ],
+      "cost": {
+        "text": "Droits « deux à trois fois moins élevés » que pour les autres étudiants internationaux (accord France-Québec) ; inscription à temps plein requise.",
+        "source_id": "src-d-umontreal-france"
+      },
+      "academic_year": "2027-2028",
+      "statistics": [],
+      "procedure": [],
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
-   ],
-   "procedure": [],
-   "dates": [],
-   "cost": {
-    "text": "Semestre (4 mois forfaitaires) : 1 600 € groupe 1, 1 200 € groupes 2 et 3 ; année (8 mois) : 3 200 € / 2 400 €.",
-    "source_id": "src-d-uparis-erasmus"
-   },
-   "statistics": [
-    {
-     "label": "Forfait semestre, groupe 1",
-     "value": "1 600 €",
-     "year": 2026,
-     "source_id": "src-d-uparis-erasmus"
-    },
-    {
-     "label": "Forfait année, groupe 1",
-     "value": "3 200 €",
-     "year": 2026,
-     "source_id": "src-d-uparis-erasmus"
-    }
-   ],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; barème propre à l'université ; autres établissements peuvent différer"
-    }
-   ]
-  },
-  {
-   "id": "international-belgique-medecine-dentisterie-ares",
-   "type": "transfert",
-   "title": "Belgique : concours d'accès ARES en médecine et dentisterie avec quota de non-résidents",
-   "summary": "Piste : l'UCLouvain indique que médecine et sciences dentaires sont aussi concernées par le contingentement via le concours d'accès organisé par l'ARES.",
-   "from": {
-    "level": "terminale",
-    "requirement": "Étudiant non-résident"
-   },
-   "to": {
-    "institution_id": "inst-uclouvain",
-    "programme": "Sciences médicales et dentaires",
-    "entry_level": "Bachelier 1re année"
-   },
-   "eligibility": [],
-   "procedure": [],
-   "dates": [],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": null,
-   "status": "DISCOVERED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": null,
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; preuve manquante : règlement et calendrier ARES (page non lue)"
-    }
-   ]
-  }
- ]
+  ]
 }

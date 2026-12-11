@@ -1,247 +1,310 @@
 {
- "institutions": [
-  {
-   "id": "inst-universite-paris-cite",
-   "name": "Université Paris Cité",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Paris",
-   "website": "https://u-paris.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-universite-toulouse",
-   "name": "Université de Toulouse (ex-Toulouse III Paul Sabatier)",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Toulouse",
-   "website": "https://www.utoulouse.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-universite-montpellier",
-   "name": "Université de Montpellier",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Montpellier",
-   "website": "https://www.umontpellier.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-universite-paris-saclay",
-   "name": "Université Paris-Saclay",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Gif-sur-Yvette",
-   "website": "https://www.universite-paris-saclay.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-universite-cote-azur",
-   "name": "Université Côte d'Azur",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Nice",
-   "website": "https://univ-cotedazur.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-dauphine-psl",
-   "name": "Université Paris Dauphine-PSL",
-   "kind": "grand_etablissement",
-   "country": "FR",
-   "city": "Paris",
-   "website": "https://dauphine.psl.eu",
-   "uai": null
-  },
-  {
-   "id": "inst-sorbonne-universite",
-   "name": "Sorbonne Université",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Paris",
-   "website": "https://www.sorbonne-universite.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-mesr",
-   "name": "Ministère chargé de l'enseignement supérieur (MESR / DGESIP)",
-   "kind": "autre",
-   "country": "FR",
-   "city": "Paris",
-   "website": "https://www.enseignementsup-recherche.gouv.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-crous",
-   "name": "CROUS / réseau des oeuvres universitaires",
-   "kind": "autre",
-   "country": "FR",
-   "city": null,
-   "website": "https://www.etudiant.gouv.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-universite-lille",
-   "name": "Université de Lille",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Lille",
-   "website": "https://www.univ-lille.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-enm",
-   "name": "École nationale de la magistrature",
-   "kind": "grand_etablissement",
-   "country": "FR",
-   "city": "Bordeaux",
-   "website": "https://www.enm.justice.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-universite-caen",
-   "name": "Université de Caen Normandie",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Caen",
-   "website": "https://www.unicaen.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-uclouvain",
-   "name": "UCLouvain",
-   "kind": "etranger",
-   "country": "BE",
-   "city": "Louvain-la-Neuve",
-   "website": "https://uclouvain.be",
-   "uai": null
-  },
-  {
-   "id": "inst-epfl",
-   "name": "EPFL",
-   "kind": "etranger",
-   "country": "CH",
-   "city": "Lausanne",
-   "website": "https://www.epfl.ch",
-   "uai": null
-  },
-  {
-   "id": "inst-gouv-quebec",
-   "name": "Universités du Québec (cadre du Gouvernement du Québec)",
-   "kind": "etranger",
-   "country": "CA",
-   "city": null,
-   "website": "https://www.quebec.ca",
-   "uai": null
-  },
-  {
-   "id": "inst-programme-erasmus",
-   "name": "Programme Erasmus+",
-   "kind": "autre",
-   "country": "FR",
-   "city": null,
-   "website": "https://www.service-public.gouv.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-universite-paris-8",
-   "name": "Université Paris 8 Vincennes-Saint-Denis",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Saint-Denis",
-   "website": "https://www.univ-paris8.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-ensa-normandie",
-   "name": "ENSA Normandie",
-   "kind": "autre",
-   "country": "FR",
-   "city": "Darnétal",
-   "website": "https://ensa-normandie.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-ensapc",
-   "name": "École nationale supérieure d'arts de Paris-Cergy (ENSAPC)",
-   "kind": "autre",
-   "country": "FR",
-   "city": "Cergy",
-   "website": "https://www.ensapc.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-ensad",
-   "name": "École nationale supérieure des arts décoratifs (ENSAD)",
-   "kind": "autre",
-   "country": "FR",
-   "city": "Paris",
-   "website": "https://www.ensad.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-ministere-culture-ensa",
-   "name": "Écoles nationales supérieures d'architecture (ministère de la Culture)",
-   "kind": "autre",
-   "country": "FR",
-   "city": null,
-   "website": "https://www.culture.gouv.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-42",
-   "name": "École 42",
-   "kind": "autre",
-   "country": "FR",
-   "city": "Paris",
-   "website": "https://www.42.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-universite-ut-capitole",
-   "name": "Université Toulouse Capitole",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Toulouse",
-   "website": "https://www.ut-capitole.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-education-nationale-agregation",
-   "name": "Ministère de l'Éducation nationale (concours de l'agrégation)",
-   "kind": "autre",
-   "country": "FR",
-   "city": null,
-   "website": "https://www.devenirenseignant.gouv.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-assas",
-   "name": "Université Paris-Panthéon-Assas",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Paris",
-   "website": "https://www.assas-universite.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-ecole-du-louvre",
-   "name": "École du Louvre",
-   "kind": "grand_etablissement",
-   "country": "FR",
-   "city": "Paris",
-   "website": "https://www.ecoledulouvre.fr",
-   "uai": null
-  },
-  {
-   "id": "inst-universite-poitiers",
-   "name": "Université de Poitiers",
-   "kind": "universite",
-   "country": "FR",
-   "city": "Poitiers",
-   "website": "https://www.univ-poitiers.fr",
-   "uai": null
-  }
- ]
+  "institutions": [
+    {
+      "id": "inst-universite-paris-cite",
+      "name": "Université Paris Cité",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Paris",
+      "website": "https://u-paris.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-universite-toulouse",
+      "name": "Université de Toulouse (ex-Toulouse III Paul Sabatier)",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Toulouse",
+      "website": "https://www.utoulouse.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-universite-montpellier",
+      "name": "Université de Montpellier",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Montpellier",
+      "website": "https://www.umontpellier.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-universite-paris-saclay",
+      "name": "Université Paris-Saclay",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Gif-sur-Yvette",
+      "website": "https://www.universite-paris-saclay.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-universite-cote-azur",
+      "name": "Université Côte d'Azur",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Nice",
+      "website": "https://univ-cotedazur.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-dauphine-psl",
+      "name": "Université Paris Dauphine-PSL",
+      "kind": "grand_etablissement",
+      "country": "FR",
+      "city": "Paris",
+      "website": "https://dauphine.psl.eu",
+      "uai": null
+    },
+    {
+      "id": "inst-sorbonne-universite",
+      "name": "Sorbonne Université",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Paris",
+      "website": "https://www.sorbonne-universite.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-mesr",
+      "name": "Ministère chargé de l'enseignement supérieur (MESR / DGESIP)",
+      "kind": "autre",
+      "country": "FR",
+      "city": "Paris",
+      "website": "https://www.enseignementsup-recherche.gouv.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-crous",
+      "name": "CROUS / réseau des oeuvres universitaires",
+      "kind": "autre",
+      "country": "FR",
+      "city": null,
+      "website": "https://www.etudiant.gouv.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-universite-lille",
+      "name": "Université de Lille",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Lille",
+      "website": "https://www.univ-lille.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-enm",
+      "name": "École nationale de la magistrature",
+      "kind": "grand_etablissement",
+      "country": "FR",
+      "city": "Bordeaux",
+      "website": "https://www.enm.justice.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-universite-caen",
+      "name": "Université de Caen Normandie",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Caen",
+      "website": "https://www.unicaen.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-uclouvain",
+      "name": "UCLouvain",
+      "kind": "etranger",
+      "country": "BE",
+      "city": "Louvain-la-Neuve",
+      "website": "https://uclouvain.be",
+      "uai": null
+    },
+    {
+      "id": "inst-epfl",
+      "name": "EPFL",
+      "kind": "etranger",
+      "country": "CH",
+      "city": "Lausanne",
+      "website": "https://www.epfl.ch",
+      "uai": null
+    },
+    {
+      "id": "inst-gouv-quebec",
+      "name": "Universités du Québec (cadre du Gouvernement du Québec)",
+      "kind": "etranger",
+      "country": "CA",
+      "city": null,
+      "website": "https://www.quebec.ca",
+      "uai": null
+    },
+    {
+      "id": "inst-programme-erasmus",
+      "name": "Programme Erasmus+",
+      "kind": "autre",
+      "country": "FR",
+      "city": null,
+      "website": "https://www.service-public.gouv.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-universite-paris-8",
+      "name": "Université Paris 8 Vincennes-Saint-Denis",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Saint-Denis",
+      "website": "https://www.univ-paris8.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-ensa-normandie",
+      "name": "ENSA Normandie",
+      "kind": "autre",
+      "country": "FR",
+      "city": "Darnétal",
+      "website": "https://ensa-normandie.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-ensapc",
+      "name": "École nationale supérieure d'arts de Paris-Cergy (ENSAPC)",
+      "kind": "autre",
+      "country": "FR",
+      "city": "Cergy",
+      "website": "https://www.ensapc.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-ensad",
+      "name": "École nationale supérieure des arts décoratifs (ENSAD)",
+      "kind": "autre",
+      "country": "FR",
+      "city": "Paris",
+      "website": "https://www.ensad.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-ministere-culture-ensa",
+      "name": "Écoles nationales supérieures d'architecture (ministère de la Culture)",
+      "kind": "autre",
+      "country": "FR",
+      "city": null,
+      "website": "https://www.culture.gouv.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-42",
+      "name": "École 42",
+      "kind": "autre",
+      "country": "FR",
+      "city": "Paris",
+      "website": "https://www.42.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-universite-ut-capitole",
+      "name": "Université Toulouse Capitole",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Toulouse",
+      "website": "https://www.ut-capitole.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-education-nationale-agregation",
+      "name": "Ministère de l'Éducation nationale (concours de l'agrégation)",
+      "kind": "autre",
+      "country": "FR",
+      "city": null,
+      "website": "https://www.devenirenseignant.gouv.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-assas",
+      "name": "Université Paris-Panthéon-Assas",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Paris",
+      "website": "https://www.assas-universite.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-ecole-du-louvre",
+      "name": "École du Louvre",
+      "kind": "grand_etablissement",
+      "country": "FR",
+      "city": "Paris",
+      "website": "https://www.ecoledulouvre.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-universite-poitiers",
+      "name": "Université de Poitiers",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Poitiers",
+      "website": "https://www.univ-poitiers.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-ucas-uk",
+      "name": "Royaume-Uni (candidatures via UCAS)",
+      "kind": "etranger",
+      "country": "GB",
+      "city": null,
+      "website": "https://www.ucas.com",
+      "uai": null
+    },
+    {
+      "id": "inst-vu-amsterdam",
+      "name": "Vrije Universiteit Amsterdam",
+      "kind": "etranger",
+      "country": "NL",
+      "city": "Amsterdam",
+      "website": "https://vu.nl",
+      "uai": null
+    },
+    {
+      "id": "inst-mcgill",
+      "name": "McGill University",
+      "kind": "etranger",
+      "country": "CA",
+      "city": "Montréal",
+      "website": "https://www.mcgill.ca",
+      "uai": null
+    },
+    {
+      "id": "inst-ulaval",
+      "name": "Université Laval",
+      "kind": "etranger",
+      "country": "CA",
+      "city": "Québec",
+      "website": "https://www.ulaval.ca",
+      "uai": null
+    },
+    {
+      "id": "inst-umontreal",
+      "name": "Université de Montréal",
+      "kind": "etranger",
+      "country": "CA",
+      "city": "Montréal",
+      "website": "https://umontreal.ca",
+      "uai": null
+    },
+    {
+      "id": "inst-paris1-pantheon-sorbonne",
+      "name": "Université Paris 1 Panthéon-Sorbonne",
+      "kind": "universite",
+      "country": "FR",
+      "city": "Paris",
+      "website": "https://www.pantheonsorbonne.fr",
+      "uai": null
+    },
+    {
+      "id": "inst-ens-lyon",
+      "name": "ENS de Lyon",
+      "kind": "ens",
+      "country": "FR",
+      "city": "Lyon",
+      "website": "https://www.ens-lyon.fr",
+      "uai": null
+    }
+  ]
 }

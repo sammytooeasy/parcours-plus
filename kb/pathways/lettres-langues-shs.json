@@ -1,110 +1,211 @@
 {
- "discipline": "lettres-langues-shs",
- "opportunities": [
-  {
-   "id": "shs-psychologie-admission-l2-l3-paris8",
-   "type": "admission_directe_l2_l3",
-   "title": "Admission en L2 ou L3 de psychologie à Paris 8 (commission pédagogique)",
-   "summary": "Les demandes d'admission en L2 et L3 de psychologie sont déposées en ligne au printemps et examinées par une commission pédagogique ; formation en distanciel via l'IED.",
-   "from": {
-    "level": "bac+1/bac+2",
-    "requirement": "Étudiant souhaitant intégrer la L2 ou la L3 de psychologie"
-   },
-   "to": {
-    "institution_id": "inst-universite-paris-8",
-    "programme": "Licence de psychologie",
-    "entry_level": "L2 ou L3"
-   },
-   "eligibility": [
+  "discipline": "lettres-langues-shs",
+  "opportunities": [
     {
-     "text": "Candidatures dématérialisées sur l'application Candidatures Paris 8 ; dossier traité par la commission pédagogique.",
-     "source_id": "src-d-paris8-psycho-l2l3"
-    }
-   ],
-   "procedure": [
-    {
-     "text": "Dépôt des dossiers du 2 au 13 mars 2026 ; commission du 16 au 30 mars 2026 (rentrée 2026).",
-     "source_id": "src-d-paris8-psycho-l2l3"
-    }
-   ],
-   "dates": [
-    {
-     "label": "Dépôt des dossiers (ouverture)",
-     "date": "2026-03-02",
-     "source_id": "src-d-paris8-psycho-l2l3"
+      "id": "shs-psychologie-admission-l2-l3-paris8",
+      "type": "admission_directe_l2_l3",
+      "title": "Admission en L2 ou L3 de psychologie à Paris 8 (commission pédagogique)",
+      "summary": "Les demandes d'admission en L2 et L3 de psychologie sont déposées en ligne au printemps et examinées par une commission pédagogique ; formation en distanciel via l'IED.",
+      "from": {
+        "level": "bac+1/bac+2",
+        "requirement": "Étudiant souhaitant intégrer la L2 ou la L3 de psychologie"
+      },
+      "to": {
+        "institution_id": "inst-universite-paris-8",
+        "programme": "Licence de psychologie",
+        "entry_level": "L2 ou L3"
+      },
+      "eligibility": [
+        {
+          "text": "Candidatures dématérialisées sur l'application Candidatures Paris 8 ; dossier traité par la commission pédagogique.",
+          "source_id": "src-d-paris8-psycho-l2l3"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Dépôt des dossiers du 2 au 13 mars 2026 ; commission du 16 au 30 mars 2026 (rentrée 2026).",
+          "source_id": "src-d-paris8-psycho-l2l3"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Dépôt des dossiers (ouverture)",
+          "date": "2026-03-02",
+          "source_id": "src-d-paris8-psycho-l2l3"
+        },
+        {
+          "label": "Dépôt des dossiers (clôture)",
+          "date": "2026-03-13",
+          "source_id": "src-d-paris8-psycho-l2l3"
+        }
+      ],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "statistics": [],
+      "academic_year": "2026-2027",
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création"
+        }
+      ]
     },
     {
-     "label": "Dépôt des dossiers (clôture)",
-     "date": "2026-03-13",
-     "source_id": "src-d-paris8-psycho-l2l3"
-    }
-   ],
-   "cost": {
-    "text": null,
-    "source_id": null
-   },
-   "statistics": [],
-   "academic_year": "2026-2027",
-   "status": "VERIFIED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
+      "id": "shs-ecole-du-louvre-concours-premier-cycle",
+      "type": "concours_externe",
+      "title": "École du Louvre : concours d'entrée en premier cycle (présélection Parcoursup puis épreuves)",
+      "summary": "Parcoursup est l'unique voie d'inscription au concours, ouvert aux bacheliers, étudiants et diplômés ; présélection sur parcours académique puis épreuves écrites (culture générale, description d'œuvre).",
+      "from": {
+        "level": "terminale ou bac+",
+        "requirement": "Bac français ou diplôme étranger permettant l'accès au supérieur"
+      },
+      "to": {
+        "institution_id": "inst-ecole-du-louvre",
+        "programme": "Premier cycle (3 ans)",
+        "entry_level": "1re année"
+      },
+      "eligibility": [
+        {
+          "text": "Titulaire du baccalauréat français ou d'un titre admis en dispense (arrêté du 25 août 1969) ou d'un diplôme étranger d'accès au supérieur, avec traduction certifiée.",
+          "source_id": "src-d-louvre-concours-2026"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Présélection sur Parcoursup puis convocation ; résultats transmis par Parcoursup.",
+          "source_id": "src-d-louvre-concours-2026"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Épreuves du concours (session 2026)",
+          "date": "2026-04-18",
+          "source_id": "src-d-louvre-concours-2026"
+        }
+      ],
+      "cost": {
+        "text": "Frais de dossier : 68 € (boursiers exonérés).",
+        "source_id": "src-d-louvre-concours-2026"
+      },
+      "statistics": [],
+      "academic_year": "concours 2026",
+      "status": "OUTDATED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création ; session 2027 non encore publiée"
+        }
+      ]
+    },
     {
-     "date": "2026-12-11",
-     "change": "création"
-    }
-   ]
-  },
-  {
-   "id": "shs-ecole-du-louvre-concours-premier-cycle",
-   "type": "concours_externe",
-   "title": "École du Louvre : concours d'entrée en premier cycle (présélection Parcoursup puis épreuves)",
-   "summary": "Parcoursup est l'unique voie d'inscription au concours, ouvert aux bacheliers, étudiants et diplômés ; présélection sur parcours académique puis épreuves écrites (culture générale, description d'œuvre).",
-   "from": {
-    "level": "terminale ou bac+",
-    "requirement": "Bac français ou diplôme étranger permettant l'accès au supérieur"
-   },
-   "to": {
-    "institution_id": "inst-ecole-du-louvre",
-    "programme": "Premier cycle (3 ans)",
-    "entry_level": "1re année"
-   },
-   "eligibility": [
+      "id": "shs-magistere-economie-paris1-l3",
+      "type": "magistere",
+      "title": "Magistère d'économie de Paris 1 Panthéon-Sorbonne : entrée en L3",
+      "summary": "Cursus sélectif de trois ans (L3 à M2) ouvert à bac+2 ; admission par un jury après examen d'un dossier et éventuellement entretien.",
+      "from": {
+        "level": "bac+2",
+        "requirement": "Bac+2 ; relevés de notes de chaque année depuis le bac et lettre de motivation"
+      },
+      "to": {
+        "institution_id": "inst-paris1-pantheon-sorbonne",
+        "programme": "Magistère Économie",
+        "entry_level": "L3"
+      },
+      "eligibility": [
+        {
+          "text": "Niveau bac+2 ; admission prononcée par un jury après examen du dossier et éventuellement entretien.",
+          "source_id": "src-d-paris1-magistere-economie"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Candidature sur eCandidat avec lettre de motivation et relevés de notes de toutes les années depuis le baccalauréat ; séances d'information distinctes pour étudiants de Paris 1 et pour étudiants de prépa ou L2 d'autres universités.",
+          "source_id": "src-d-paris1-magistere-economie"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "dates": [],
+      "statistics": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
+    },
     {
-     "text": "Titulaire du baccalauréat français ou d'un titre admis en dispense (arrêté du 25 août 1969) ou d'un diplôme étranger d'accès au supérieur, avec traduction certifiée.",
-     "source_id": "src-d-louvre-concours-2026"
+      "id": "shs-ldd-economie-mathematiques-paris-saclay",
+      "type": "double_diplome",
+      "title": "Licence double diplôme Économie-Mathématiques (Paris-Saclay) : entrée en L1",
+      "summary": "30 places, bacheliers généraux de très bon niveau ; spécialité mathématiques et option maths expertes valorisées ; candidature via Parcoursup du 19 janvier au 12 mars (campagne 2026).",
+      "from": {
+        "level": "terminale",
+        "requirement": "Baccalauréat général, très bon niveau en mathématiques"
+      },
+      "to": {
+        "institution_id": "inst-universite-paris-saclay",
+        "programme": "LDD Économie-Mathématiques",
+        "entry_level": "L1"
+      },
+      "eligibility": [
+        {
+          "text": "Bacheliers généraux de très bon niveau ; profil idéal : spécialité mathématiques + option mathématiques expertes + SES ou NSI ; motivation pour un rythme soutenu et une formation bidisciplinaire.",
+          "source_id": "src-d-saclay-ldd-eco-maths"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Ouverture Parcoursup (campagne 2026)",
+          "date": "2026-01-19",
+          "source_id": "src-d-saclay-ldd-eco-maths"
+        },
+        {
+          "label": "Clôture des candidatures (campagne 2026)",
+          "date": "2026-03-12",
+          "source_id": "src-d-saclay-ldd-eco-maths"
+        }
+      ],
+      "statistics": [
+        {
+          "label": "Capacité d'accueil",
+          "value": "30",
+          "year": 2026,
+          "source_id": "src-d-saclay-ldd-eco-maths"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
-   ],
-   "procedure": [
-    {
-     "text": "Présélection sur Parcoursup puis convocation ; résultats transmis par Parcoursup.",
-     "source_id": "src-d-louvre-concours-2026"
-    }
-   ],
-   "dates": [
-    {
-     "label": "Épreuves du concours (session 2026)",
-     "date": "2026-04-18",
-     "source_id": "src-d-louvre-concours-2026"
-    }
-   ],
-   "cost": {
-    "text": "Frais de dossier : 68 € (boursiers exonérés).",
-    "source_id": "src-d-louvre-concours-2026"
-   },
-   "statistics": [],
-   "academic_year": "concours 2026",
-   "status": "OUTDATED",
-   "provenance": "official_site",
-   "lead_source_id": null,
-   "last_verified": "2026-12-11",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "change": "création ; session 2027 non encore publiée"
-    }
-   ]
-  }
- ]
+  ]
 }
