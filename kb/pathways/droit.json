@@ -270,6 +270,115 @@
      "change": "création ; fiche officielle mise à jour le 16 mai 2024 ; calendrier et critères de l'année courante non confirmés"
     }
    ]
+  },
+  {
+   "id": "droit-capacite-en-droit-assas",
+   "type": "hors_parcoursup",
+   "title": "Capacité en droit (Paris-Panthéon-Assas) : étudier le droit sans bac, passerelle vers la licence",
+   "summary": "Cycle de deux ans accessible sans diplôme à partir de 17 ans ; une moyenne de 15/20 sur les deux années donne accès à la 2e année de licence de droit, sinon à la 1re année selon résultats.",
+   "from": {
+    "level": "sans bac",
+    "requirement": "Avoir au moins 17 ans au 31 décembre de l'année de première inscription ; sans condition de diplôme"
+   },
+   "to": {
+    "institution_id": "inst-assas",
+    "programme": "Capacité en droit",
+    "entry_level": "Capacité 1re année"
+   },
+   "eligibility": [
+    {
+     "text": "Avoir au moins 17 ans au 31 décembre de l'année de première inscription, sans diplôme exigé ; domicile ou travail en Île-de-France / Paris exigé pour cette candidature.",
+     "source_id": "src-d-assas-capacite"
+    },
+    {
+     "text": "15/20 de moyenne sur les deux années obligatoire pour entrer en 2e année de licence de droit.",
+     "source_id": "src-d-assas-capacite"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature et suivi en ligne uniquement ; aucune équivalence pour une entrée directe en 2e année de capacité.",
+     "source_id": "src-d-assas-capacite"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des candidatures (session 2026-2027)",
+     "date": "2026-05-04",
+     "source_id": "src-d-assas-capacite"
+    },
+    {
+     "label": "Clôture des candidatures (session 2026-2027)",
+     "date": "2026-07-03",
+     "source_id": "src-d-assas-capacite"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "droit-capacite-en-droit-lille",
+   "type": "hors_parcoursup",
+   "title": "Capacité en droit (Université de Lille) : 30 places, passerelle vers L1 ou L2 de droit",
+   "summary": "Formation du soir de deux ans en petit effectif (30 étudiants), ouverte à tout public dont les bacheliers ne pouvant accéder directement à une L1 avec les attendus requis ; L2 de droit possible avec au moins 15/20.",
+   "from": {
+    "level": "sans bac ou bac non adapté",
+    "requirement": "Tout public ; sans bac ou bac peu orienté vers le supérieur"
+   },
+   "to": {
+    "institution_id": "inst-universite-lille",
+    "programme": "Capacité en droit",
+    "entry_level": "Capacité 1re année"
+   },
+   "eligibility": [
+    {
+     "text": "Public : tout public, notamment sans baccalauréat ou avec un baccalauréat non orienté vers les études supérieures.",
+     "source_id": "src-d-lille-capacite"
+    },
+    {
+     "text": "Poursuites : L1 droit, ou L2 droit sous réserve d'une moyenne d'au moins 15/20.",
+     "source_id": "src-d-lille-capacite"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [
+    {
+     "label": "Effectif de la formation",
+     "value": "30 étudiants",
+     "year": 2026,
+     "source_id": "src-d-lille-capacite"
+    }
+   ],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
   }
  ]
 }

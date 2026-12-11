@@ -215,6 +215,33 @@
    "city": null,
    "website": "https://www.devenirenseignant.gouv.fr",
    "uai": null
+  },
+  {
+   "id": "inst-assas",
+   "name": "Université Paris-Panthéon-Assas",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://www.assas-universite.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-ecole-du-louvre",
+   "name": "École du Louvre",
+   "kind": "grand_etablissement",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://www.ecoledulouvre.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-universite-poitiers",
+   "name": "Université de Poitiers",
+   "kind": "universite",
+   "country": "FR",
+   "city": "Poitiers",
+   "website": "https://www.univ-poitiers.fr",
+   "uai": null
   }
  ]
 }

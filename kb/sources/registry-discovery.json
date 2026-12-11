@@ -458,6 +458,61 @@
    "accessed": "2026-12-11",
    "academic_year": "2024",
    "excerpt": "Document officiel repéré par recherche, non lu intégralement."
+  },
+  {
+   "id": "src-d-assas-capacite",
+   "url": "https://www.assas-universite.fr/fr/formations/offre-de-formation/capacite-en-droit",
+   "title": "Capacité en droit 2026-2027 (Paris-Panthéon-Assas)",
+   "publisher": "Université Paris-Panthéon-Assas",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Accessible à toute personne de plus de 17 ans, sans condition de diplôme ; candidatures du 4 mai au 3 juillet 2026 ; 15/20 de moyenne sur les deux années pour entrer en L2 de droit."
+  },
+  {
+   "id": "src-d-lille-capacite",
+   "url": "https://droit.univ-lille.fr/filedroit/user_upload/FTLV/Plaquette_capacite_en_droit_26_27.pdf",
+   "title": "Plaquette Capacité en droit 2026-2027 (Université de Lille)",
+   "publisher": "Université de Lille",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Effectif de 30 étudiants ; poursuite en L1 de droit ou en L2 de droit sous réserve d'une moyenne d'au moins 15/20 ; cours du soir sur 34 semaines."
+  },
+  {
+   "id": "src-d-louvre-concours-2026",
+   "url": "https://www.ecoledulouvre.fr/sites/default/files/media/document/Modalites_Concours_2026.pdf",
+   "title": "Modalités du concours d'entrée en premier cycle 2026 (École du Louvre)",
+   "publisher": "École du Louvre",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "concours 2026",
+   "excerpt": "Parcoursup est l'unique voie d'accès au concours ; frais de dossier 68 € ; épreuves le 18 avril 2026 à Arcueil ; résultats transmis par Parcoursup."
+  },
+  {
+   "id": "src-d-cotedazur-dl-maths-info",
+   "url": "https://univ-cotedazur.fr/formation/offre-de-formation/double-licence-mathematiques-informatique",
+   "title": "Double Licence Mathématiques-Informatique (Université Côte d'Azur)",
+   "publisher": "Université Côte d'Azur",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Admission en L2 : 60 ECTS en L1 maths ou info ; en L3 : L2 maths et L2 informatique validées ; ouverture de la carte Parcoursup le 17 décembre 2026."
+  },
+  {
+   "id": "src-d-poitiers-cmi-info",
+   "url": "https://formations.univ-poitiers.fr/plugins/odf-web/odf/_content/program-cmi-informatique-2-2-2-2-2-2-2-2/CMI%20Informatique.pdf",
+   "title": "CMI Informatique (Université de Poitiers), fiche formation",
+   "publisher": "Université de Poitiers",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Niveau bac : Parcoursup, admissibilité sur dossier puis entretien ; bac+1 à bac+2 : eCandidat ; mise à jour du 18 mai 2026 (dates de candidature affichées de 2022, ignorées)."
   }
  ]
 }

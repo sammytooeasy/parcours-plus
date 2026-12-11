@@ -55,6 +55,56 @@
      "change": "création"
     }
    ]
+  },
+  {
+   "id": "shs-ecole-du-louvre-concours-premier-cycle",
+   "type": "concours_externe",
+   "title": "École du Louvre : concours d'entrée en premier cycle (présélection Parcoursup puis épreuves)",
+   "summary": "Parcoursup est l'unique voie d'inscription au concours, ouvert aux bacheliers, étudiants et diplômés ; présélection sur parcours académique puis épreuves écrites (culture générale, description d'œuvre).",
+   "from": {
+    "level": "terminale ou bac+",
+    "requirement": "Bac français ou diplôme étranger permettant l'accès au supérieur"
+   },
+   "to": {
+    "institution_id": "inst-ecole-du-louvre",
+    "programme": "Premier cycle (3 ans)",
+    "entry_level": "1re année"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaire du baccalauréat français ou d'un titre admis en dispense (arrêté du 25 août 1969) ou d'un diplôme étranger d'accès au supérieur, avec traduction certifiée.",
+     "source_id": "src-d-louvre-concours-2026"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Présélection sur Parcoursup puis convocation ; résultats transmis par Parcoursup.",
+     "source_id": "src-d-louvre-concours-2026"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Épreuves du concours (session 2026)",
+     "date": "2026-04-18",
+     "source_id": "src-d-louvre-concours-2026"
+    }
+   ],
+   "cost": {
+    "text": "Frais de dossier : 68 € (boursiers exonérés).",
+    "source_id": "src-d-louvre-concours-2026"
+   },
+   "statistics": [],
+   "academic_year": "concours 2026",
+   "status": "OUTDATED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; session 2027 non encore publiée"
+    }
+   ]
   }
  ]
 }

@@ -78,6 +78,60 @@
      "change": "création ; preuve manquante : arrêté d'ouverture et conditions de diplôme sur devenirenseignant.gouv.fr"
     }
    ]
+  },
+  {
+   "id": "maths-dl-maths-info-cote-azur-l2-l3",
+   "type": "admission_directe_l2_l3",
+   "title": "Double licence Mathématiques-Informatique (Côte d'Azur) : entrée en L2 ou L3",
+   "summary": "Admission en L2 avec 60 ECTS d'une L1 maths ou info (ou une année de CPGE scientifique) ; en L3 avec L2 maths et L2 info validées, ou dossier de très grande qualité avec une seule des deux.",
+   "from": {
+    "level": "bac+1/bac+2",
+    "requirement": "L1 maths/info validée ou CPGE ; L2 maths et info"
+   },
+   "to": {
+    "institution_id": "inst-universite-cote-azur",
+    "programme": "Double Licence Mathématiques-Informatique",
+    "entry_level": "L2 ou L3"
+   },
+   "eligibility": [
+    {
+     "text": "L2 : 60 ECTS dans une L1 Mathématiques ou Informatique ; une année de CPGE scientifique permet L2 ou réorientation en L1 après examen du dossier.",
+     "source_id": "src-d-cotedazur-dl-maths-info"
+    },
+    {
+     "text": "L3 : avoir validé une L2 Mathématiques et une L2 Informatique.",
+     "source_id": "src-d-cotedazur-dl-maths-info"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Ouverture de la carte des formations Parcoursup le 17 décembre 2026 pour l'entrée en L1.",
+     "source_id": "src-d-cotedazur-dl-maths-info"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture de la carte Parcoursup",
+     "date": "2026-12-17",
+     "source_id": "src-d-cotedazur-dl-maths-info"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
   }
  ]
 }

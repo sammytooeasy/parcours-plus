@@ -199,6 +199,92 @@
      "change": "création ; page officielle non datée ; calendrier des piscines et places non relevés"
     }
    ]
+  },
+  {
+   "id": "informatique-l2-cote-azur-l1-cpge",
+   "type": "admission_directe_l2_l3",
+   "title": "Admission en L2 Informatique à Université Côte d'Azur (L1 validée ou 1 an de CPGE)",
+   "summary": "Admission en L2 avec 60 ECTS d'une L1 Informatique ; une L1 à dominante maths ou info validée est étudiée ; une année de CPGE scientifique peut mener en L2 après examen du dossier.",
+   "from": {
+    "level": "bac+1",
+    "requirement": "60 ECTS en L1 Informatique ou L1 maths/info ; ou 1 an de CPGE"
+   },
+   "to": {
+    "institution_id": "inst-universite-cote-azur",
+    "programme": "Licence Informatique",
+    "entry_level": "L2"
+   },
+   "eligibility": [
+    {
+     "text": "Prérequis : 60 ECTS dans une L1 Informatique ; toute candidature avec une L1 à dominante mathématique ou informatique validée est étudiée.",
+     "source_id": "src-d-ucoteazur-info"
+    },
+    {
+     "text": "Une année de CPGE scientifique : admission en L2 ou réorientation en L1 après examen du dossier.",
+     "source_id": "src-d-ucoteazur-info"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "informatique-cmi-poitiers",
+   "type": "double_diplome",
+   "title": "CMI Informatique de l'Université de Poitiers (entrée bac, bac+1 ou bac+2)",
+   "summary": "Cursus Master en Ingénierie de cinq ans (300 ECTS), parcours Conception logicielle et Logiciel et big data ; entrée niveau bac via Parcoursup et entretien, ou niveau bac+1 à bac+2 via eCandidat.",
+   "from": {
+    "level": "terminale ou bac+1/+2",
+    "requirement": "Bac scientifique avec bon niveau en maths ; ou L1/L2 informatique"
+   },
+   "to": {
+    "institution_id": "inst-universite-poitiers",
+    "programme": "CMI Informatique",
+    "entry_level": "L1 à L3"
+   },
+   "eligibility": [
+    {
+     "text": "Niveau bac : Parcoursup, admissibilité sur dossier, admission sur entretien ; bac scientifique avec bon niveau en mathématiques (mention AB recommandée au minimum).",
+     "source_id": "src-d-poitiers-cmi-info"
+    },
+    {
+     "text": "Niveau bac+1 à bac+2 : candidature via eCandidat sur la licence support informatique.",
+     "source_id": "src-d-poitiers-cmi-info"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2026-2027",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création ; les dates de candidature figurant sur la fiche sont de 2022 et n'ont pas été reprises"
+    }
+   ]
   }
  ]
 }
