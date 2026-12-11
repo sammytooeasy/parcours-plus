@@ -1,6 +1,6 @@
 # Parcoursup 2027 : carte des règles (vérifiée le 11/12/2026)
 
-Données structurées : `kb/rules/parcoursup-2027.json` (60 règles, statuts du contrat AIE). Sources : `kb/sources/registry-institutional.json` (ids `src-i-`).
+Données structurées : `kb/rules/parcoursup-2027.json` (61 règles, statuts du contrat AIE). Sources : `kb/sources/registry-institutional.json` (ids `src-i-`).
 
 ## Sources lues directement
 - Calendrier Parcoursup 2026-2027 (PDF officiel) : https://www.parcoursup.gouv.fr/sites/default/files/database/documents/2026-10/calendrier-parcoursup-2027-805_1.pdf
@@ -27,3 +27,7 @@ Le moteur peut les utiliser comme valeurs provisoires, marquées comme telles.
 - Règles d'internat 2027 ; délais de réponse 2027 ; modalités de saisine de la CAES 2027 ; textes Légifrance (arrêtés/décrets) : non consultés.
 - Annonce d'un remplacement de Parcoursup à partir de 2028 : lue seulement via un résumé de recherche, non confirmée.
 - Calendrier de clôture DAP (Études en France) : CONFLICTING (15/12/2026 selon un bureau national, 15/12/2027 sur la page globale, probable coquille).
+
+## Ajouts
+- Réseau ScPo : vœu unique pour 7 IEP, compte pour un seul vœu (VERIFIED, page IEP Saint-Germain 2027).
+- Parcours (kb/pathways) : 41 opportunités, voir les fichiers par discipline. Légifrance, parcoursup.gouv.fr (HTML), onisep.fr, education.gouv.fr et enseignementsup-recherche.gouv.fr restent bloqués (Cloudflare/403) ; aucun contournement.

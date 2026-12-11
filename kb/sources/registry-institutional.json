@@ -351,6 +351,127 @@
    "accessed": "2026-12-11",
    "academic_year": "2027-2028",
    "excerpt": "Admission BUT 3e année et BUT 2e année/BTS/BSI par la procédure AMBition Ingénieur ; inscriptions dès le 14 janvier 2027 ; L3/M1 via le concours GEI-UNIV ; 25 élèves par le concours ATS Ingénierie Industrielle."
+  },
+  {
+   "id": "src-i-sciencespo-bachelor-francais",
+   "url": "https://www.sciencespo.fr/admissions/fr/bachelor/bacheliers-lycees-francais/",
+   "title": "Sciences Po - Admission française en Bachelor",
+   "publisher": "Sciences Po",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Candidature via Parcoursup selon le calendrier commun ; oraux avril-mai 2027 ; dérogation à demander avant le 14 février 2027 ; bourse Boutmy : 1er avril 2027."
+  },
+  {
+   "id": "src-i-sciencespo-bachelor-etranger",
+   "url": "https://www.sciencespo.fr/admissions/fr/bachelor/bacheliers-secondaires-etrangers/",
+   "title": "Sciences Po - Bacheliers de systèmes secondaires étrangers",
+   "publisher": "Sciences Po",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Admissions en continu jusqu'au 1er mars 2027 ; dépôt au 4 novembre 2026 (résultats mi-janvier), 13 janvier 2027 (début avril) ou 1er mars 2027 (début mai) ; frais 150 EUR."
+  },
+  {
+   "id": "src-i-sciencespo-master-francais",
+   "url": "https://www.sciencespo.fr/admissions/fr/master/procedure-francaise/",
+   "title": "Sciences Po - Admission en Master, procédure française",
+   "publisher": "Sciences Po",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Création du dossier avant le 16 décembre 2026 ; dossier complet avant le 8 janvier 2027 ; admissibilité fin mars ; entretiens fin avril-début mai ; admission mi-mai 2027 ; frais 150 EUR."
+  },
+  {
+   "id": "src-i-sciencespo-master-international",
+   "url": "https://www.sciencespo.fr/admissions/fr/master/procedure-internationale/",
+   "title": "Sciences Po - Admission en Master, procédure internationale",
+   "publisher": "Sciences Po",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Pour les titulaires d'une licence/bachelor non français (ou 180 crédits) ; campagne rentrée 2027 ouverte ; frais de candidature 150 EUR."
+  },
+  {
+   "id": "src-i-reseau-scpo-cc1a-saint-germain",
+   "url": "https://www.sciencespo-saintgermainenlaye.fr/admissions/concours-commun-admission-en-1re-annee/",
+   "title": "Sciences Po Saint-Germain-en-Laye - Concours commun d'admission en 1re année (réseau ScPo, 2027)",
+   "publisher": "Réseau ScPo",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "1 220 places ; inscription via Parcoursup du 18 janvier au 11 mars 2027 ; frais 210 EUR (40 EUR boursiers) ; écrits le 24 avril 2027 ; résultats sur Parcoursup à partir du 1er juin."
+  },
+  {
+   "id": "src-i-ens-psl-international-selection",
+   "url": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection",
+   "title": "ENS-PSL - International selection (2027)",
+   "publisher": "ENS-PSL",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Candidatures du 16 octobre au 15 décembre 2026 (14h) ; admission en L3 ou M1 ; au moins un an d'études en université étrangère ; bourse de 1000 euros pendant 3 ans et logement."
+  },
+  {
+   "id": "src-i-ens-lyon-second-concours",
+   "url": "https://www.ens-lyon.fr/formation/admission/procedures-dadmission/second-concours",
+   "title": "ENS de Lyon - Second concours (session 2027)",
+   "publisher": "ENS de Lyon",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Réservé aux étudiants de la filière universitaire ayant validé 120 ECTS ; inscription sur le site SCEI du 1er février au 15 mars 2027 ; pièces avant le 29 mars 2027."
+  },
+  {
+   "id": "src-i-ens-lyon-sur-dossier",
+   "url": "https://www.ens-lyon.fr/formation/admission/procedures-dadmission/candidature-au-diplome-sur-dossier",
+   "title": "ENS de Lyon - Candidature au diplôme sur dossier",
+   "publisher": "ENS de Lyon",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2026-2027",
+   "excerpt": "Admission sur dossier avec statut d'étudiant normalien, avec 120 ECTS (1re année du diplôme) ou 180 ECTS ; dates 2026/2027 affichées ; informations rentrée 2027 annoncées mi-novembre 2026."
+  },
+  {
+   "id": "src-i-ens-lyon-master-bourse",
+   "url": "https://www.ens-lyon.fr/formation/admission/procedures-dadmission/candidature-pour-un-master-et-une-bourse-dexcellence",
+   "title": "ENS de Lyon - Candidature pour un master et une bourse d'excellence",
+   "publisher": "ENS de Lyon",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Admission internationale en M1 (180 ECTS) ou M2 (240 ECTS) avec bourses d'excellence ; décision de la commission d'admission."
+  },
+  {
+   "id": "src-i-ens-rennes-concours-2e-annee",
+   "url": "https://www.ens-rennes.fr/admission/concours2a",
+   "title": "ENS Rennes - Admission sur concours 2e année",
+   "publisher": "ENS Rennes",
+   "kind": "official_competition",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": "2027-2028",
+   "excerpt": "Pour les candidats universitaires de niveau L3 (180 ECTS) et élèves d'écoles d'ingénieurs ; dossier d'études à téléverser avant le 4 mars 2027 à 17h ; informatique, mathématiques, sciences de l'ingénieur."
+  },
+  {
+   "id": "src-i-ens-paris-saclay-sur-dossier",
+   "url": "https://ens-paris-saclay.fr/admission/admission-sur-dossier",
+   "title": "ENS Paris-Saclay - Admission sur dossier (normaliens étudiants)",
+   "publisher": "ENS Paris-Saclay",
+   "kind": "official_institution",
+   "official": true,
+   "accessed": "2026-12-11",
+   "academic_year": null,
+   "excerpt": "Recrutement des normaliens étudiants sur dossier avec, le cas échéant, épreuve orale ; voies : étudiante, doubles diplômes, égalité des chances."
   }
  ]
 }

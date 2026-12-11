@@ -841,6 +841,20 @@
    "status": "VERIFIED",
    "source_id": "src-i-pp-presentation-2027",
    "locator": "p.30"
+  },
+  {
+   "id": "voeux-reseau-scpo-un-seul-voeu",
+   "category": "sous_voeux",
+   "title": "Réseau ScPo : un seul vœu pour 7 IEP",
+   "text": "Le concours commun du réseau ScPo (7 IEP) se formule par un vœu unique « cursus général » sur Parcoursup ; une inscription vaut pour les 7 Sciences Po et compte pour un seul vœu (page officielle 2027 de l'IEP de Saint-Germain-en-Laye).",
+   "value": 1,
+   "unit": "voeux",
+   "applies_to": "réseau ScPo / IEP",
+   "date": null,
+   "date_end": null,
+   "status": "VERIFIED",
+   "source_id": "src-i-reseau-scpo-cc1a-saint-germain",
+   "locator": "section Calendrier, étape 1"
   }
  ]
 }

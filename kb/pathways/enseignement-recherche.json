@@ -1,0 +1,318 @@
+{
+ "discipline": "enseignement-recherche",
+ "opportunities": [
+  {
+   "id": "ens-psl-selection-internationale-2027",
+   "type": "concours_externe",
+   "title": "ENS-PSL : sélection internationale (L3 ou M1)",
+   "summary": "Concours pour étudiants étrangers (lettres et sciences), sélection sur dossier puis épreuves à distance ; double cursus ENS et université.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Au moins un an d'études universitaires dans une université étrangère"
+   },
+   "to": {
+    "institution_id": "inst-ens-psl",
+    "programme": "Diplôme de l'ENS (normalien international)",
+    "entry_level": "L3 ou M1"
+   },
+   "eligibility": [
+    {
+     "text": "Jeunes diplômés ou étudiants justifiant d'au moins une année d'études de premier cycle dans une université étrangère, avec des résultats exceptionnels ; 2 à 4 lettres de recommandation.",
+     "source_id": "src-i-ens-psl-international-selection"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Candidature sur la plateforme OnePSL30 ; présélection sur dossier puis épreuves écrites et orales à distance.",
+     "source_id": "src-i-ens-psl-international-selection"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des candidatures",
+     "date": "2026-10-16",
+     "source_id": "src-i-ens-psl-international-selection"
+    },
+    {
+     "label": "Clôture des candidatures (14h Paris)",
+     "date": "2026-12-15",
+     "source_id": "src-i-ens-psl-international-selection"
+    },
+    {
+     "label": "Résultats de présélection lettres (à partir du)",
+     "date": "2027-01-21",
+     "source_id": "src-i-ens-psl-international-selection"
+    },
+    {
+     "label": "Épreuves lettres (début)",
+     "date": "2027-02-15",
+     "source_id": "src-i-ens-psl-international-selection"
+    },
+    {
+     "label": "Résultats d'admission lettres (à partir du)",
+     "date": "2027-03-09",
+     "source_id": "src-i-ens-psl-international-selection"
+    },
+    {
+     "label": "Résultats de présélection sciences (à partir du)",
+     "date": "2027-01-27",
+     "source_id": "src-i-ens-psl-international-selection"
+    },
+    {
+     "label": "Épreuves sciences (début)",
+     "date": "2027-03-03",
+     "source_id": "src-i-ens-psl-international-selection"
+    },
+    {
+     "label": "Résultats d'admission sciences (à partir du)",
+     "date": "2027-03-26",
+     "source_id": "src-i-ens-psl-international-selection"
+    }
+   ],
+   "cost": {
+    "text": "Bourse de 1000 euros pendant 3 ans et chambre sur un campus de l'ENS-PSL.",
+    "source_id": "src-i-ens-psl-international-selection"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ens-lyon-second-concours-2027",
+   "type": "concours_externe",
+   "title": "ENS de Lyon : second concours (filière universitaire), session 2027",
+   "summary": "Second concours en sciences exactes et expérimentales et en lettres et sciences humaines pour les étudiants universitaires ayant validé 120 ECTS ; admission comme normalien élève.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "120 ECTS validés exclusivement en université, 3 ans maximum après le bac"
+   },
+   "to": {
+    "institution_id": "inst-ens-lyon",
+    "programme": "Diplôme de l'ENS de Lyon",
+    "entry_level": "1re année"
+   },
+   "eligibility": [
+    {
+     "text": "Cursus post-secondaire exclusivement universitaire d'au plus trois ans (dérogation possible) ; 120 ECTS capitalisés avant la publication des résultats ; une seule candidature possible.",
+     "source_id": "src-i-ens-lyon-second-concours"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription sur le site SCEI ; 2 écrits scientifiques d'admissibilité de 3h ; 4 oraux (2 scientifiques, anglais, projet personnel).",
+     "source_id": "src-i-ens-lyon-second-concours"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des inscriptions",
+     "date": "2027-02-01",
+     "source_id": "src-i-ens-lyon-second-concours"
+    },
+    {
+     "label": "Clôture des inscriptions (17h)",
+     "date": "2027-03-15",
+     "source_id": "src-i-ens-lyon-second-concours"
+    },
+    {
+     "label": "Téléversement des pièces (17h)",
+     "date": "2027-03-29",
+     "source_id": "src-i-ens-lyon-second-concours"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ens-lyon-admission-sur-dossier-normalien-etudiant",
+   "type": "recherche",
+   "title": "ENS de Lyon : admission sur dossier au diplôme (statut d'étudiant normalien)",
+   "summary": "Admission sur dossier en 1re année du diplôme avec 120 ECTS ou en 2e année avec 180 ECTS, décision de la commission d'admission. Dates 2027 non encore publiées sur la page lue.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "120 ECTS (1re année) ou 180 ECTS (2e année)"
+   },
+   "to": {
+    "institution_id": "inst-ens-lyon",
+    "programme": "Diplôme de l'ENS de Lyon",
+    "entry_level": "1re ou 2e année"
+   },
+   "eligibility": [
+    {
+     "text": "Étudiants français, de l'EEE/Suisse/Monaco/Andorre ou non européens diplômés en France ; titulaire de 120 ECTS ou 180 ECTS ; candidatures soumises à la commission d'admission.",
+     "source_id": "src-i-ens-lyon-sur-dossier"
+    }
+   ],
+   "procedure": [],
+   "dates": [
+    {
+     "label": "Candidatures 2026/2027 (hors sciences) : clôture",
+     "date": "2026-06-09",
+     "source_id": "src-i-ens-lyon-sur-dossier"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "UNVERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ens-lyon-master-bourse-excellence-international",
+   "type": "recherche",
+   "title": "ENS de Lyon : master avec bourse d'excellence (étudiants internationaux)",
+   "summary": "Admission en M1 (180 ECTS) ou M2 (240 ECTS) avec possibles bourses d'excellence en sciences, lettres, sciences humaines et sociales.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "180 ECTS (M1) ou 240 ECTS (M2), étudiant international"
+   },
+   "to": {
+    "institution_id": "inst-ens-lyon",
+    "programme": "Masters de l'ENS de Lyon",
+    "entry_level": "M1 ou M2"
+   },
+   "eligibility": [
+    {
+     "text": "Étudiants internationaux de haut niveau motivés par la recherche ou l'enseignement ; admission en M1 avec 180 ECTS, en M2 avec 240 ECTS.",
+     "source_id": "src-i-ens-lyon-master-bourse"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ens-rennes-concours-2e-annee-2027",
+   "type": "concours_externe",
+   "title": "ENS Rennes : concours 2e année après une L3",
+   "summary": "Concours en informatique, mathématiques ou sciences de l'ingénieur ; l'examen du dossier d'études sert d'admissibilité, puis oraux.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "L3 (180 ECTS) ou élève d'école d'ingénieurs"
+   },
+   "to": {
+    "institution_id": "inst-ens-rennes",
+    "programme": "Cycle master de l'ENS Rennes",
+    "entry_level": "M1 (2e année)"
+   },
+   "eligibility": [
+    {
+     "text": "Titulaire ou en cours d'acquisition d'un diplôme correspondant à 180 ECTS (L3) ou équivalent ; ouvert aux élèves d'écoles d'ingénieurs.",
+     "source_id": "src-i-ens-rennes-concours-2e-annee"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Inscription via SCEI, dossier d'études supérieures à téléverser, oraux et/ou épreuves pratiques pour les admissibles.",
+     "source_id": "src-i-ens-rennes-concours-2e-annee"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Date limite de dépôt du dossier d'études (17h)",
+     "date": "2027-03-04",
+     "source_id": "src-i-ens-rennes-concours-2e-annee"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "ens-paris-saclay-admission-sur-dossier",
+   "type": "recherche",
+   "title": "ENS Paris-Saclay : admission sur dossier (normalien étudiant)",
+   "summary": "Recrutement sur dossier (voie étudiante, doubles diplômes, égalité des chances) avec statut de normalien étudiant ; niveau requis et dates 2027 non confirmés par la page lue.",
+   "from": {
+    "level": "bac+2",
+    "requirement": "Étudiants en université et en CPGE (niveau par discipline non lu)"
+   },
+   "to": {
+    "institution_id": "inst-ens-paris-saclay",
+    "programme": "Diplôme de l'ENS Paris-Saclay",
+    "entry_level": "1re ou 2e année selon la discipline"
+   },
+   "eligibility": [],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "UNVERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  }
+ ]
+}

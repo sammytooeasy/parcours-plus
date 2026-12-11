@@ -179,6 +179,60 @@
    "city": "Champs-sur-Marne",
    "website": "https://ecoledesponts.fr",
    "uai": null
+  },
+  {
+   "id": "inst-sciences-po-paris",
+   "name": "Sciences Po Paris",
+   "kind": "iep",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://www.sciencespo.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-reseau-scpo",
+   "name": "Réseau ScPo (IEP Aix, Lille, Lyon, Rennes, Saint-Germain-en-Laye, Strasbourg, Toulouse)",
+   "kind": "iep",
+   "country": "FR",
+   "city": "France",
+   "website": "https://www.reseau-scpo.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-ens-psl",
+   "name": "ENS-PSL (Ulm)",
+   "kind": "ens",
+   "country": "FR",
+   "city": "Paris",
+   "website": "https://www.ens.psl.eu",
+   "uai": null
+  },
+  {
+   "id": "inst-ens-lyon",
+   "name": "ENS de Lyon",
+   "kind": "ens",
+   "country": "FR",
+   "city": "Lyon",
+   "website": "https://www.ens-lyon.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-ens-rennes",
+   "name": "ENS Rennes",
+   "kind": "ens",
+   "country": "FR",
+   "city": "Bruz",
+   "website": "https://www.ens-rennes.fr",
+   "uai": null
+  },
+  {
+   "id": "inst-ens-paris-saclay",
+   "name": "ENS Paris-Saclay",
+   "kind": "ens",
+   "country": "FR",
+   "city": "Gif-sur-Yvette",
+   "website": "https://ens-paris-saclay.fr",
+   "uai": null
   }
  ]
 }

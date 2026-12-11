@@ -1,0 +1,304 @@
+{
+ "discipline": "sciences-politiques",
+ "opportunities": [
+  {
+   "id": "sciences-po-paris-bachelor-parcoursup-2027",
+   "type": "concours_externe",
+   "title": "Sciences Po Paris : Bachelor (1re année) par Parcoursup, bacheliers français",
+   "summary": "Admission en 1re année du Bachelor par dossier puis oral, via Parcoursup, pour les bacheliers des lycées français.",
+   "from": {
+    "level": "terminale",
+    "requirement": "Baccalauréat général, technologique ou professionnel français"
+   },
+   "to": {
+    "institution_id": "inst-sciences-po-paris",
+    "programme": "Bachelor (Collège universitaire)",
+    "entry_level": "1re année"
+   },
+   "eligibility": [
+    {
+     "text": "Candidats préparant un bac général, technologique ou professionnel français en France ou à l'étranger, BFI, section européenne ou orientale ; bacheliers français des 12 derniers mois : dérogation préalable obligatoire.",
+     "source_id": "src-i-sciencespo-bachelor-francais"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier sur Parcoursup selon le calendrier commun, puis oral à distance pour les candidats retenus.",
+     "source_id": "src-i-sciencespo-bachelor-francais"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Date limite de demande de dérogation",
+     "date": "2027-02-14",
+     "source_id": "src-i-sciencespo-bachelor-francais"
+    },
+    {
+     "label": "Date limite de demande de bourse Boutmy",
+     "date": "2027-04-01",
+     "source_id": "src-i-sciencespo-bachelor-francais"
+    },
+    {
+     "label": "Oraux (avril-mai 2027)",
+     "date": "2027-04",
+     "source_id": "src-i-sciencespo-bachelor-francais"
+    }
+   ],
+   "cost": {
+    "text": null,
+    "source_id": null
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "sciences-po-paris-bachelor-international-2027",
+   "type": "concours_externe",
+   "title": "Sciences Po Paris : Bachelor, bacheliers de systèmes secondaires étrangers",
+   "summary": "Admission internationale en continu pour la rentrée 2027, hors Parcoursup, avec dossier et oral à distance.",
+   "from": {
+    "level": "terminale",
+    "requirement": "Diplôme de fin d'études secondaires non français"
+   },
+   "to": {
+    "institution_id": "inst-sciences-po-paris",
+    "programme": "Bachelor (Collège universitaire)",
+    "entry_level": "1re année"
+   },
+   "eligibility": [
+    {
+     "text": "Candidats titulaires d'un diplôme secondaire étranger reconnu (IBDP, A-levels, Abitur, high school diploma...) ; ceux qui ont un bac français passent par la voie française.",
+     "source_id": "src-i-sciencespo-bachelor-etranger"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Dossier de candidature, notes à l'évaluation, oral de 25 minutes à distance pour les candidats retenus.",
+     "source_id": "src-i-sciencespo-bachelor-etranger"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Dépôt pour résultats mi-janvier",
+     "date": "2026-11-04",
+     "source_id": "src-i-sciencespo-bachelor-etranger"
+    },
+    {
+     "label": "Dépôt pour résultats début avril",
+     "date": "2027-01-13",
+     "source_id": "src-i-sciencespo-bachelor-etranger"
+    },
+    {
+     "label": "Dépôt final",
+     "date": "2027-03-01",
+     "source_id": "src-i-sciencespo-bachelor-etranger"
+    }
+   ],
+   "cost": {
+    "text": "Frais de candidature 150 EUR non remboursables.",
+    "source_id": "src-i-sciencespo-bachelor-etranger"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "sciences-po-paris-master-procedure-francaise-2027",
+   "type": "admission_sur_titre",
+   "title": "Sciences Po Paris : admission en master en 2 ans, procédure française",
+   "summary": "Admission en M1 de Sciences Po pour les titulaires d'une licence ou de 180 ECTS, en 2 phases (admissibilité sur dossier, entretien à distance).",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Licence/Bachelor français ou 180 crédits ECTS (France ou étranger)"
+   },
+   "to": {
+    "institution_id": "inst-sciences-po-paris",
+    "programme": "Masters de Sciences Po",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Avoir obtenu ou obtenir à la fin de l'année en cours un diplôme français de licence/bachelor ou 180 crédits ECTS dans un établissement en France ou à l'étranger.",
+     "source_id": "src-i-sciencespo-master-francais"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Création du dossier et choix des programmes avant le 16 décembre 2026, dossier complet avant le 8 janvier 2027 ; double évaluation du dossier puis entretien à distance.",
+     "source_id": "src-i-sciencespo-master-francais"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Date limite de création du dossier",
+     "date": "2026-12-16",
+     "source_id": "src-i-sciencespo-master-francais"
+    },
+    {
+     "label": "Date limite de dossier complet",
+     "date": "2027-01-08",
+     "source_id": "src-i-sciencespo-master-francais"
+    },
+    {
+     "label": "Dossier complet (candidats d'établissements partenaires)",
+     "date": "2027-02-07",
+     "source_id": "src-i-sciencespo-master-francais"
+    },
+    {
+     "label": "Résultats d'admissibilité (fin mars 2027)",
+     "date": "2027-03",
+     "source_id": "src-i-sciencespo-master-francais"
+    },
+    {
+     "label": "Résultats d'admission (mi-mai 2027)",
+     "date": "2027-05",
+     "source_id": "src-i-sciencespo-master-francais"
+    }
+   ],
+   "cost": {
+    "text": "Frais de candidature 150 EUR ; 100 EUR pour un étudiant de Sciences Po visant un double diplôme.",
+    "source_id": "src-i-sciencespo-master-francais"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "sciences-po-paris-master-procedure-internationale-2027",
+   "type": "admission_sur_titre",
+   "title": "Sciences Po Paris : admission en master, procédure internationale",
+   "summary": "Admission en master pour les titulaires d'une licence/bachelor non français ou de 180 crédits.",
+   "from": {
+    "level": "bac+3",
+    "requirement": "Licence/Bachelor non français (ou 180 ECTS)"
+   },
+   "to": {
+    "institution_id": "inst-sciences-po-paris",
+    "programme": "Masters de Sciences Po",
+    "entry_level": "M1"
+   },
+   "eligibility": [
+    {
+     "text": "Diplôme non français de licence/bachelor (ou 180 crédits ECTS) obtenu ou à obtenir à la fin de l'année en cours, en France ou à l'étranger.",
+     "source_id": "src-i-sciencespo-master-international"
+    }
+   ],
+   "procedure": [],
+   "dates": [],
+   "cost": {
+    "text": "Frais de candidature 150 EUR.",
+    "source_id": "src-i-sciencespo-master-international"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  },
+  {
+   "id": "reseau-scpo-concours-commun-1re-annee-2027",
+   "type": "concours_externe",
+   "title": "Réseau ScPo : concours commun d'entrée en 1re année (7 IEP)",
+   "summary": "Un seul vœu Parcoursup « cursus général » pour 7 Sciences Po ; 3 épreuves écrites communes le 24 avril 2027 ; 1 220 places.",
+   "from": {
+    "level": "terminale",
+    "requirement": "Bac 2027 ou bac 2026 (diplômes étrangers et DAEU équivalents)"
+   },
+   "to": {
+    "institution_id": "inst-reseau-scpo",
+    "programme": "Cursus général en 5 ans (grade master)",
+    "entry_level": "1re année"
+   },
+   "eligibility": [
+    {
+     "text": "Candidats préparant le bac 2027 (ou équivalent) ou titulaires du bac 2026 ; l'admission repose uniquement sur trois épreuves écrites anonymes.",
+     "source_id": "src-i-reseau-scpo-cc1a-saint-germain"
+    }
+   ],
+   "procedure": [
+    {
+     "text": "Vœu unique sur Parcoursup (compte pour un seul vœu), paiement des frais, confirmation avant le 1er avril 2027, écrits le 24 avril, classement remonté à Parcoursup.",
+     "source_id": "src-i-reseau-scpo-cc1a-saint-germain"
+    }
+   ],
+   "dates": [
+    {
+     "label": "Ouverture des vœux",
+     "date": "2027-01-18",
+     "source_id": "src-i-reseau-scpo-cc1a-saint-germain"
+    },
+    {
+     "label": "Fin des vœux",
+     "date": "2027-03-11",
+     "source_id": "src-i-reseau-scpo-cc1a-saint-germain"
+    },
+    {
+     "label": "Confirmation du vœu (23h59)",
+     "date": "2027-04-01",
+     "source_id": "src-i-reseau-scpo-cc1a-saint-germain"
+    },
+    {
+     "label": "Épreuves écrites",
+     "date": "2027-04-24",
+     "source_id": "src-i-reseau-scpo-cc1a-saint-germain"
+    },
+    {
+     "label": "Résultats sur Parcoursup (début)",
+     "date": "2027-06-01",
+     "source_id": "src-i-reseau-scpo-cc1a-saint-germain"
+    }
+   ],
+   "cost": {
+    "text": "Frais de candidature 210 EUR ; 40 EUR pour les boursiers de l'année en cours sur justificatif.",
+    "source_id": "src-i-reseau-scpo-cc1a-saint-germain"
+   },
+   "statistics": [],
+   "academic_year": "2027-2028",
+   "status": "VERIFIED",
+   "provenance": "official_site",
+   "lead_source_id": null,
+   "last_verified": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "change": "création"
+    }
+   ]
+  }
+ ]
+}
