@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "user_agent": "ParcoursPlusBot/0.1 (collecte open data, 1 requete/s, respect robots.txt)",
+  "sources": [
+    {
+      "id": "ods-esr", "base_url": "https://data.enseignementsup-recherche.gouv.fr",
+      "licence": "Licence Ouverte v2.0 (Etalab)", "kind": "open_data_api", "rate_limit_s": 1.5,
+      "allowed_prefixes": ["/api/explore/v2.1/catalog/", "/robots.txt"], "robots": "enforce", "max_bytes": 400000000,
+      "notes": "robots.txt (User-agent *) interdit /api/ : les jobs ods-* finissent BLOCKED tant que le proprietaire n'a pas decide (export manuel dans data/raw/ods/ ou autorisation explicite)."
+    },
+    {
+      "id": "datagouv-api", "base_url": "https://www.data.gouv.fr",
+      "licence": "metadonnees du catalogue data.gouv.fr (licence de chaque jeu verifiee individuellement)", "kind": "open_data_catalog",
+      "rate_limit_s": 1.5, "allowed_prefixes": ["/api/1/datasets/", "/robots.txt"], "robots": "enforce", "max_bytes": 20000000
+    },
+    {
+      "id": "datagouv-static", "base_url": "https://static.data.gouv.fr",
+      "licence": "licence du jeu de donnees source (verifiee avant telechargement)", "kind": "open_data_file",
+      "rate_limit_s": 1.5, "allowed_prefixes": ["/resources/", "/robots.txt"], "robots": "enforce", "max_bytes": 150000000
+    }
+  ]
+}

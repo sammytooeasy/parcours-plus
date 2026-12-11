@@ -1,0 +1,65 @@
+{"added": 33, "event": "seed", "ts": 1796957463.886}
+{"caps": {"disk_cap_bytes": 4000000000, "max_bytes": 1500000000, "max_minutes": 3.0, "max_requests": 30}, "event": "run_start", "ts": 1796957463.886}
+{"attempt": 1, "event": "job_start", "id": "import-repo-formations-2025", "kind": "import_repo_formations", "ts": 1796957463.887}
+{"event": "job_done", "id": "import-repo-formations-2025", "status": "VERIFIED", "ts": 1796957463.976}
+{"attempt": 1, "event": "job_start", "id": "dg-meta-fr-esr-parcoursup", "kind": "dg_meta", "ts": 1796957463.977}
+{"event": "robots", "host": "www.data.gouv.fr", "ok": true, "ts": 1796957464.038}
+{"bytes": 41665, "changed": false, "event": "http", "seconds": 0.13, "sha256": "cbe62f9a66e2b57c", "source": "datagouv-api", "status": 200, "ts": 1796957465.606, "url": "https://www.data.gouv.fr/api/1/datasets/parcoursup-2025-voeux-de-poursuite-detudes-et-de-reorientation-dans-lenseignement-superieur-et-reponses-des-etablissements/"}
+{"event": "job_done", "id": "dg-meta-fr-esr-parcoursup", "status": "COMPLETED", "ts": 1796957465.607}
+{"attempt": 1, "event": "job_start", "id": "dg-meta-fr-esr-parcoursup_2024", "kind": "dg_meta", "ts": 1796957465.608}
+{"bytes": 29818, "changed": false, "event": "http", "seconds": 0.1, "sha256": "f4ed2f90f4378319", "source": "datagouv-api", "status": 200, "ts": 1796957467.087, "url": "https://www.data.gouv.fr/api/1/datasets/parcoursup-2024-voeux-de-poursuite-detudes-et-de-reorientation-dans-lenseignement-superieur-et-reponses-des-etablissements/"}
+{"event": "job_done", "id": "dg-meta-fr-esr-parcoursup_2024", "status": "COMPLETED", "ts": 1796957467.087}
+{"attempt": 1, "event": "job_start", "id": "dg-meta-fr-esr-parcoursup_2023", "kind": "dg_meta", "ts": 1796957467.088}
+{"bytes": 29348, "changed": false, "event": "http", "seconds": 0.11, "sha256": "5729baa576749c33", "source": "datagouv-api", "status": 200, "ts": 1796957468.608, "url": "https://www.data.gouv.fr/api/1/datasets/parcoursup-2023-voeux-de-poursuite-detudes-et-de-reorientation-dans-lenseignement-superieur-et-reponses-des-etablissements-1/"}
+{"event": "job_done", "id": "dg-meta-fr-esr-parcoursup_2023", "status": "COMPLETED", "ts": 1796957468.61}
+{"attempt": 1, "event": "job_start", "id": "dg-meta-fr-esr-parcoursup_2022", "kind": "dg_meta", "ts": 1796957468.611}
+{"bytes": 28238, "changed": false, "event": "http", "seconds": 0.1, "sha256": "ee11a5a31577792b", "source": "datagouv-api", "status": 200, "ts": 1796957470.103, "url": "https://www.data.gouv.fr/api/1/datasets/parcoursup-2022-voeux-de-poursuite-detudes-et-de-reorientation-dans-lenseignement-superieur-et-reponses-des-etablissements-2/"}
+{"event": "job_done", "id": "dg-meta-fr-esr-parcoursup_2022", "status": "COMPLETED", "ts": 1796957470.103}
+{"attempt": 1, "event": "job_start", "id": "dg-meta-fr-esr-parcoursup_2021", "kind": "dg_meta", "ts": 1796957470.104}
+{"bytes": 27611, "changed": false, "event": "http", "seconds": 0.18, "sha256": "a5a9c7071136802a", "source": "datagouv-api", "status": 200, "ts": 1796957471.674, "url": "https://www.data.gouv.fr/api/1/datasets/parcoursup-2021-voeux-de-poursuite-detudes-et-de-reorientation-dans-lenseignement-superieur-et-reponses-des-etablissements-3/"}
+{"event": "job_done", "id": "dg-meta-fr-esr-parcoursup_2021", "status": "COMPLETED", "ts": 1796957471.675}
+{"attempt": 1, "event": "job_start", "id": "dg-meta-fr-esr-parcoursup_2020", "kind": "dg_meta", "ts": 1796957471.676}
+{"bytes": 29036, "changed": false, "event": "http", "seconds": 0.1, "sha256": "fb0e1ebf10c7eaa5", "source": "datagouv-api", "status": 200, "ts": 1796957473.11, "url": "https://www.data.gouv.fr/api/1/datasets/parcoursup-2020-voeux-de-poursuite-detudes-et-de-reorientation-dans-lenseignement-superieur-et-reponses-des-etablissements/"}
+{"event": "job_done", "id": "dg-meta-fr-esr-parcoursup_2020", "status": "COMPLETED", "ts": 1796957473.11}
+{"attempt": 1, "event": "job_start", "id": "dg-meta-fr-esr-cartographie_formations_parcoursup", "kind": "dg_meta", "ts": 1796957473.112}
+{"bytes": 20229, "changed": false, "event": "http", "seconds": 0.11, "sha256": "eaf961d2aec02c45", "source": "datagouv-api", "status": 200, "ts": 1796957474.622, "url": "https://www.data.gouv.fr/api/1/datasets/cartographie-des-formations-parcoursup/"}
+{"event": "job_done", "id": "dg-meta-fr-esr-cartographie_formations_parcoursup", "status": "COMPLETED", "ts": 1796957474.623}
+{"attempt": 1, "event": "job_start", "id": "dg-meta-fr-esr-principaux-etablissements-enseignement-superieur", "kind": "dg_meta", "ts": 1796957474.623}
+{"bytes": 20244, "changed": false, "event": "http", "seconds": 0.12, "sha256": "7050161b642e56ee", "source": "datagouv-api", "status": 200, "ts": 1796957476.138, "url": "https://www.data.gouv.fr/api/1/datasets/principaux-etablissements-denseignement-superieur/"}
+{"event": "job_done", "id": "dg-meta-fr-esr-principaux-etablissements-enseignement-superieur", "status": "COMPLETED", "ts": 1796957476.138}
+{"attempt": 1, "event": "job_start", "id": "dg-meta-rncp", "kind": "dg_meta", "ts": 1796957476.139}
+{"bytes": 16117581, "changed": true, "event": "http", "seconds": 5.65, "sha256": "b5cda80bfa8fe8a1", "source": "datagouv-api", "status": 200, "ts": 1796957483.164, "url": "https://www.data.gouv.fr/api/1/datasets/repertoire-national-des-certifications-professionnelles-et-repertoire-specifique/"}
+{"event": "job_done", "id": "dg-meta-rncp", "status": "COMPLETED", "ts": 1796957483.206}
+{"attempt": 1, "event": "job_start", "id": "dg-meta-onisep-ideo-metiers-onisep", "kind": "dg_meta", "ts": 1796957483.207}
+{"bytes": 13783, "changed": false, "event": "http", "seconds": 0.08, "sha256": "179bee89fdb54719", "source": "datagouv-api", "status": 200, "ts": 1796957483.286, "url": "https://www.data.gouv.fr/api/1/datasets/ideo-metiers-onisep/"}
+{"event": "job_blocked", "id": "dg-meta-onisep-ideo-metiers-onisep", "reason": "licence « odc-odbl » : réutilisation soumise à conditions (partage à l'identique / non précisée), non ingéré sans décision du propriétaire", "ts": 1796957483.286}
+{"attempt": 1, "event": "job_start", "id": "dg-meta-onisep-ideo-nomenclature-onisep-domai", "kind": "dg_meta", "ts": 1796957483.287}
+{"bytes": 12863, "changed": false, "event": "http", "seconds": 0.07, "sha256": "7aef876c60712acd", "source": "datagouv-api", "status": 200, "ts": 1796957484.781, "url": "https://www.data.gouv.fr/api/1/datasets/ideo-nomenclature-onisep-domaines-et-sous-domaines/"}
+{"event": "job_blocked", "id": "dg-meta-onisep-ideo-nomenclature-onisep-domai", "reason": "licence « odc-odbl » : réutilisation soumise à conditions (partage à l'identique / non précisée), non ingéré sans décision du propriétaire", "ts": 1796957484.782}
+{"attempt": 1, "event": "job_start", "id": "ods-export-fr-esr-parcoursup", "kind": "ods_export", "ts": 1796957484.783}
+{"event": "robots", "host": "data.enseignementsup-recherche.gouv.fr", "ok": true, "ts": 1796957484.924}
+{"event": "job_blocked", "id": "ods-export-fr-esr-parcoursup", "reason": "robots.txt interdit ou illisible pour /api/explore/v2.1/catalog/datasets/fr-esr-parcoursup/exports sur data.enseignementsup-recherche.gouv.fr", "ts": 1796957484.925}
+{"attempt": 1, "event": "job_start", "id": "ods-export-fr-esr-parcoursup_2024", "kind": "ods_export", "ts": 1796957484.926}
+{"event": "job_blocked", "id": "ods-export-fr-esr-parcoursup_2024", "reason": "robots.txt interdit ou illisible pour /api/explore/v2.1/catalog/datasets/fr-esr-parcoursup_2024/ex sur data.enseignementsup-recherche.gouv.fr", "ts": 1796957484.927}
+{"attempt": 1, "event": "job_start", "id": "ods-export-fr-esr-parcoursup_2023", "kind": "ods_export", "ts": 1796957484.927}
+{"event": "job_blocked", "id": "ods-export-fr-esr-parcoursup_2023", "reason": "robots.txt interdit ou illisible pour /api/explore/v2.1/catalog/datasets/fr-esr-parcoursup_2023/ex sur data.enseignementsup-recherche.gouv.fr", "ts": 1796957484.928}
+{"attempt": 1, "event": "job_start", "id": "ods-export-fr-esr-parcoursup_2022", "kind": "ods_export", "ts": 1796957484.928}
+{"event": "job_blocked", "id": "ods-export-fr-esr-parcoursup_2022", "reason": "robots.txt interdit ou illisible pour /api/explore/v2.1/catalog/datasets/fr-esr-parcoursup_2022/ex sur data.enseignementsup-recherche.gouv.fr", "ts": 1796957484.929}
+{"attempt": 1, "event": "job_start", "id": "ods-export-fr-esr-parcoursup_2021", "kind": "ods_export", "ts": 1796957484.929}
+{"event": "job_blocked", "id": "ods-export-fr-esr-parcoursup_2021", "reason": "robots.txt interdit ou illisible pour /api/explore/v2.1/catalog/datasets/fr-esr-parcoursup_2021/ex sur data.enseignementsup-recherche.gouv.fr", "ts": 1796957484.93}
+{"attempt": 1, "event": "job_start", "id": "ods-export-fr-esr-parcoursup_2020", "kind": "ods_export", "ts": 1796957484.93}
+{"event": "job_blocked", "id": "ods-export-fr-esr-parcoursup_2020", "reason": "robots.txt interdit ou illisible pour /api/explore/v2.1/catalog/datasets/fr-esr-parcoursup_2020/ex sur data.enseignementsup-recherche.gouv.fr", "ts": 1796957484.93}
+{"attempt": 1, "event": "job_start", "id": "ods-export-fr-esr-cartographie_formations_parcoursup", "kind": "ods_export", "ts": 1796957484.931}
+{"event": "job_blocked", "id": "ods-export-fr-esr-cartographie_formations_parcoursup", "reason": "robots.txt interdit ou illisible pour /api/explore/v2.1/catalog/datasets/fr-esr-cartographie_forma sur data.enseignementsup-recherche.gouv.fr", "ts": 1796957484.931}
+{"attempt": 1, "event": "job_start", "id": "ods-export-fr-esr-principaux-etablissements-enseignement-superieur", "kind": "ods_export", "ts": 1796957484.932}
+{"event": "job_blocked", "id": "ods-export-fr-esr-principaux-etablissements-enseignement-superieur", "reason": "robots.txt interdit ou illisible pour /api/explore/v2.1/catalog/datasets/fr-esr-principaux-etablis sur data.enseignementsup-recherche.gouv.fr", "ts": 1796957484.932}
+{"attempt": 1, "event": "job_start", "id": "dg-download-rncp", "kind": "dg_download", "ts": 1796957484.933}
+{"event": "robots", "host": "static.data.gouv.fr", "ok": true, "ts": 1796957484.996}
+{"event": "job_blocked", "id": "dg-download-rncp", "reason": "robots.txt interdit ou illisible pour /resources/repertoire-national-des-certifications-profession sur static.data.gouv.fr", "ts": 1796957484.997}
+{"attempt": 1, "event": "job_start", "id": "norm-institutions", "kind": "norm_institutions", "ts": 1796957485.001}
+{"event": "job_done", "id": "norm-institutions", "status": "VERIFIED", "ts": 1796957485.052}
+{"attempt": 1, "event": "job_start", "id": "cti-ingenieurs", "kind": "declare_blocked", "ts": 1796957485.053}
+{"event": "job_blocked", "id": "cti-ingenieurs", "reason": "Aucun jeu structuré ouvert identifié (listes HTML du site cti-commission.fr, pas d'export ni de licence de réutilisation affichée) : non collecté ; les écoles d'ingénieurs viennent des sources institutionnelles (kb/).", "ts": 1796957485.053}
+{"attempt": 1, "event": "job_start", "id": "cefdg-visas-grades", "kind": "declare_blocked", "ts": 1796957485.054}
+{"event": "job_blocked", "id": "cefdg-visas-grades", "reason": "Aucun jeu structuré ouvert identifié pour les visas/grades CEFDG (listes en PDF sur le site du ministère, robots.txt restrictif) : non collecté ; voir kb/ pour les vérifications manuelles.", "ts": 1796957485.054}
+{"bytes": 16370416, "counts": {"BLOCKED": 22, "COMPLETED": 9, "FAILED": 0, "PENDING": 0, "RUNNING": 0, "VERIFIED": 2}, "event": "run_end", "jobs_executed": 11, "minutes": 0.35, "requests": 14, "stop_reason": "queue-empty", "ts": 1796957485.054}

@@ -1,0 +1,2 @@
+{"added": 32, "event": "seed", "ts": 1796957381.476}
+{"caps": {"disk_cap_bytes": 4000000000, "max_bytes": 1500000000, "max_minutes": 1.0, "max_requests": 5}, "event": "run_start", "ts": 1796957381.476}
