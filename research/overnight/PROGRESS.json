@@ -1,1 +1,135 @@
-{"window_start":"2026-12-11T02:41Z","window_end":"2026-12-11T10:41Z","agents":{"A1":"running","A2":"running","A3":"running"},"counts":{}}
+{
+ "generated": "2026-12-11",
+ "opportunities_by_status": {
+  "VERIFIED": 123,
+  "DISCOVERED": 5,
+  "CONFLICTING": 2,
+  "UNVERIFIED": 5,
+  "OUTDATED": 12
+ },
+ "opportunities_by_discipline": {
+  "architecture-art-design": {
+   "VERIFIED": 3,
+   "DISCOVERED": 2
+  },
+  "commerce-gestion": {
+   "CONFLICTING": 1,
+   "UNVERIFIED": 3,
+   "VERIFIED": 25
+  },
+  "droit": {
+   "VERIFIED": 5,
+   "OUTDATED": 3,
+   "DISCOVERED": 1
+  },
+  "enseignement-recherche": {
+   "VERIFIED": 4,
+   "OUTDATED": 3
+  },
+  "informatique": {
+   "VERIFIED": 6
+  },
+  "ingenierie": {
+   "VERIFIED": 16,
+   "UNVERIFIED": 1,
+   "CONFLICTING": 1,
+   "OUTDATED": 2
+  },
+  "international": {
+   "VERIFIED": 13
+  },
+  "lettres-langues-shs": {
+   "VERIFIED": 8,
+   "OUTDATED": 1
+  },
+  "mathematiques": {
+   "VERIFIED": 4
+  },
+  "sante": {
+   "VERIFIED": 12,
+   "OUTDATED": 1,
+   "DISCOVERED": 1
+  },
+  "sciences-politiques": {
+   "VERIFIED": 9,
+   "UNVERIFIED": 1
+  },
+  "sciences": {
+   "VERIFIED": 6
+  },
+  "transverse": {
+   "VERIFIED": 12,
+   "OUTDATED": 2,
+   "DISCOVERED": 1
+  }
+ },
+ "verified_by_type": {
+  "admission_sur_titre": 32,
+  "transfert": 14,
+  "double_diplome": 14,
+  "admission_directe_l2_l3": 12,
+  "passerelle_sante": 12,
+  "concours_externe": 10,
+  "hors_parcoursup": 7,
+  "magistere": 6,
+  "but_vers_ecole": 3,
+  "bourse": 3,
+  "cpge_vers_universite": 3,
+  "concours_candidat_libre": 2,
+  "rentree_decalee": 2,
+  "recherche": 1,
+  "apprentissage": 1,
+  "international_ects": 1
+ },
+ "verified_institutions_covered": 57,
+ "top_institutions": {
+  "inst-mesr": 9,
+  "inst-paris1-pantheon-sorbonne": 7,
+  "inst-paris-dauphine-psl": 6,
+  "inst-universite-toulouse": 6,
+  "inst-universite-paris-saclay": 5,
+  "inst-universite-lille": 4,
+  "inst-universite-cote-azur": 4,
+  "inst-sorbonne-universite": 4,
+  "inst-universite-paris-cite": 4,
+  "inst-sciences-po-paris": 4,
+  "inst-ens-lyon": 3,
+  "inst-ecole-polytechnique": 3
+ },
+ "rules_2027": {
+  "VERIFIED": 37,
+  "UNVERIFIED": 12,
+  "OUTDATED": 11,
+  "CONFLICTING": 1
+ },
+ "rules_total": 61,
+ "kb_sources_cited": 149,
+ "sources_csv_rows": 128,
+ "sources_csv_by_status": {
+  "COMPLETED": 9,
+  "BLOCKED": 22,
+  "VERIFIED": 1,
+  "CITED": 93,
+  "CITED (non officielle)": 3
+ },
+ "formations_2025": 14252,
+ "opendata_institutions": 4056,
+ "kb_institutions": 70,
+ "graph": {
+  "nodes": 214,
+  "edges": 329,
+  "edges_by_status": {
+   "VERIFIED": 167,
+   "DISCOVERED": 6,
+   "UNVERIFIED": 5,
+   "CONFLICTING": 2,
+   "OUTDATED": 17,
+   "STRUCTURAL": 132
+  },
+  "edges_by_freshness": {
+   "current": 99,
+   "not_verified": 30,
+   "reconfirm": 68
+  }
+ }
+}

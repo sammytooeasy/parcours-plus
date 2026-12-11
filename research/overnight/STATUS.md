@@ -21,3 +21,4 @@
 - 05:02Z : quota rétabli. A1, A3, A2b relancés là où ils s'étaient arrêtés ; échéance de leurs rapports 09:30Z. Ensuite : fusion, tests complets, revue Codex, rapport, push, arrêt avant 10:41Z.
 - 05:03Z : A1 terminé (61 règles 2027 : 37 VERIFIED ; 4 disciplines). A1b lancé (écoles non couvertes). Sous-vœux plafonnés : UNVERIFIED (pages Parcoursup bloquées).
 - 05:05Z : A3 terminé (pipeline, graphe 159 nœuds / 238 arêtes, rules.js, optimizer.js, migration 003 non appliquée ; tests Node 51/51, Python OK). Revue Codex lancée. Exports open data bloqués par robots.txt → DECISIONS.md.
+- 10:05Z : toutes les passes terminées ; 2 constats graves corrigés ; graphe reconstruit ; REPORT.md et NEXT_STEPS.md écrits. Aucun processus en cours. Fin de la fenêtre.
