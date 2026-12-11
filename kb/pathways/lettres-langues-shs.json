@@ -383,6 +383,45 @@
           "change": "création (A2b)"
         }
       ]
+    },
+    {
+      "id": "shs-paris1-doubles-licences-science-politique-2027",
+      "type": "double_diplome",
+      "title": "Paris 1 : doubles licences avec la Science politique (Histoire, Philosophie, Droit, Économie), rentrée 2027",
+      "summary": "Quatre doubles licences sur dossier adossées à la licence de science politique ; la double licence Économie-Science politique exige de solides bases en mathématiques ; parcours délocalisés de la licence à Fès (Maroc) et au Caire (Égypte).",
+      "from": {
+        "level": "terminale",
+        "requirement": "Admission sur dossier"
+      },
+      "to": {
+        "institution_id": "inst-paris1-pantheon-sorbonne",
+        "programme": "Licence Science politique : doubles licences",
+        "entry_level": "L1"
+      },
+      "eligibility": [
+        {
+          "text": "Doubles licences Histoire-, Philosophie-, Droit- et Économie-Science politique proposées sur dossier ; la licence est pluridisciplinaire (droit, sciences sociales, économie).",
+          "source_id": "src-d-paris1-fiche-scpo-2027"
+        }
+      ],
+      "academic_year": "2027-2028",
+      "dates": [],
+      "statistics": [],
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
   ]
 }

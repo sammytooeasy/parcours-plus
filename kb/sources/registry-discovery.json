@@ -854,6 +854,17 @@
       "excerpt": "Ouverture 12 mai 2026 ; 15 oct 2026 18 h (Oxford, Cambridge, médecine, dentaire, vétérinaire) ; 13 janv 2027 18 h (autres) ; 30 juin 2027 ; Clearing 2 juillet 2027 ; date finale 23 sept 2027.",
       "official": true,
       "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-paris1-fiche-scpo-2027",
+      "url": "https://www.pantheonsorbonne.fr/sites/default/files/2026-10/Fiche%20licence%20Science%20politique%202027%202028.pdf",
+      "title": "Fiche licence Science politique 2027-2028 (Paris 1 Panthéon-Sorbonne, SCUIO)",
+      "publisher": "Université Paris 1 Panthéon-Sorbonne",
+      "academic_year": "2027-2028",
+      "excerpt": "Doubles licences sur dossier : Histoire-Science politique, Philosophie-Science politique, Droit-Science politique, Économie-Science politique ; filières délocalisées à Fès et au Caire.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
     }
   ]
 }
