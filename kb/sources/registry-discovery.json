@@ -810,6 +810,39 @@
       "accessed": "2026-12-11",
       "academic_year": "2026-2027",
       "excerpt": "Quotas de non-résidents au 1er cycle : médecine 15 %, dentisterie 15 %, médecine vétérinaire 20 %, kinésithérapie 30 % ; concours d'entrée en médecine et dentisterie depuis 2023-2024, vétérinaire dès 2026-2027."
+    },
+    {
+      "id": "src-d-sorbonne-dd-philo-sciences-sociales",
+      "url": "https://formations-lettres.sorbonne-universite.fr/plugins/odf-web/www/_content/program-lphil1l-661-2/Double%20dipl%C3%B4me%20Humanit%C3%A9s%20litt%C3%A9raires%20et%20Sciences%20sociales%20_%20Fili%C3%A8re%20Philosophie%20.pdf",
+      "title": "Double diplôme Humanités littéraires et Sciences sociales, filière Philosophie (Sorbonne Université / Sciences Po Paris)",
+      "publisher": "Sorbonne Université",
+      "academic_year": "campagne 2026",
+      "excerpt": "Licence de philosophie (Sorbonne) + Bachelor en sciences sociales (IEP de Paris) ; bachelier de l'année ou antérieur jamais inscrit dans le supérieur ; accès unique en L1 via Parcoursup ; oral de 30 min en visio du 20 avril au 18 mai 2026 ; mise à jour le 17 mars 2026.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-cotedazur-cpes",
+      "url": "https://univ-cotedazur.fr/formation/offre-de-formation/cycle-pluridisciplinaire-detudes-superieures-cpes",
+      "title": "CPES (Université Côte d'Azur)",
+      "publisher": "Université Côte d'Azur",
+      "academic_year": "2026-2027",
+      "excerpt": "Promotion limitée à 90 étudiants ; bac requis, public visant les bacs généraux mentions B ou TB ; Parcoursup ; entrée en 2e ou 3e année possible depuis les licences générales de l'université ou d'autres CPGE selon les taux de réussite de 1re année ; licence en trois ans.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
+    },
+    {
+      "id": "src-d-uparis-magistere-physique",
+      "url": "https://odf.u-paris.fr/fr/offre-de-formation/magistere-FE/sciences-technologies-sante-STS/magistere-de-physique-MGSPHYS_881.html",
+      "title": "Magistère de physique (Université Paris Cité), offre de formation",
+      "publisher": "Université Paris Cité",
+      "academic_year": "page mise à jour le 27 mai 2025",
+      "excerpt": "Avoir validé la L2 avec de bons résultats en physique ou être en 2e année de CPGE ; recrutement sur résultats de L2/CPGE et entretien individuel ; niveau d'entrée bac+2, visé bac+5.",
+      "kind": "official_institution",
+      "official": true,
+      "accessed": "2026-12-11"
     }
   ]
 }

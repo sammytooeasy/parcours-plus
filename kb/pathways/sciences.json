@@ -262,6 +262,50 @@
           "change": "création (A2b)"
         }
       ]
+    },
+    {
+      "id": "sciences-magistere-physique-paris-cite-l3",
+      "type": "magistere",
+      "title": "Magistère de physique (Université Paris Cité) : entrée après L2 ou CPGE de 2e année",
+      "summary": "Label d'excellence de L3 à M2 ; recrutement sur les résultats de L2 ou de CPGE et un entretien individuel.",
+      "from": {
+        "level": "bac+2",
+        "requirement": "L2 validée avec de bons résultats en physique, ou CPGE de 2e année"
+      },
+      "to": {
+        "institution_id": "inst-universite-paris-cite",
+        "programme": "Magistère de physique",
+        "entry_level": "L3"
+      },
+      "eligibility": [
+        {
+          "text": "Avoir validé la L2 avec de bons résultats en physique ou être en 2e année de CPGE ; maîtrise de la mécanique du point et de l'électrostatique/électromagnétisme attendue ; recrutement sur résultats et entretien.",
+          "source_id": "src-d-uparis-magistere-physique"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Les modalités de candidature (dates, plateforme) sont renvoyées au site u-paris.fr ; ni places ni dates sur cette page.",
+          "source_id": "src-d-uparis-magistere-physique"
+        }
+      ],
+      "academic_year": "2025-2026",
+      "dates": [],
+      "statistics": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
   ]
 }

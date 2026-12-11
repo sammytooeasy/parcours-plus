@@ -314,6 +314,15 @@
       "city": "Groningue",
       "website": "https://www.rug.nl",
       "uai": null
+    },
+    {
+      "id": "inst-sciences-po-paris",
+      "name": "Sciences Po Paris (IEP de Paris)",
+      "kind": "iep",
+      "country": "FR",
+      "city": "Paris",
+      "website": "https://www.sciencespo.fr",
+      "uai": null
     }
   ]
 }

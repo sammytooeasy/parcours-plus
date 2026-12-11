@@ -733,6 +733,49 @@
           "change": "création (A2b)"
         }
       ]
+    },
+    {
+      "id": "transverse-cpes-cote-azur-2026-2027",
+      "type": "admission_directe_l2_l3",
+      "title": "CPES de l'Université Côte d'Azur : entrée en 1re année (Parcoursup) ou en 2e/3e année",
+      "summary": "Licence pluridisciplinaire en trois ans, promotion limitée à 90 étudiants, sélection sur dossier via Parcoursup ; entrée en 2e ou 3e année possible depuis des licences générales de l'université ou d'autres CPGE selon les taux de réussite de 1re année.",
+      "from": {
+        "level": "terminale / bac+1 / bac+2",
+        "requirement": "Bac, public visé : bacs généraux mentions B ou TB"
+      },
+      "to": {
+        "institution_id": "inst-universite-cote-azur",
+        "programme": "CPES",
+        "entry_level": "1re, 2e ou 3e année"
+      },
+      "eligibility": [
+        {
+          "text": "Bac requis ; profil visé : élèves de la voie générale mentions B ou TB ; promotion plafonnée à 90 ; titulaires d'un bac français ou européen via Parcoursup.",
+          "source_id": "src-d-cotedazur-cpes"
+        },
+        {
+          "text": "Étrangers hors UE/EEE/Suisse/Monaco/Andorre résidant dans un pays disposant de la procédure Campus France « Études en France » : candidature via Campus France et non Parcoursup.",
+          "source_id": "src-d-cotedazur-cpes"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "dates": [],
+      "statistics": [],
+      "procedure": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
   ]
 }

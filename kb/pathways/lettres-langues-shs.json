@@ -328,6 +328,61 @@
           "change": "création (A2b)"
         }
       ]
+    },
+    {
+      "id": "shs-double-diplome-philosophie-sciences-sociales-sorbonne-iep",
+      "type": "double_diplome",
+      "title": "Double diplôme Philosophie / Sciences sociales (Sorbonne Université et Sciences Po Paris) : entrée en L1",
+      "summary": "Cursus de trois ans (180 ECTS) menant à la licence de philosophie de Sorbonne Université et au Bachelor en sciences sociales de l'IEP de Paris ; accès unique en L1 via Parcoursup, avec un oral de 30 minutes (campagne 2026 : du 20 avril au 18 mai).",
+      "from": {
+        "level": "terminale",
+        "requirement": "Bachelier de l'année, ou bachelier antérieur jamais inscrit dans le supérieur"
+      },
+      "to": {
+        "institution_id": "inst-sorbonne-universite",
+        "programme": "Double diplôme Philosophie-Sciences sociales (avec Sciences Po)",
+        "entry_level": "L1"
+      },
+      "eligibility": [
+        {
+          "text": "Être titulaire du baccalauréat de l'année ou être bachelier antérieur n'ayant jamais été inscrit dans le supérieur ; nombre de places limité ; accès unique en L1 par Parcoursup.",
+          "source_id": "src-d-sorbonne-dd-philo-sciences-sociales"
+        }
+      ],
+      "procedure": [
+        {
+          "text": "Recrutement sur Parcoursup puis oral en visioconférence de 30 minutes en trois séquences.",
+          "source_id": "src-d-sorbonne-dd-philo-sciences-sociales"
+        }
+      ],
+      "dates": [
+        {
+          "label": "Oraux (début, campagne 2026)",
+          "date": "2026-04-20",
+          "source_id": "src-d-sorbonne-dd-philo-sciences-sociales"
+        },
+        {
+          "label": "Oraux (fin, campagne 2026)",
+          "date": "2026-05-18",
+          "source_id": "src-d-sorbonne-dd-philo-sciences-sociales"
+        }
+      ],
+      "academic_year": "2026-2027",
+      "statistics": [],
+      "cost": {
+        "text": null,
+        "source_id": null
+      },
+      "status": "VERIFIED",
+      "provenance": "official_site",
+      "lead_source_id": null,
+      "last_verified": "2026-12-11",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "change": "création (A2b)"
+        }
+      ]
     }
   ]
 }
